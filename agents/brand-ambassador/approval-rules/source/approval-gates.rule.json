@@ -1,0 +1,19 @@
+{
+  "rule_id": "APPROVAL_GATES",
+  "version": "0.1",
+  "source_modules": ["24"],
+  "gates": {
+    "A_CREATIVE": ["creative_direction","copy","script","storyboard","core_visual","brand_character_presentation"],
+    "B_IDENTITY": ["new_identity","new_avatar","identity_material_change","avatar_material_change"],
+    "C_PRODUCTION": ["production_scope","tool","mode","generation_quantity","retry","cost_credit_cap"],
+    "D_SCOPE_RESOURCE": ["quantity_increase","retry_increase","cost_increase","tool_change","mode_change","usage_expansion","expiry"],
+    "E_RELEASE": ["publishing","paid_ads","ads_specialist_handoff","formal_brand_asset","channel_expansion"]
+  },
+  "production_approval_implies_release_approval": false,
+  "all_generation_requires_gate_c": true,
+  "authority_validation_required": true,
+  "owner_default": true,
+  "material_change_invalidates_approval": true,
+  "non_material_change_requires_full_reapproval": false,
+  "non_material_change_requires_qa": true
+}

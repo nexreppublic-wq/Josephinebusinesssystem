@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-business-system:brand-ambassador:schema:scoped-approval-package:0.1",
+  "title": "Scoped Approval Package",
+  "allOf": [
+    {"$ref":"../common/entity-envelope.schema.json"},
+    {"type":"object","required":["approval_scope_id","gate_type","creative_versions","company_brain_snapshot_id","identity_versions","production_tool","production_mode","generation_unit_ids","generation_quantity_cap","maximum_asset_quantity","allowed_retry","approved_usage","effective_at","expires_at","resource_envelope_id"],"properties":{
+      "approval_scope_id":{"type":"string"},
+      "gate_type":{"enum":["A_CREATIVE","B_IDENTITY","C_PRODUCTION","D_SCOPE_RESOURCE","E_RELEASE"]},
+      "creative_versions":{"type":"object"},
+      "company_brain_snapshot_id":{"type":"string"},
+      "task_fact_override_ids":{"type":"array","items":{"type":"string"}},
+      "identity_versions":{"type":"object"},
+      "production_tool":{"type":"string"},
+      "production_mode":{"enum":["GUIDED_MANUAL","FUTURE_API"]},
+      "prompt_variant_ids":{"type":"array","items":{"type":"string"}},
+      "generation_unit_ids":{"type":"array","items":{"type":"string"},"uniqueItems":true},
+      "generation_quantity_cap":{"type":"integer","minimum":0},
+      "maximum_asset_quantity":{"type":"integer","minimum":0},
+      "allowed_retry":{"type":"integer","minimum":0},
+      "cost_credit_cap":{"type":["number","null"],"minimum":0},
+      "approved_usage":{"type":"array","items":{"enum":["ORGANIC","COMMERCIAL","PAID_ADS","OTHER"]}},
+      "publishing_channels":{"type":"array","items":{"type":"string"}},
+      "effective_at":{"type":"string","format":"date-time"},
+      "expires_at":{"type":"string","format":"date-time"},
+      "resource_envelope_id":{"type":"string"},
+      "material_change_fields":{"type":"array","items":{"type":"string"}}
+    }}
+  ]
+}

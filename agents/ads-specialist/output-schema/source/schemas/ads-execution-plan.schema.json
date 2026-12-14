@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ads-execution-plan.schema.json",
+  "title": "Platform-Agnostic Ads Execution Plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "planId", "campaignId", "version", "status", "immutableBusinessContext",
+    "platformFeasibility", "campaignStructure", "audienceTranslation", "placements",
+    "budgetAllocation", "schedule", "deliveryRecommendation", "creativeMapping",
+    "trackingPlan", "attributionContext", "experimentPlan", "namingConvention",
+    "diagnosticMetrics", "monitoringThresholds", "rollbackPreparation", "requiredGates"
+  ],
+  "properties": {
+    "planId": { "type": "string", "minLength": 1 },
+    "campaignId": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "minLength": 1 },
+    "status": { "type": "string", "enum": ["PLANNED", "APPROVED"] },
+    "immutableBusinessContext": {
+      "type": "object",
+      "required": ["marketingObjective", "offer", "approvedAudienceStrategy", "businessKpi", "coreMessage"],
+      "properties": {
+        "marketingObjective": { "type": "string" },
+        "offer": { "type": "string" },
+        "approvedAudienceStrategy": { "type": "string" },
+        "businessKpi": { "type": "string" },
+        "coreMessage": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "platformFeasibility": { "type": "object" },
+    "campaignStructure": { "type": "object" },
+    "audienceTranslation": { "type": "object" },
+    "placements": { "type": "array", "items": { "type": "object" } },
+    "budgetAllocation": { "type": "object" },
+    "schedule": { "type": "object" },
+    "deliveryRecommendation": { "type": "object" },
+    "creativeMapping": { "type": "array", "items": { "type": "object" } },
+    "trackingPlan": { "type": "object" },
+    "attributionContext": { "type": "object" },
+    "experimentPlan": { "type": "array", "items": { "type": "object" } },
+    "namingConvention": { "type": "string", "minLength": 1 },
+    "diagnosticMetrics": { "type": "array", "items": { "type": "string" } },
+    "monitoringThresholds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["metric", "condition", "source"],
+        "properties": {
+          "metric": { "type": "string" },
+          "condition": { "type": "string" },
+          "source": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "rollbackPreparation": { "type": "array", "items": { "type": "string" } },
+    "requiredGates": { "type": "array", "items": { "type": "string", "enum": ["A", "B", "C", "D", "E", "F", "G", "H", "I"] } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "strategicEscalations": { "type": "array", "items": { "type": "string" } }
+  }
+}

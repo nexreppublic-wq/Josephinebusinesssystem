@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS whatsapp_delivery_status_events;
+DROP TABLE IF EXISTS whatsapp_outbound_dispatches;
+DROP TABLE IF EXISTS whatsapp_outbound_intents;
+DROP TABLE IF EXISTS whatsapp_sales_channel_turns;
+DROP TABLE IF EXISTS whatsapp_channel_messages;
+DROP TABLE IF EXISTS whatsapp_webhook_events;
+DROP TABLE IF EXISTS whatsapp_ownership_audit_events;
+DROP TABLE IF EXISTS whatsapp_conversation_ownership;
+DROP TABLE IF EXISTS whatsapp_conversations;
+DROP TABLE IF EXISTS whatsapp_contacts;
+DROP TABLE IF EXISTS whatsapp_channel_connections;

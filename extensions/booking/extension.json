@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "booking",
+  "displayName": "预约 / Appointments",
+  "api": "api/index.ts",
+  "pages": [],
+  "capabilities": ["booking.read", "booking.write"],
+  "employees": ["employees/booking-assistant.json"]
+}

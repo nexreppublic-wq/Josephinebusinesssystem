@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "mode": "SELECTIVE_READ_CAPABILITY_ADAPTATION",
+  "sources": [
+    {"assetClass": "CANONICAL_MASTER_FROZEN", "sourceProject": "AI Ads Specialist DEV", "file": "release-candidate/phase11-v1-rc/adapters/meta/connector/connector.mjs", "sha256": "3FAB603FF372DE3A74117401E3B5C9503BB402851A76E5A6477E3C19C2466FC4", "reused": ["GET-only operation allowlist", "Campaign / Ad Set / Ad fields", "fixed Graph origin", "Bearer header", "bounded cursor paging"], "destination": "read-connector.ts"},
+    {"assetClass": "DEVELOPMENT_SOURCE", "sourceProject": "AI Business System｜AI课程业务 2/tools/meta-ads-analyzer-core", "file": "src/normalize.mjs", "sha256": "4FCAD81D208A4FD2087A95E5AD8DA4BFB19BE1574A432C97222045A8441A8EDC", "reused": ["numberOrNull semantics", "Meta action type preservation", "Meta cost per action preference", "spend/action cost derivation"], "destination": "performance-mapping.ts"},
+    {"assetClass": "DEVELOPMENT_SOURCE", "sourceProject": "AI Business System｜AI课程业务 2/tools/meta-ads-analyzer-core", "file": "src/meta-readonly-client.mjs", "sha256": "0B26AA0D2B2CC6F88F837B53BD74B76606DB3BFC4716269CA1886DE13645045B", "reused": ["header-only credentials", "safe permission / expiry errors", "fixed origin"], "destination": "read-connector.ts"},
+    {"assetClass": "DEVELOPMENT_SOURCE", "sourceProject": "NexRep-Meta-Ads", "file": "src/meta/MetaApiClient.ts", "sha256": "6D214E39BFDF7E1BA1771D17970AD000E1CEF07FDBF38EFB5E6694FFF62BA2A7", "reused": ["injected transport boundary", "safe network failure boundary"], "destination": "read-connector.ts"}
+  ],
+  "history": {"classification": "HISTORICALLY VERIFIED — CURRENT STATUS UNVERIFIED", "project": "AI Business System｜AI课程业务 2/tools/meta-ads-analyzer-core", "snapshotDate": "2026-08-21", "copiedIntoRuntime": false, "realLeadActionsObserved": false},
+  "studentPackage": {"frameworkOnly": true, "credentialsMigrated": false, "requiresStudentOwnedConnection": true},
+  "rejected": ["legacy .env / Tokens / App Secrets / API keys", "personal / NexRep account defaults", "Malaysia-specific constraints", "Sandbox execution / identities", "URL-query tokens", "missing number coerced to zero", "Messaging mapped to Leads", "sum of overlapping Reach", "mixed result aggregation", "deterministic AI review", "old whole Dashboard", "approval-to-Meta-WRITE shortcuts", "historical / mock data imports"],
+  "currentRuntime": {
+    "productionTransportWired": true,
+    "realReadCertified": true,
+    "metaWriteEnabled": true,
+    "metaWriteDefault": "OFF",
+    "metaCreateEnabled": true,
+    "metaCreateMode": "PAUSED_ONLY",
+    "realPausedWriteCertified": false,
+    "metaLaunchEnabled": false
+  }
+}

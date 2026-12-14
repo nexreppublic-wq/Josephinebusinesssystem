@@ -1,0 +1,13 @@
+{
+  "rule_id": "QA_HARD_GATES",
+  "version": "0.1",
+  "source_modules": ["22","23"],
+  "severity": ["CRITICAL","MAJOR","MINOR"],
+  "critical_categories": ["COMPANY_FACT_ERROR","PRICE_PRODUCT_OFFER_ERROR","UNSUPPORTED_CLAIM","CLAIM_EVIDENCE_MISMATCH","CTA_ERROR","MATERIAL_IDENTITY_DRIFT","CROSS_COMPANY_IDENTITY","MISSING_REAL_PERSON_CONSENT","UNAUTHORIZED_ASSET","RIGHTS_SCOPE_FAILURE","BRAND_OR_PLATFORM_HARD_PROHIBITION","UNAPPROVED_PRODUCTION_SCOPE","INVALID_APPROVAL","MISSING_OR_UNPLAYABLE_FINAL_FILE"],
+  "major_categories": ["VISIBLE_FACE_BODY_PRODUCT_ARTIFACT","SCENE_CONTINUITY_FAILURE","SUBTITLE_SEMANTIC_ERROR","LIP_SYNC_FAILURE","UNREADABLE_CTA","UNUSABLE_AUDIO","PLATFORM_EXPORT_ERROR","BRIEF_OBJECTIVE_FAILURE"],
+  "minor_acceptance_role": "RELEASE_PUBLISHING_APPROVER",
+  "critical_can_be_accepted": false,
+  "major_can_be_accepted": false,
+  "pass_condition": {"critical":0,"major":0,"minor":"FIXED_OR_ACCEPTED_MINOR_ISSUE","final_file_verified":true,"release_approval_valid":true},
+  "qa_score_overrides_hard_gate": false
+}

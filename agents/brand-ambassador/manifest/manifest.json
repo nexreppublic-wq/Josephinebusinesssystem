@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "agentId": "brand-ambassador",
+  "displayName": "AI Brand Ambassador",
+  "status": "LIVE",
+  "implementationStatus": "READY",
+  "architectureVersion": "V1.0",
+  "source": {
+    "masterName": "AI-Brand-Ambassador-Master-Template-v1.0",
+    "masterVersion": "1.0.0",
+    "status": "FROZEN"
+  },
+  "migration": {
+    "date": "2026-09-15",
+    "manifestVersion": "1.0.0",
+    "eligibleSourceFiles": 30,
+    "excludedSourceFiles": 4,
+    "provenancePath": "provenance/source-file-map.v1.json",
+    "instructionCompositionPath": "system-instructions/instruction-composition.v1.json"
+  },
+  "supportedTaskTypes": ["creative-package"],
+  "capabilities": [
+    "campaign-brief-intake", "hooks", "copywriting", "scripts", "storyboard",
+    "social-content", "visual-direction", "production-planning", "brand-consistency"
+  ],
+  "forbiddenCapabilities": [
+    "marketing-strategy-ownership", "offer-strategy-ownership", "ads-budget",
+    "audience-targeting", "bidding", "ads-launch", "sales-follow-up",
+    "automatic-media-generation", "automatic-external-publishing"
+  ],
+  "inputContractRegistry": "input-schema/input-contract-registry.v1.json",
+  "outputContractRegistry": "output-schema/output-contract-registry.v1.json",
+  "approvalRequirements": [
+    "Approved Marketing Campaign Brief before Brand execution",
+    "Human Creative Approval after each Creative Package version",
+    "Rights and Consent verification before Production",
+    "Production Approval before any generation or credit consumption",
+    "Separate Release Approval and Final QA before publishing or Ads handoff"
+  ],
+  "handoffRoutes": [
+    { "toAgentId": "ads-specialist", "contract": "creative-package-to-ads", "status": "COMPATIBILITY_ONLY" }
+  ],
+  "toolReferences": ["tools/source/adapter-catalog.json"],
+  "skillReferences": [
+    "skills/source/content-engine.skill.md", "skills/source/copywriting.skill.md",
+    "skills/source/short-video.skill.md", "skills/source/storyboard.skill.md",
+    "skills/source/visual-creative.skill.md", "skills/source/production-prompt.skill.md"
+  ]
+}

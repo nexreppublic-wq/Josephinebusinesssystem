@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "providerEnv": "AI_MODEL_PROVIDER",
+  "modelEnv": "AI_MODEL_NAME",
+  "credentialEnv": "AI_PROVIDER_API_KEY",
+  "configurationPolicy": "deployment-override-with-approved-role-routing",
+  "defaultModel": "gpt-6-luna",
+  "salesModel": "gpt-6-luna",
+  "connectionTestModel": "gpt-6-luna"
+}

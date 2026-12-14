@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "sourceMaster": "AI Ads Specialist Master Template V1.0",
+  "compositionPolicy": "DASHBOARD_RUNTIME_WRAPPER_THEN_SELECTED_FROZEN_SOURCES",
+  "separator": "SOURCE_BOUNDARY",
+  "includedFiles": [
+    {
+      "order": 1,
+      "path": "system-instructions/phase-07-runtime-boundary.md",
+      "sha256": "eb29e3b5eb14f5c8d214592cd616f713a14cde48d8735b27c0d8ddbfa69db555"
+    },
+    {
+      "order": 2,
+      "path": "system-instructions/source/docs/ARCHITECTURE_BASELINE.md",
+      "sha256": "b87c7ab072241258e3ce1427c9f088dae4dbba8ef4b3609e1192e34a44136927"
+    },
+    {
+      "order": 3,
+      "path": "role-boundaries/dashboard-role-boundary.md",
+      "sha256": "1a08792aa7ce425a24440f7fc491a3d8be6e1d35569d1ce678faeb0955d0c1f4"
+    },
+    {
+      "order": 4,
+      "path": "approval-rules/dashboard-approval-gates.md",
+      "sha256": "0b76083a0286ebf0a022b73af009106d7600ea33fd71783ce6644ba61817935c"
+    },
+    {
+      "order": 5,
+      "path": "approval-rules/source/governance/APPROVAL_GATES.md",
+      "sha256": "ac67da4f6e1400f587e130559ada4446b981841e519a0dcd96e6525c374dc117"
+    },
+    {
+      "order": 6,
+      "path": "rules/capability-truth.md",
+      "sha256": "7c8774837462704969f5a1f80b3a22d4e49c3fd7057c69e55e6afbcf784c9355"
+    },
+    {
+      "order": 7,
+      "path": "rules/source/governance/PERMISSIONS.md",
+      "sha256": "e39d8ca59fa22e956b524cd2277faa6534545f062764777ff8d3d2cac8023549"
+    },
+    {
+      "order": 8,
+      "path": "sop/dashboard-runtime-sop.md",
+      "sha256": "ce27086f52767378a4bfd4eff5ccc714deb2a273bfbe73b40becc9028e4e9ab6"
+    },
+    {
+      "order": 9,
+      "path": "sop/source/sop/01_CAMPAIGN_INTAKE.md",
+      "sha256": "473002487e67d4c8cea741d4b1ad00bcb975d48464c34dee50917e1bc3b80e6e"
+    },
+    {
+      "order": 10,
+      "path": "sop/source/sop/02_PREFLIGHT_AUDIT.md",
+      "sha256": "c73d8940c8f8942f5598f4078e9c888a935844198af3c23e3d7b5ba4984bd3d3"
+    },
+    {
+      "order": 11,
+      "path": "sop/source/sop/03_EXECUTION_PLANNING.md",
+      "sha256": "1047e042e956171165814a587a2da232ef22c9fd4281b3757991fe3cea695485"
+    },
+    {
+      "order": 12,
+      "path": "sop/source/sop/05_LAUNCH_AND_APPROVAL.md",
+      "sha256": "d0351f6b0a19bc6d887357780a3b77344d81c9f9c19d401886eea01c0d6b40cf"
+    },
+    {
+      "order": 13,
+      "path": "sop/source/sop/06_MONITORING_AND_DIAGNOSIS.md",
+      "sha256": "1e4a96b82042397bfcf8e81c53393bf934b617947c2fdd9527327698d4084e69"
+    },
+    {
+      "order": 14,
+      "path": "sop/source/sop/07_OPTIMIZATION.md",
+      "sha256": "c8c480c3c512720bdcaacfaf4aa0fe8accae3bdcd37ac9c2ef87f46724b3af88"
+    },
+    {
+      "order": 15,
+      "path": "sop/source/sop/08_REPORTING_AND_LEARNING.md",
+      "sha256": "cb0bdcf132acfb9316353969f6248cc34b9fa2221d8c454865ce85659b44c2e6"
+    },
+    {
+      "order": 16,
+      "path": "skills/dashboard-runtime-skills.md",
+      "sha256": "87db8aaf8e798e0a9d37e7fed8258f5496180633c3d364a94930943e365b5d8a"
+    },
+    {
+      "order": 17,
+      "path": "skills/source/core/KPI_MODEL.md",
+      "sha256": "baa800925571cd036b7d1d28fc335416555a377ce2b330040d782c05e27155e0"
+    },
+    {
+      "order": 18,
+      "path": "tools/capability-manifest.v1.json",
+      "sha256": "9003bcfd6b476fbdbbfa46979a84554cd1c7e5ff5c767bedebdf74c4e91d5d6e"
+    },
+    {
+      "order": 19,
+      "path": "tools/public-tool-allowlist.v1.json",
+      "sha256": "bbea73f2bf4d0e53c1089d4ae63182e6af14e6b03594f09a26f465c181ed1cde"
+    }
+  ]
+}

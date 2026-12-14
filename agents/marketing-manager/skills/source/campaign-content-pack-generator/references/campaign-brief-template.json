@@ -1,0 +1,54 @@
+{
+  "source_checks": {
+    "company_brain": "needs_human_confirmation",
+    "operating_sop": "checked",
+    "current_campaign": "needs_human_confirmation",
+    "company_identity": "needs_human_confirmation",
+    "reference_fallback_used": false
+  },
+  "campaign_name": "needs_human_confirmation",
+  "campaign_type": "needs_human_confirmation",
+  "marketing_goal": "needs_human_confirmation",
+  "relationship_to_current_goal": "needs_human_confirmation",
+  "target_audience": "needs_human_confirmation",
+  "customer_journey_stage": "needs_human_confirmation",
+  "content_angle": "needs_human_confirmation",
+  "core_message": "needs_human_confirmation",
+  "cta_text": "needs_human_confirmation",
+  "cta_destination": "needs_human_confirmation",
+  "offer": {
+    "product_or_service": "needs_human_confirmation",
+    "price_or_no_public_price": "needs_human_confirmation",
+    "availability_or_no_limit": "needs_human_confirmation",
+    "commercial_terms_or_not_applicable": "needs_human_confirmation"
+  },
+  "schedule": {
+    "date_or_not_applicable": "needs_human_confirmation",
+    "time_or_not_applicable": "needs_human_confirmation",
+    "location_or_not_applicable": "needs_human_confirmation",
+    "deadline_or_no_deadline": "needs_human_confirmation"
+  },
+  "channels": [],
+  "formats": [],
+  "language": "needs_human_confirmation",
+  "claims_confirmation": "needs_human_confirmation",
+  "confirmed_claims": [],
+  "prohibited_claims": [],
+  "asset_authorization": {
+    "status": "needs_human_confirmation",
+    "assets": []
+  },
+  "brand_guidelines": {
+    "tone": "needs_human_confirmation",
+    "visual": "needs_human_confirmation",
+    "asset_rule": "needs_human_confirmation"
+  },
+  "kpi": {
+    "status": "needs_human_confirmation",
+    "definitions": []
+  },
+  "dependencies": [],
+  "approval_owner": "needs_human_confirmation",
+  "brief_status": "Draft",
+  "external_execution": "Not authorized"
+}

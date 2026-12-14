@@ -1,0 +1,20 @@
+DROP TABLE IF EXISTS activity_events;
+DROP TABLE IF EXISTS message_assets;
+DROP TABLE IF EXISTS messages;
+DROP TABLE IF EXISTS conversations;
+DROP TABLE IF EXISTS handoffs;
+DROP TABLE IF EXISTS approvals;
+DROP TABLE IF EXISTS agent_output_assets;
+DROP TABLE IF EXISTS agent_outputs;
+DROP TABLE IF EXISTS agent_runs;
+DROP TABLE IF EXISTS tasks;
+DROP TABLE IF EXISTS company_brain_entry_assets;
+DROP TABLE IF EXISTS company_brain_entries;
+DROP TABLE IF EXISTS asset_references;
+ALTER TABLE IF EXISTS campaigns DROP CONSTRAINT IF EXISTS campaigns_current_stage_fk;
+DROP TABLE IF EXISTS campaign_stages;
+DROP TABLE IF EXISTS campaigns;
+DROP TABLE IF EXISTS agent_registry;
+DROP TABLE IF EXISTS company_brains;
+DROP TABLE IF EXISTS schema_migrations;
+

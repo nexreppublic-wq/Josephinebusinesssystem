@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "agents": [
+    {
+      "agentId": "marketing-manager",
+      "displayName": "AI Marketing Manager",
+      "packageVersion": "1.0.0",
+      "manifestSchemaVersion": "1.0.0",
+      "packagePath": "agents/marketing-manager",
+      "status": "LIVE",
+      "capabilities": [],
+      "installedAt": "2026-09-15T00:00:00+08:00"
+    },
+    {
+      "agentId": "brand-ambassador",
+      "displayName": "AI Brand Ambassador",
+      "packageVersion": "1.0.0",
+      "manifestSchemaVersion": "1.0.0",
+      "packagePath": "agents/brand-ambassador",
+      "status": "LIVE",
+      "capabilities": ["creative-package", "rights-consent-gates", "revision-loop"],
+      "installedAt": "2026-09-15T00:00:00+08:00"
+    },
+    {
+      "agentId": "ads-specialist",
+      "displayName": "AI Ads Specialist",
+      "packageVersion": "1.0.0",
+      "manifestSchemaVersion": "1.0.0",
+      "packagePath": "agents/ads-specialist",
+      "status": "LIVE",
+      "capabilities": ["campaign-intake", "ads-analysis", "ads-recommendations", "ads-launch-preparation", "performance-monitoring", "optimization"],
+      "installedAt": "2026-09-16T00:00:00+08:00"
+    },
+    {
+      "agentId": "sales-consultant",
+      "displayName": "AI Sales Consultant",
+      "packageVersion": "0.3.4",
+      "manifestSchemaVersion": "1.0.0",
+      "packagePath": "agents/sales-consultant",
+      "status": "LIVE",
+      "capabilities": ["sales-qualification", "intent-classification", "follow-up", "human-handoff", "company-brain-grounding", "local-preview"],
+      "installedAt": "2026-09-30T00:00:00+08:00"
+    }
+  ],
+  "updatedAt": "2026-09-30T00:00:00+08:00"
+}

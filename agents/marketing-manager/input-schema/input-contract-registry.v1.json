@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "contracts": [
+    {
+      "name": "marketing-manager-task",
+      "version": "1.0.0",
+      "schema": "input-schema/v1/marketing-manager-task.schema.ts",
+      "taskTypes": [
+        "campaign-brief",
+        "marketing-strategy-action-plan",
+        "kpi-plan",
+        "content-direction",
+        "ai-employee-task-brief"
+      ],
+      "sourceFiles": [
+        "input-schema/source/customization/COMPANY-CUSTOMIZATION-VARIABLES.json",
+        "input-schema/source/customization/MISSING-INPUT-RULES.md",
+        "input-schema/source/customization/VARIABLES-CATALOG.md"
+      ]
+    },
+    {
+      "name": "company-brain-context",
+      "version": "1.0.0",
+      "schema": "schemas/company-brain/v1/company-brain-version.schema.ts",
+      "sourceFiles": ["rules/source/core/COMPANY-BRAIN-READING-RULES.md"]
+    }
+  ]
+}

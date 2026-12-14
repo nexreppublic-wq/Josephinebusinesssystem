@@ -1,0 +1,74 @@
+{
+  "contractVersion": "1.0.0",
+  "runtimeAuthority": "company_brain_versions",
+  "runtimeVersionAuthority": "STUDENT_CONSUMER",
+  "portablePackageMaySetRuntimeVersion": false,
+  "autoActivate": false,
+  "lifecycle": ["PACKAGE", "VALIDATE", "DRAFT", "HUMAN_REVIEW", "ACTIVATE", "VERSION_ARCHIVE", "ROLE_PROJECTION"],
+  "humanReviewBinding": {
+    "required": ["packageId", "packageDigest", "draftDigest", "reviewer", "decision", "reviewedAt"],
+    "allowedDecisions": ["APPROVED", "REJECTED"],
+    "approvalMustMatchExactDraftDigest": true,
+    "approvalMayNotBeReusedForDifferentPackageOrDraft": true
+  },
+  "freshnessReview": {
+    "requiredForKnowledgeType": ["operating"],
+    "requiredQuestionRefs": [
+      "products.availability",
+      "pricing.promotion",
+      "pricing.promotion_validity",
+      "ads.ad_budget",
+      "claims.claim_validity",
+      "emp_marketing.m_resource_limits",
+      "emp_marketing.m_stop_rules",
+      "emp_ads.a_budget_limit",
+      "emp_ads.a_benchmark",
+      "emp_ads.a_optimization_window"
+    ],
+    "staleOrUnconfirmedResult": "ASK_HUMAN"
+  },
+  "identityRules": {
+    "companyId": "STABLE_BUSINESS_IDENTITY",
+    "packageId": "IMMUTABLE_HUMAN_CONFIRMED_SNAPSHOT_IDENTITY",
+    "businessNameMayBeIdentity": false,
+    "legalNameMayBeIdentity": false
+  },
+  "integrityRules": {
+    "algorithm": "SHA-256",
+    "canonicalization": "RFC8785-JCS",
+    "digestCoverage": "TOP_LEVEL_EXCLUDING_INTEGRITY",
+    "consumerMustRecompute": true,
+    "declaredDigestAloneIsSufficient": false
+  },
+  "idempotencyRules": [
+    {
+      "condition": "same packageId AND same digest",
+      "result": "IDEMPOTENT_NO_NEW_BRAIN_VERSION"
+    },
+    {
+      "condition": "same packageId AND different digest",
+      "result": "CONFLICT_FAIL"
+    },
+    {
+      "condition": "same companyId AND same brainRevision AND different digest",
+      "result": "CONFLICT_FAIL"
+    },
+    {
+      "condition": "different approved packageId OR brainRevision",
+      "result": "CREATE_NEW_DRAFT_ONLY"
+    }
+  ],
+  "activeBrainRules": {
+    "importMayOverwriteActive": false,
+    "validationMayActivate": false,
+    "draftCreationMayActivate": false,
+    "activationRequiresApprovedReviewBinding": true,
+    "existingActiveIsArchivedOnlyInsideAuthorizedActivationTransaction": true
+  },
+  "sourceConflictRules": {
+    "silentOverwrite": false,
+    "highRiskConflictResult": "HUMAN_REVIEW_REQUIRED",
+    "conflictingFactsRemainUnconfirmed": true
+  }
+}
+

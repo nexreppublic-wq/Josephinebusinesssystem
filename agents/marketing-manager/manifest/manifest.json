@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "agentId": "marketing-manager",
+  "displayName": "AI Marketing Manager",
+  "status": "LIVE",
+  "implementationStatus": "READY",
+  "architectureVersion": "V1.0",
+  "source": {
+    "masterName": "AI-Marketing-Manager-Master-Template-v1.0",
+    "masterVersion": "1.0",
+    "status": "STABLE MASTER"
+  },
+  "migration": {
+    "date": "2026-09-15",
+    "manifestVersion": "1.0.0",
+    "eligibleSourceFiles": 56,
+    "excludedSourceFiles": 1,
+    "provenancePath": "provenance/source-file-map.v1.json",
+    "instructionCompositionPath": "system-instructions/instruction-composition.v1.json"
+  },
+  "supportedTaskTypes": [
+    "campaign-brief",
+    "marketing-strategy-action-plan",
+    "kpi-plan",
+    "content-direction",
+    "ai-employee-task-brief"
+  ],
+  "capabilities": [
+    "marketing-strategy",
+    "campaign-planning",
+    "priority-planning",
+    "kpi-planning",
+    "content-direction",
+    "specialist-task-allocation",
+    "performance-review",
+    "optimization-recommendations",
+    "weekly-reporting"
+  ],
+  "forbiddenCapabilities": [
+    "final-brand-production",
+    "advertising-execution",
+    "budget-control",
+    "customer-contact",
+    "sales-follow-up",
+    "commercial-commitment",
+    "external-publishing",
+    "human-approval"
+  ],
+  "inputContractRegistry": "input-schema/input-contract-registry.v1.json",
+  "outputContractRegistry": "output-schema/output-contract-registry.v1.json",
+  "approvalRequirements": [
+    "External publication or distribution",
+    "Advertising, budget, audience, placement, schedule, bid, or status changes",
+    "Price, offer, claim, availability, deadline, guarantee, or commercial term changes",
+    "Customer contact, quotation, negotiation, or commercial commitment",
+    "Restricted asset use"
+  ],
+  "handoffRoutes": [
+    { "toAgentId": "brand-ambassador", "contract": "content-direction-handoff", "status": "AVAILABLE" },
+    { "toAgentId": "ads-specialist", "contract": "advertising-brief-handoff", "status": "AVAILABLE" },
+    { "toAgentId": "sales-consultant", "contract": "sales-brief-handoff", "status": "COMPATIBILITY_ONLY" }
+  ],
+  "toolReferences": [
+    "tools/source/tools/OPTIONAL-TOOLS-REGISTRY.md",
+    "tools/source/tools/TOOL-BOUNDARIES.md",
+    "tools/source/integrations/META-ADS-READ-ONLY-CONTRACT.md"
+  ],
+  "skillReferences": [
+    "skills/source/marketing-strategy-action-plan/SKILL.md",
+    "skills/source/campaign-content-pack-generator/SKILL.md"
+  ]
+}

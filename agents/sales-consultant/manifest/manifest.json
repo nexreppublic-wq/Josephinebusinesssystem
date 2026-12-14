@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "0.3.1",
+  "agentId": "sales-consultant",
+  "displayName": "AI Sales Consultant",
+  "status": "LIVE",
+  "implementationStatus": "READY",
+  "architectureVersion": "V1.0",
+  "source": { "masterName": "AI Sales Consultant Master", "masterVersion": "0.3.1", "status": "RELEASE_CANDIDATE_WAITING_HUMAN_FINAL_REVIEW" },
+  "migration": {
+    "date": "2026-09-30",
+    "manifestVersion": "1.0.0",
+    "eligibleSourceFiles": 3,
+    "excludedSourceFiles": 2,
+    "provenancePath": "provenance/source-file-map.v1.json",
+    "instructionCompositionPath": "system-instructions/instruction-composition.v1.json"
+  },
+  "supportedTaskTypes": ["sales-conversation"],
+  "capabilities": ["sales-qualification", "intent-classification", "follow-up", "human-handoff", "company-brain-grounding", "local-preview"],
+  "forbiddenCapabilities": ["real-waba", "crm-backend", "production-channel", "production-provider", "automatic-commercial-commitment"],
+  "inputContractRegistry": "input-schema/runtime-requirements.schema.json",
+  "outputContractRegistry": "output-schema/runtime-status.schema.json",
+  "approvalRequirements": [
+    "Approved Student Agent Output before an inbound cross-agent Sales handoff",
+    "Explicit Human action for takeover and Return to AI",
+    "Separate future authorization before any production channel send"
+  ],
+  "handoffRoutes": [{ "toAgentId": "marketing-manager", "contract": "sales-feedback", "status": "COMPATIBILITY_ONLY" }],
+  "toolReferences": ["tools/master-capability-truth.v0.3.1.json", "tools/stable-exports.v1.json"],
+  "skillReferences": ["skills/student-runtime-integration.md"]
+}

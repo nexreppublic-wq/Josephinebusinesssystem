@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-business-system:brand-ambassador:schema:canonical-production-package:0.1",
+  "title": "Canonical Production Package",
+  "allOf": [
+    {"$ref":"../common/entity-envelope.schema.json"},
+    {"type":"object","required":["package_id","creative_brief_id","script_id","storyboard_id","company_brain_snapshot_id","visual_direction_id","generation_units","technical_requirements","rights_profile_ids","disclosure_status","expected_deliverables","raw_asset_return_requirements","qa_criteria"],"properties":{
+      "package_id":{"type":"string"},
+      "creative_brief_id":{"type":"string"},
+      "script_id":{"type":"string"},
+      "storyboard_id":{"type":"string"},
+      "company_brain_snapshot_id":{"type":"string"},
+      "task_fact_override_ids":{"type":"array","items":{"type":"string"}},
+      "identity_id":{"type":["string","null"]},
+      "identity_version":{"type":["string","null"]},
+      "avatar_id":{"type":["string","null"]},
+      "avatar_version":{"type":["string","null"]},
+      "voice_identity_reference":{"type":["string","null"]},
+      "visual_direction_id":{"type":"string"},
+      "generation_units":{"type":"array","items":{"$ref":"generation-unit.schema.json"},"minItems":1},
+      "technical_requirements":{"type":"object"},
+      "audio_dialogue_requirements":{"type":"object"},
+      "rights_profile_ids":{"type":"array","items":{"type":"string"}},
+      "disclosure_status":{"enum":["DISCLOSURE_REQUIRED","DISCLOSURE_NOT_REQUIRED","DISCLOSURE_REVIEW_REQUIRED"]},
+      "expected_deliverables":{"type":"array","items":{"type":"string"},"minItems":1},
+      "raw_asset_return_requirements":{"type":"object"},
+      "qa_criteria":{"type":"array","items":{"type":"string"}}
+    }}
+  ]
+}

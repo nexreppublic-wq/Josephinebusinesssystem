@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "package": "ai-sales-consultant-master",
+  "version": "0.3.1",
+  "imports": [
+    "ai-sales-consultant-master",
+    "ai-sales-consultant-master/mock-runtime",
+    "ai-sales-consultant-master/notification",
+    "ai-sales-consultant-master/presentation",
+    "ai-sales-consultant-master/test-provider",
+    "ai-sales-consultant-master/test-fixtures/appointment-service/company-brain",
+    "ai-sales-consultant-master/test-fixtures/appointment-service/student-workflow"
+  ],
+  "undocumentedDeepImportsAllowed": false
+}

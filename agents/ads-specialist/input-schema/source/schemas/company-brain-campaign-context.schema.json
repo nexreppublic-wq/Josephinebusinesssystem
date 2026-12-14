@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "company-brain-campaign-context.schema.json",
+  "title": "Campaign-Scoped Company Brain Context",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["sourceId", "version", "authorityStatus", "facts", "writeBackStatus"],
+  "properties": {
+    "sourceId": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "minLength": 1 },
+    "authorityStatus": { "const": "AUTHORITATIVE" },
+    "facts": { "type": "object" },
+    "limitations": { "type": "array", "items": { "type": "string" } },
+    "writeBackStatus": { "const": "NOT_AUTHORIZED" }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-business-system:brand-ambassador:schema:rights-and-usage-profile:0.1",
+  "title": "Rights and Usage Profile",
+  "allOf": [
+    {"$ref":"../common/entity-envelope.schema.json"},
+    {"type":"object","required":["rights_profile_id","subject_type","subject_id","rights_status","owner_or_source","consent_evidence_references","approved_usage","commercial_use_allowed","paid_ads_allowed","regions","channels","modification_allowed"],"properties":{
+      "rights_profile_id":{"type":"string"},
+      "subject_type":{"enum":["REAL_IDENTITY","SYNTHETIC_IDENTITY","VOICE","IMAGE","VIDEO","MUSIC","REFERENCE_ASSET","PRODUCT_ASSET","BRAND_ASSET"]},
+      "subject_id":{"type":"string"},
+      "rights_status":{"enum":["RIGHTS_VERIFIED","RIGHTS_UNVERIFIED","NEEDS_RIGHTS_CONFIRMATION","RIGHTS_EXPIRED"]},
+      "owner_or_source":{"type":"string"},
+      "consent_evidence_references":{"type":"array","items":{"$ref":"../common/source-reference.schema.json"}},
+      "approved_usage":{"type":"array","items":{"enum":["ORGANIC","COMMERCIAL","PAID_ADS","OTHER"]},"uniqueItems":true},
+      "commercial_use_allowed":{"type":"boolean"},
+      "paid_ads_allowed":{"type":"boolean"},
+      "regions":{"type":"array","items":{"type":"string"}},
+      "channels":{"type":"array","items":{"type":"string"}},
+      "attribution_requirement":{"type":["string","null"]},
+      "modification_allowed":{"type":"boolean"},
+      "restrictions":{"type":"array","items":{"type":"string"}},
+      "effective_at":{"type":["string","null"],"format":"date-time"},
+      "expires_at":{"type":["string","null"],"format":"date-time"}
+    }}
+  ]
+}

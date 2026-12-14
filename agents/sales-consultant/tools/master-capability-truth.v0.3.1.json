@@ -1,0 +1,14 @@
+{
+  "package": "ai-sales-consultant-master",
+  "version": "0.3.1",
+  "release_status": "RELEASE_CANDIDATE",
+  "human_review": "WAITING_HUMAN_FINAL_REVIEW",
+  "capabilities": {
+    "local_sales_core": "READY",
+    "provider": "TEST_ONLY_NOT_CONNECTED",
+    "waba": "NOT_CONNECTED_NOT_IMPLEMENTED",
+    "crm_backend": "NOT_IMPLEMENTED",
+    "production_channel": "NOT_IMPLEMENTED",
+    "student_usage_cost_integration": "NOT_YET_INTEGRATED"
+  }
+}

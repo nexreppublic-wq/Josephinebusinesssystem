@@ -1,0 +1,8 @@
+{
+  "distribution": "LICENSED_STUDENT",
+  "authority": "https://license-authority-production.up.railway.app",
+  "issuer": "https://license-authority-production.up.railway.app",
+  "publicKeys": {
+    "nexrep-license-20261008-01": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+mOIiHGXACWEmsXwux+5KZksZsNwCDJU5Q1DcltJSjQ=\n-----END PUBLIC KEY-----\n"
+  }
+}

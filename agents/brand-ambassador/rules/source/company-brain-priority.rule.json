@@ -1,0 +1,20 @@
+{
+  "rule_id": "COMPANY_BRAIN_PRIORITY",
+  "version": "0.1",
+  "source_modules": ["05"],
+  "authority_order": ["APPROVED_COMPANY_BRAIN_SNAPSHOT","CONFIRMED_TASK_FACT_OVERRIDE","APPROVED_SUPPORTING_EVIDENCE"],
+  "requirements": {
+    "snapshot_required": true,
+    "unsupported_company_fact_allowed": false,
+    "supporting_evidence_may_override_brain": false,
+    "conflict_action": "CONFLICT_FOUND"
+  },
+  "fact_override": {
+    "allowed_scope_types": ["TASK","ASSET","CAMPAIGN"],
+    "explicit_scope_object_ids_required": true,
+    "campaign_auto_propagation": false,
+    "cross_campaign_propagation": false,
+    "cross_company_namespace_propagation": false,
+    "human_confirmation_required": true
+  }
+}

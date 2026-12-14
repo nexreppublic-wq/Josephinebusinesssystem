@@ -1,0 +1,544 @@
+{
+  "schemaVersion": "1.0.0",
+  "migrationManifestVersion": "1.0.0",
+  "sourceMaster": "AI Ads Specialist Master Template V1.0",
+  "sourceStatus": "FROZEN_IMMUTABLE_BASELINE",
+  "sourceMasterVersion": "1.0",
+  "migrationDate": "2026-09-16",
+  "eligibleSourceFileCount": 40,
+  "excludedFileCount": 82,
+  "eligibleSourceAggregateSha256": "7c88e33781c80e51f2a3fec076756cd93fcfea51a362d04e90f7cbb1bf798946",
+  "sourceFiles": [
+    {
+      "sourcePath": "adapters/meta/CAPABILITY_REGISTRY.v1.json",
+      "targetPath": "tools/source/adapters/meta/CAPABILITY_REGISTRY.v1.json",
+      "sha256": "9d11b8c5ab4a729ab9e17233146fb26d5addf0fcfb5eef019498a2e3fd04dde8"
+    },
+    {
+      "sourcePath": "adapters/meta/connection/PERMISSION_MATRIX.md",
+      "targetPath": "tools/source/adapters/meta/connection/PERMISSION_MATRIX.md",
+      "sha256": "a89b77d8cd65d1f51572c557078ed59db0b0ed69e497a33d22d31cb5b813878f"
+    },
+    {
+      "sourcePath": "adapters/meta/connection/PRE_EXECUTION_CHECK.md",
+      "targetPath": "tools/source/adapters/meta/connection/PRE_EXECUTION_CHECK.md",
+      "sha256": "73a56802f8740ded6ede62feeafb9921d291c7f7f4a78fd3a3aa952437122ed6"
+    },
+    {
+      "sourcePath": "adapters/meta/FUTURE_ACTION_INTERFACE.md",
+      "targetPath": "tools/source/adapters/meta/FUTURE_ACTION_INTERFACE.md",
+      "sha256": "94e24e2bed3c799171d25434cfb4fa2146d709681fa9b4d223aa60fd550c6ac3"
+    },
+    {
+      "sourcePath": "adapters/meta/INTERFACE.md",
+      "targetPath": "tools/source/adapters/meta/INTERFACE.md",
+      "sha256": "d0bb96f235bdbab86c087ca9c99733e1f636df333f4745187c82372760c50bf9"
+    },
+    {
+      "sourcePath": "adapters/meta/META_PREFLIGHT.md",
+      "targetPath": "tools/source/adapters/meta/META_PREFLIGHT.md",
+      "sha256": "d708a8e3fec774c449304d5fa812312b2a84b1305246323e9ab6ef21d368548c"
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-capability-registry.schema.json",
+      "targetPath": "tools/source/adapters/meta/schemas/meta-capability-registry.schema.json",
+      "sha256": "0b9c58ce206746d48e141fb0f423f5c35ef8a1d2632254045f906ba6b43f7021"
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-connection-state.schema.json",
+      "targetPath": "tools/source/adapters/meta/schemas/meta-connection-state.schema.json",
+      "sha256": "5f4325ec6c9896127488aec3154b0e791ceed6c31580dd142878d5d8949dc317"
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-pre-execution-check.schema.json",
+      "targetPath": "tools/source/adapters/meta/schemas/meta-pre-execution-check.schema.json",
+      "sha256": "4d301b3be47188e9a9cbbf91a5a3ad78651f713fd529513e7b80573bdef899c8"
+    },
+    {
+      "sourcePath": "adapters/meta/workflow/student-capability-profile.mjs",
+      "targetPath": "tools/source/adapters/meta/workflow/student-capability-profile.mjs",
+      "sha256": "2055023068d7f82a7850b1189abc63359436131ecfb33d542421a219b2cac31c"
+    },
+    {
+      "sourcePath": "core/KPI_MODEL.md",
+      "targetPath": "skills/source/core/KPI_MODEL.md",
+      "sha256": "baa800925571cd036b7d1d28fc335416555a377ce2b330040d782c05e27155e0"
+    },
+    {
+      "sourcePath": "core/workflow/planning.mjs",
+      "targetPath": "skills/source/core/workflow/planning.mjs",
+      "sha256": "c44e3464f72261eeee225b52f98bdedc2208395818303564988e8024208cab49"
+    },
+    {
+      "sourcePath": "core/workflow/readiness.mjs",
+      "targetPath": "skills/source/core/workflow/readiness.mjs",
+      "sha256": "c92bfc07d3bb02df7b8c025de5fd2836ec31d56a9559520490b185c747d093a9"
+    },
+    {
+      "sourcePath": "core/workflow/reporting-loop.mjs",
+      "targetPath": "skills/source/core/workflow/reporting-loop.mjs",
+      "sha256": "0312f1e176eac801ea8c9c38c2fdb87927bfa962c33cecdc418688b48fb0ac7e"
+    },
+    {
+      "sourcePath": "core/workflow/safety.mjs",
+      "targetPath": "skills/source/core/workflow/safety.mjs",
+      "sha256": "c3ffdb2c0edab2c5001171a0e32308108dd4b9a94345e2a9460aec2f48424a38"
+    },
+    {
+      "sourcePath": "docs/ARCHITECTURE_BASELINE.md",
+      "targetPath": "system-instructions/source/docs/ARCHITECTURE_BASELINE.md",
+      "sha256": "b87c7ab072241258e3ce1427c9f088dae4dbba8ef4b3609e1192e34a44136927"
+    },
+    {
+      "sourcePath": "docs/PHASE_09_OPERATIONAL_WORKFLOW.md",
+      "targetPath": "system-instructions/source/docs/PHASE_09_OPERATIONAL_WORKFLOW.md",
+      "sha256": "0a62dd153596e79841a136f5afe228a24fefb228df38de815411b2fb0bcac36e"
+    },
+    {
+      "sourcePath": "governance/APPROVAL_GATES.md",
+      "targetPath": "approval-rules/source/governance/APPROVAL_GATES.md",
+      "sha256": "ac67da4f6e1400f587e130559ada4446b981841e519a0dcd96e6525c374dc117"
+    },
+    {
+      "sourcePath": "governance/ASK_HUMAN_RULES.md",
+      "targetPath": "rules/source/governance/ASK_HUMAN_RULES.md",
+      "sha256": "186008ebe304d9ac7111383efcd2fb23d7e335391bff70a70cf75860f022b7a5"
+    },
+    {
+      "sourcePath": "governance/CAMPAIGN_STATE_MODEL.md",
+      "targetPath": "rules/source/governance/CAMPAIGN_STATE_MODEL.md",
+      "sha256": "d462a262425945e4e340bddf27aa6d37a75bb8efd495db6b42d64b9ac8f43698"
+    },
+    {
+      "sourcePath": "governance/INCIDENT_AND_ROLLBACK.md",
+      "targetPath": "rules/source/governance/INCIDENT_AND_ROLLBACK.md",
+      "sha256": "6052048fc76470832c1ec9363346e0d07277c0d1f60657a7bc9fe1844dbb1970"
+    },
+    {
+      "sourcePath": "governance/MEASUREMENT_INTEGRITY.md",
+      "targetPath": "rules/source/governance/MEASUREMENT_INTEGRITY.md",
+      "sha256": "c67254d3b6dfc8f1945437f89f4c40c2884776bf818c0d829859e9ed435c1ab2"
+    },
+    {
+      "sourcePath": "governance/PERMISSIONS.md",
+      "targetPath": "rules/source/governance/PERMISSIONS.md",
+      "sha256": "e39d8ca59fa22e956b524cd2277faa6534545f062764777ff8d3d2cac8023549"
+    },
+    {
+      "sourcePath": "governance/PRIVACY_AND_DATA.md",
+      "targetPath": "rules/source/governance/PRIVACY_AND_DATA.md",
+      "sha256": "88f092f365915f5cf43c41094a49bf89228a978e504180302a94c390b353a29e"
+    },
+    {
+      "sourcePath": "README.md",
+      "targetPath": "provenance/source/README.md",
+      "sha256": "ecdbc668d210cc71eaea2461e4776bdbb3c4f5ef84842959d4a32665f28061ce"
+    },
+    {
+      "sourcePath": "schemas/action-package.schema.json",
+      "targetPath": "output-schema/source/schemas/action-package.schema.json",
+      "sha256": "314eb41748716444d3f685f3337ab29b06474e056128d1dd267f98e1e8bf820b"
+    },
+    {
+      "sourcePath": "schemas/ads-execution-plan.schema.json",
+      "targetPath": "output-schema/source/schemas/ads-execution-plan.schema.json",
+      "sha256": "d3787933ed9698a3bfc5c8ab05274081c55fef9e5a23a0c33728348c6fc720fd"
+    },
+    {
+      "sourcePath": "schemas/company-brain-campaign-context.schema.json",
+      "targetPath": "input-schema/source/schemas/company-brain-campaign-context.schema.json",
+      "sha256": "153af4f22aa761e795b3919a622b17b8198c0c6f131e4bc33e5e5f1556351841"
+    },
+    {
+      "sourcePath": "schemas/creative-handoff.schema.json",
+      "targetPath": "input-schema/source/schemas/creative-handoff.schema.json",
+      "sha256": "b0ae01d9eb7c4fbaec4f0fd7ea4d9608dcdd556cdc3e5b80af34a5de68c9220f"
+    },
+    {
+      "sourcePath": "schemas/marketing-handoff.schema.json",
+      "targetPath": "input-schema/source/schemas/marketing-handoff.schema.json",
+      "sha256": "503daddf1865c3fcaaadb94823039a3e3880b9168c5b88a0b4dc195602114bed"
+    },
+    {
+      "sourcePath": "schemas/performance-report.schema.json",
+      "targetPath": "output-schema/source/schemas/performance-report.schema.json",
+      "sha256": "ae0c975b7e361ff34cf949abe12c0784f3f084d796524af29f01df97525d721e"
+    },
+    {
+      "sourcePath": "schemas/preflight-readiness-report.schema.json",
+      "targetPath": "output-schema/source/schemas/preflight-readiness-report.schema.json",
+      "sha256": "16017daec28957f1f9515e9122e54fb0595612cd83a5b3ce460b543afba0afab"
+    },
+    {
+      "sourcePath": "sop/01_CAMPAIGN_INTAKE.md",
+      "targetPath": "sop/source/sop/01_CAMPAIGN_INTAKE.md",
+      "sha256": "473002487e67d4c8cea741d4b1ad00bcb975d48464c34dee50917e1bc3b80e6e"
+    },
+    {
+      "sourcePath": "sop/02_PREFLIGHT_AUDIT.md",
+      "targetPath": "sop/source/sop/02_PREFLIGHT_AUDIT.md",
+      "sha256": "c73d8940c8f8942f5598f4078e9c888a935844198af3c23e3d7b5ba4984bd3d3"
+    },
+    {
+      "sourcePath": "sop/03_EXECUTION_PLANNING.md",
+      "targetPath": "sop/source/sop/03_EXECUTION_PLANNING.md",
+      "sha256": "1047e042e956171165814a587a2da232ef22c9fd4281b3757991fe3cea695485"
+    },
+    {
+      "sourcePath": "sop/04_CAMPAIGN_BUILD.md",
+      "targetPath": "sop/source/sop/04_CAMPAIGN_BUILD.md",
+      "sha256": "b355744f1db5957405087b5f372efb740882c1fa78fb99eee1ff6963e34e6663"
+    },
+    {
+      "sourcePath": "sop/05_LAUNCH_AND_APPROVAL.md",
+      "targetPath": "sop/source/sop/05_LAUNCH_AND_APPROVAL.md",
+      "sha256": "d0351f6b0a19bc6d887357780a3b77344d81c9f9c19d401886eea01c0d6b40cf"
+    },
+    {
+      "sourcePath": "sop/06_MONITORING_AND_DIAGNOSIS.md",
+      "targetPath": "sop/source/sop/06_MONITORING_AND_DIAGNOSIS.md",
+      "sha256": "1e4a96b82042397bfcf8e81c53393bf934b617947c2fdd9527327698d4084e69"
+    },
+    {
+      "sourcePath": "sop/07_OPTIMIZATION.md",
+      "targetPath": "sop/source/sop/07_OPTIMIZATION.md",
+      "sha256": "c8c480c3c512720bdcaacfaf4aa0fe8accae3bdcd37ac9c2ef87f46724b3af88"
+    },
+    {
+      "sourcePath": "sop/08_REPORTING_AND_LEARNING.md",
+      "targetPath": "sop/source/sop/08_REPORTING_AND_LEARNING.md",
+      "sha256": "cb0bdcf132acfb9316353969f6248cc34b9fa2221d8c454865ce85659b44c2e6"
+    }
+  ],
+  "excludedFiles": [
+    {
+      "sourcePath": "adapters/meta/connection/ACCOUNT_IDENTITY_VERIFICATION.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/connection/CLASSROOM_FALLBACK.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/connection/CONNECTION_STATE_MODEL.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/connection/CREDENTIAL_HANDLING.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/connection/STUDENT_DEPLOYMENT_PLAN.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/connection/THREAT_MODEL.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/connector/connector.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/METRICS_DICTIONARY.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/METRICS_DICTIONARY.v1.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/POLICY_AND_SPECIAL_CATEGORIES.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-action-request.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-ads-build-package.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-campaign-create-v26-non-campaign-budget.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-execution-authorization.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-execution-receipt.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-metrics-dictionary.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/schemas/meta-preflight-extension.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/STATE_TRANSLATION.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/student/readonly-cli.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/student/schemas/meta-ad-build-package.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/student/schemas/meta-creative-build-package.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/meta/UNIVERSAL_TO_META_MAPPING.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "adapters/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/diagnosis/diagnose-stdin.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/diagnosis/diagnosis-engine.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/diagnosis/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/diagnosis/student-summary.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/authority.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/build-coordinator.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/capability-gate.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/creative-coordination.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/handoff-router.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/index.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/orchestrator.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/student-localization.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "core/workflow/student-presenter.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "deployment/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "deployment/student-deployment-config.template.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "deployment/student-deployment.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "release/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "release/STUDENT_TEMPLATE_RELEASE_MANIFEST.v1.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "release/validate-student-template.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/ads-diagnosis-report.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/ads-readiness-result.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/ads-specialist-marketing-handoff.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/approval.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/build-package-manifest.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/campaign-candidate-discovery.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/campaign-candidate-summary.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/campaign-intake-record.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/campaign-state.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/capability-gate-result.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/creative-asset-intake-result.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/creative-refresh-handoff.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/creative-requirements-handoff.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/diagnosis-input.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/employee-handoff-bundle.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/execution-receipt.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/learning-candidate.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/operational-workflow-run.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/sales-context-handoff.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/student-deployment-config.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/student-diagnosis-summary.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/student-operational-summary.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "schemas/student-template-release-manifest.schema.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "sop/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/DIAGNOSIS_REPORTING.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/FIRST_RUN.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/META_CONNECTION_READINESS.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/OPERATIONAL_WORKFLOW.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/runtime.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/start.mjs",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/starter-inputs/brand-ambassador-creative-handoff.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/starter-inputs/company-brain.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/starter-inputs/marketing-manager-brief.json",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/starter-inputs/README.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/STUDENT_WORKFLOW.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    },
+    {
+      "sourcePath": "student/WRITE_WORKFLOW.md",
+      "reason": "Excluded from Dashboard Runtime Package: not required for approved ANALYZE/RECOMMEND/PREPARE scope or is development/execution evidence."
+    }
+  ]
+}
+

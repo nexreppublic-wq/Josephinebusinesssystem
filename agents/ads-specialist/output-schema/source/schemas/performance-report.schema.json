@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "performance-report.schema.json",
+  "title": "Ads Specialist Performance Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "campaignId", "campaignStatus", "reportingWindow", "dataFreshness",
+    "approvedBusinessKpi", "actualPlatformData", "calculatedMetrics",
+    "platformDiagnosticMetrics", "measurementLimitations", "observedFacts",
+    "diagnosis", "confidence", "missingEvidence", "risks", "recommendedActions",
+    "approvalStatus", "executedActions", "executionResults", "unresolvedQuestions"
+  ],
+  "properties": {
+    "campaignId": { "type": "string", "minLength": 1 },
+    "campaignStatus": { "type": "string", "minLength": 1 },
+    "reportingWindow": { "type": "string", "minLength": 1 },
+    "dataFreshness": { "type": "string", "format": "date-time" },
+    "approvedBusinessKpi": { "type": "string", "minLength": 1 },
+    "businessOutcomeData": { "type": ["object", "null"] },
+    "actualPlatformData": { "type": ["object", "null"] },
+    "calculatedMetrics": { "type": "object" },
+    "platformDiagnosticMetrics": { "type": "object" },
+    "measurementLimitations": { "type": "array", "items": { "type": "string" } },
+    "observedFacts": { "type": "array", "items": { "type": "string" } },
+    "diagnosis": { "type": "array", "items": { "type": "string" } },
+    "confidence": { "type": "string", "enum": ["LOW", "MEDIUM", "HIGH"] },
+    "alternativeExplanations": { "type": "array", "items": { "type": "string" } },
+    "missingEvidence": { "type": "array", "items": { "type": "string" } },
+    "risks": { "type": "array", "items": { "type": "string" } },
+    "recommendedActions": { "type": "array", "items": { "type": "string" } },
+    "approvalStatus": { "type": "array", "items": { "type": "string" } },
+    "executedActions": { "type": "array", "items": { "type": "string" } },
+    "executionResults": { "type": "array", "items": { "type": "string" } },
+    "unresolvedQuestions": { "type": "array", "items": { "type": "string" } },
+    "learningCandidates": { "type": "array", "items": { "type": "string" } },
+    "strategicEscalation": { "type": "array", "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Campaign Content Pack Generator"
+  short_description: "Generate complete draft marketing packs from confirmed briefs"
+  default_prompt: "Use $campaign-content-pack-generator to produce a complete draft Marketing Content Pack from the learner company's confirmed Campaign Brief."
+

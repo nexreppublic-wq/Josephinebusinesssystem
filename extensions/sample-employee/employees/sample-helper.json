@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "sample-helper",
+  "displayName": "小帮手 / Helper",
+  "role": "范本 AI 员工：按设定文件回答常见问题，并整理接下来 7 天的预约报告。只读，不调用 AI，不发消息，不建广告，不改资料。",
+  "brainProfile": "sales",
+  "brainModules": ["faq"],
+  "tools": ["booking.read"],
+  "maxOutputTokens": 600,
+  "maxTaskCostUSD": 0.01
+}

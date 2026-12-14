@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "contracts": [{
+    "outputType": "creative-package",
+    "version": "1.0.0",
+    "format": "STRUCTURED_JSON",
+    "runtimeSchema": "output-schema/v1/creative-package.schema.ts",
+    "sourceFiles": [
+      "output-schema/source/content-idea.schema.json",
+      "output-schema/source/copy-package.schema.json",
+      "output-schema/source/short-video-script.schema.json",
+      "output-schema/source/storyboard.schema.json",
+      "output-schema/source/visual-direction.schema.json"
+    ]
+  }]
+}

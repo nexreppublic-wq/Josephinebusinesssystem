@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "contracts": [
+    {
+      "outputType": "campaign-brief",
+      "version": "1.0.0",
+      "format": "STRUCTURED_JSON",
+      "runtimeSchema": "output-schema/v1/campaign-brief.schema.ts",
+      "sourceFiles": [
+        "output-schema/source/campaign/CAMPAIGN-BRIEF-SCHEMA.json",
+        "output-schema/source/campaign/CAMPAIGN-BRIEF-TEMPLATE.json"
+      ]
+    },
+    {
+      "outputType": "marketing-strategy-action-plan",
+      "version": "1.0.0",
+      "format": "APPROVED_TEMPLATE_DOCUMENT",
+      "runtimeSchema": "output-schema/v1/document-contracts.schema.ts",
+      "sourceFiles": [
+        "output-schema/source/templates/MARKETING-STRATEGY-ACTION-PLAN-TEMPLATE.md",
+        "sop/source/core/MARKETING-STRATEGY-ACTION-PLAN-WORKFLOW.md"
+      ]
+    },
+    {
+      "outputType": "kpi-plan",
+      "version": "1.0.0",
+      "format": "APPROVED_TEMPLATE_DOCUMENT",
+      "runtimeSchema": "output-schema/v1/document-contracts.schema.ts",
+      "sourceFiles": ["output-schema/source/templates/KPI-PLAN-TEMPLATE.md"]
+    },
+    {
+      "outputType": "content-direction",
+      "version": "1.0.0",
+      "format": "APPROVED_TEMPLATE_DOCUMENT",
+      "runtimeSchema": "output-schema/v1/document-contracts.schema.ts",
+      "sourceFiles": ["output-schema/source/templates/CONTENT-DIRECTION-TEMPLATE.md"]
+    },
+    {
+      "outputType": "ai-employee-task-brief",
+      "version": "1.0.0",
+      "format": "APPROVED_TEMPLATE_DOCUMENT",
+      "runtimeSchema": "output-schema/v1/document-contracts.schema.ts",
+      "sourceFiles": [
+        "output-schema/source/templates/AI-EMPLOYEE-TASK-BRIEF-TEMPLATE.md",
+        "handoff-contract/source/core/AI-EMPLOYEE-COLLABORATION.md"
+      ]
+    },
+    {
+      "outputType": "marketing-content-pack",
+      "version": "1.0.0",
+      "format": "APPROVED_SKILL_DOCUMENT",
+      "runtimeSchema": "output-schema/v1/document-contracts.schema.ts",
+      "sourceFiles": [
+        "skills/source/campaign-content-pack-generator/references/content-pack-template.md",
+        "skills/source/campaign-content-pack-generator/scripts/validate_content_pack.py"
+      ]
+    },
+    {
+      "outputType": "weekly-marketing-manager-report",
+      "version": "1.0.0",
+      "format": "DOCUMENTED_STRUCTURED_OUTPUT",
+      "runtimeSchema": "output-schema/v1/document-contracts.schema.ts",
+      "sourceFiles": ["sop/source/core/OPERATING-MANUAL-v1.0.md"]
+    }
+  ]
+}

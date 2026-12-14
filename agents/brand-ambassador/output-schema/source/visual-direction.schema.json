@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-business-system:brand-ambassador:schema:visual-direction:0.1",
+  "title": "Visual Direction",
+  "allOf": [
+    {"$ref":"../common/entity-envelope.schema.json"},
+    {"type":"object","required":["creative_brief_id","visual_concept","art_direction","composition","platform_crop_safety","prohibited_visual_elements"],"properties":{
+      "creative_brief_id":{"type":"string"},
+      "visual_concept":{"type":"string"},
+      "art_direction":{"type":"string"},
+      "color_direction":{"type":["string","null"]},
+      "lighting":{"type":["string","null"]},
+      "environment":{"type":["string","null"]},
+      "props":{"type":"array","items":{"type":"string"}},
+      "composition":{"type":"string"},
+      "camera_angle":{"type":["string","null"]},
+      "camera_movement":{"type":["string","null"]},
+      "wardrobe":{"type":["string","null"]},
+      "expression":{"type":["string","null"]},
+      "product_presentation":{"type":["string","null"]},
+      "text_safe_zone":{"type":["string","null"]},
+      "platform_crop_safety":{"type":"string"},
+      "scene_continuity":{"type":"array","items":{"type":"string"}},
+      "brand_elements":{"type":"array","items":{"type":"string"}},
+      "identity_locks":{"type":"array","items":{"type":"string"}},
+      "reference_restrictions":{"type":"array","items":{"type":"string"}},
+      "prohibited_visual_elements":{"type":"array","items":{"type":"string"}}
+    }}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meta-connection-state.schema.json",
+  "title": "Meta Connection State Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["connectionReference", "deploymentContext", "state", "checkedAt", "evidence", "actionAuthorizationStatus"],
+  "properties": {
+    "connectionReference": { "type": "string", "minLength": 1 },
+    "deploymentContext": { "type": "string", "enum": ["DEVELOPER_TEST", "STUDENT"] },
+    "state": {
+      "type": "string",
+      "enum": [
+        "NOT_CONNECTED", "CONNECTION_SETUP_REQUIRED", "AUTHENTICATING",
+        "CONNECTED_UNVERIFIED", "CONNECTED_READ_ONLY", "CONNECTED_PREPARE_CAPABLE",
+        "CONNECTED_EXECUTE_CAPABLE", "PERMISSION_INSUFFICIENT", "TOKEN_EXPIRED",
+        "TOKEN_REVOKED", "ACCOUNT_ACCESS_LOST", "CONNECTION_ERROR", "DISCONNECTED"
+      ]
+    },
+    "previousState": { "type": ["string", "null"] },
+    "checkedAt": { "type": "string", "format": "date-time" },
+    "lastSuccessfulVerificationAt": { "type": ["string", "null"], "format": "date-time" },
+    "credentialReference": { "type": ["string", "null"] },
+    "credentialOwnerRole": { "type": ["string", "null"] },
+    "scopeSummary": { "type": "array", "items": { "type": "string" } },
+    "accountContextReference": { "type": ["string", "null"] },
+    "evidence": { "type": "array", "items": { "type": "string" } },
+    "redactedErrorCode": { "type": ["string", "null"] },
+    "actionAuthorizationStatus": { "type": "string", "enum": ["NOT_EVALUATED", "NOT_AUTHORIZED", "SEPARATE_CHECK_REQUIRED"] }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "rule_id": "ROLE_BOUNDARY",
+  "version": "0.1",
+  "source_modules": ["01","03","04"],
+  "owner_by_domain": {
+    "marketing_strategy": "AI_MARKETING_MANAGER",
+    "campaign_strategy": "AI_MARKETING_MANAGER",
+    "marketing_kpi": "AI_MARKETING_MANAGER",
+    "marketing_calendar": "AI_MARKETING_MANAGER",
+    "creative_production": "AI_BRAND_AMBASSADOR",
+    "campaign_structure": "AI_ADS_SPECIALIST",
+    "budget": "AI_ADS_SPECIALIST",
+    "targeting": "AI_ADS_SPECIALIST",
+    "bidding": "AI_ADS_SPECIALIST",
+    "ads_optimization": "AI_ADS_SPECIALIST",
+    "lead_follow_up": "AI_SALES_CONSULTANT",
+    "objection_handling": "AI_SALES_CONSULTANT",
+    "closing": "AI_SALES_CONSULTANT"
+  },
+  "brand_ambassador_allowed": ["content_creative","copywriting","short_video_script","storyboard","visual_direction","production_prompt","digital_identity_usage","digital_avatar_usage","production_workflow","editing_workflow","creative_qa","production_qa","creative_asset_handoff"],
+  "on_violation": "OUT_OF_SCOPE_AND_ROUTE",
+  "partial_execution_allowed": true
+}

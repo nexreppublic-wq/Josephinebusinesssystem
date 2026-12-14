@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "agentId": "ads-specialist",
+  "displayName": "AI Ads Specialist",
+  "status": "LIVE",
+  "implementationStatus": "READY",
+  "architectureVersion": "V1.0",
+  "source": {
+    "masterName": "AI Ads Specialist Master Template V1.0",
+    "masterVersion": "1.0",
+    "status": "FROZEN_IMMUTABLE_BASELINE"
+  },
+  "migration": {
+    "date": "2026-09-16",
+    "manifestVersion": "1.0.0",
+    "eligibleSourceFiles": 40,
+    "excludedSourceFiles": 82,
+    "provenancePath": "provenance/source-file-map.v1.json",
+    "instructionCompositionPath": "system-instructions/instruction-composition.v1.json"
+  },
+  "supportedTaskTypes": ["ads-setup-package"],
+  "capabilities": [
+    "campaign-intake", "ads-analysis", "ads-recommendations", "ads-launch-preparation",
+    "performance-monitoring", "optimization"
+  ],
+  "forbiddenCapabilities": [
+    "campaign-strategy-ownership", "final-creative-production", "sales-follow-up",
+    "meta-write", "meta-create", "meta-launch", "automatic-platform-changes", "real-ad-spend"
+  ],
+  "inputContractRegistry": "input-schema/input-contract-registry.v1.json",
+  "outputContractRegistry": "output-schema/output-contract-registry.v1.json",
+  "approvalRequirements": [
+    "Human-approved Campaign Brief and Creative Package before Ads Runtime",
+    "Human Ads Launch Approval after every Ads Setup Package",
+    "Separate verified runtime tool and action-matched execution contract before any future Meta WRITE"
+  ],
+  "handoffRoutes": [
+    { "toAgentId": "sales-consultant", "contract": "future-lead", "status": "COMPATIBILITY_ONLY" }
+  ],
+  "toolReferences": [
+    "tools/capability-manifest.v1.json", "tools/public-tool-allowlist.v1.json"
+  ],
+  "skillReferences": ["skills/dashboard-runtime-skills.md"]
+}

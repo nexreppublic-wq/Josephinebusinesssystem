@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "action-package.schema.json",
+  "title": "Prepared Advertising Action Package",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "actionPackageId", "campaignId", "actionType", "target", "currentState",
+    "proposedChange", "evidence", "risk", "verificationPlan", "executionStatus"
+  ],
+  "properties": {
+    "actionPackageId": { "type": "string", "minLength": 1 },
+    "campaignId": { "type": "string", "minLength": 1 },
+    "actionType": { "type": "string", "minLength": 1 },
+    "target": { "type": "string", "minLength": 1 },
+    "currentState": { "type": "string", "minLength": 1 },
+    "proposedChange": { "type": "string", "minLength": 1 },
+    "evidence": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "expectedImpact": { "type": "string" },
+    "risk": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "budgetImpact": { "type": "number", "minimum": 0 },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "rollbackPlan": { "type": "string" },
+    "verificationPlan": { "type": "string", "minLength": 1 },
+    "requiredApprovalId": { "type": "string" },
+    "executionStatus": { "type": "string", "enum": ["PREPARED", "APPROVED", "AUTHORIZED_NOT_EXECUTED", "EXECUTED", "VERIFIED", "REJECTED", "FAILED"] },
+    "executionEvidence": { "type": "array", "items": { "type": "string" } }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "executionStatus": { "enum": ["APPROVED", "AUTHORIZED_NOT_EXECUTED", "EXECUTED", "VERIFIED"] } }, "required": ["executionStatus"] },
+      "then": { "required": ["requiredApprovalId"] }
+    },
+    {
+      "if": { "properties": { "executionStatus": { "enum": ["EXECUTED", "VERIFIED"] } }, "required": ["executionStatus"] },
+      "then": { "properties": { "executionEvidence": { "minItems": 1 } }, "required": ["executionEvidence"] }
+    }
+  ]
+}

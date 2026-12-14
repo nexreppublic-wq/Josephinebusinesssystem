@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "candidate": "ai-sales-consultant-master-runtime-rehydration",
+  "candidateVersion": "0.3.4",
+  "parentArtifact": {
+    "version": "0.3.3",
+    "path": "integrations/sales-consultant/vendor/ai-sales-consultant-master-0.3.3.tgz",
+    "sha256": "19189e21fbfb6e8ebeed8ca6529ae7b2fb257fc3975f2cef604e62334b4564a2",
+    "modified": false
+  },
+  "candidateArtifact": {
+    "path": "integrations/sales-consultant/vendor/ai-sales-consultant-master-0.3.4.tgz",
+    "sha256": "1e107fd69af942204057a1de739003037daee97c70ad5a3e4d8276ba3965b51c"
+  },
+  "integrationFiles": [
+    {
+      "path": "integrations/sales-consultant/persistence-adapter.ts",
+      "sha256": "69df2ef2159fa1738370149d639dbbd38ddc88301f436a86463a1239664f1f08"
+    },
+    {
+      "path": "integrations/sales-consultant/student-local-real-provider-runtime.ts",
+      "sha256": "eaecac410d4cfae8ebeee97d019cba4f1e27fb98f17f453da0a0a0c6d2049395"
+    },
+    {
+      "path": "tests/sales-consultant/sales-real-provider-boundary.test.ts",
+      "sha256": "3be54d93e6fda7d5ac22e7dcc486e7da14b6e12f00c68a98d2f401b27541a9dd"
+    }
+  ],
+  "verification": {
+    "salesTargetedTests": "42/42 PASS",
+    "installedPackageTests": "5/5 PASS",
+    "qualificationRegression": "5/5 PASS",
+    "migrationRegression": "3/3 PASS",
+    "typeScript": "PASS",
+    "physicalRestart": "PASS",
+    "realProviderCalls": 0,
+    "externalNetworkCalls": 0
+  }
+}

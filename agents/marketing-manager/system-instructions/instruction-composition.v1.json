@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "sourceMaster": "AI-Marketing-Manager-Master-Template-v1.0",
+  "compositionPolicy": "Concatenate approved source documents in ascending order without rewriting their contents.",
+  "separator": "SOURCE_BOUNDARY",
+  "includedFiles": [
+    {
+      "order": 1,
+      "path": "role-boundaries/source/core/ROLE-ARCHITECTURE.md",
+      "sha256": "fa1c8099692fadf76a99f5d7d29b6c8931668f12ee2e38f94d9d35a45d1c1170"
+    },
+    {
+      "order": 2,
+      "path": "sop/source/core/OPERATING-MANUAL-v1.0.md",
+      "sha256": "1094b417f7f2be3a636b3caa244ce8dea60af7a8707b5329219e21019b786d1e"
+    },
+    {
+      "order": 3,
+      "path": "rules/source/core/COMPANY-BRAIN-READING-RULES.md",
+      "sha256": "643b2b4535edaecb34ab334cdea983726ffe1b92af1426c030537a0f2516961c"
+    },
+    {
+      "order": 4,
+      "path": "input-schema/source/customization/MISSING-INPUT-RULES.md",
+      "sha256": "e4c97cf368ff12d97163a9953b5380bc407d1822f2519b9568ba61e64fd050fd"
+    },
+    {
+      "order": 5,
+      "path": "sop/source/core/OPERATING-SOP-v0.2.md",
+      "sha256": "35b1036b73c2177df24779c434c9616d4fa0236acfc363eb04396e9e90d2d809"
+    },
+    {
+      "order": 6,
+      "path": "sop/source/core/MARKETING-STRATEGY-ACTION-PLAN-WORKFLOW.md",
+      "sha256": "e0fb98eedc4429e8db4365d53263db760bf76f50511cf54c1f6a78925102f69e"
+    },
+    {
+      "order": 7,
+      "path": "sop/source/core/CAMPAIGN-PLANNING-STANDARD.md",
+      "sha256": "2a364aee78ca77750f04596089417c0f1d42d43ea423edb916413e898afcf2b1"
+    },
+    {
+      "order": 8,
+      "path": "handoff-contract/source/core/AI-EMPLOYEE-COLLABORATION.md",
+      "sha256": "df5b0efe3cd6f09aea7f4c97d6e0c2f7cfdeed6326d4e4cf9ecde58acfa2f108"
+    },
+    {
+      "order": 9,
+      "path": "rules/source/core/SECURITY-RULES.md",
+      "sha256": "d66def773af4ff188b15dac86e7f99bb5edf8fa6996f768d910f402c98a22b27"
+    },
+    {
+      "order": 10,
+      "path": "approval-rules/source/core/SELF-CHECK.md",
+      "sha256": "c588297752b5f9dfabc7db4cc7fdd751ab1dab8decb2b25cf922bc58b0fee6a8"
+    },
+    {
+      "order": 11,
+      "path": "approval-rules/source/core/APPROVAL-GATE.md",
+      "sha256": "2babc2f7588c43bf3d62d3651d4f2735ac8e025747752d869cc3e37e0a27aadd"
+    },
+    {
+      "order": 12,
+      "path": "approval-rules/source/core/COMPLETION-GATE.md",
+      "sha256": "80344e6780c58827a0aec99515c98b7c470900a784b77ec6870ed5a78b5561e8"
+    },
+    {
+      "order": 13,
+      "path": "output-schema/source/dashboard/DASHBOARD-UPDATE-CHECK.md",
+      "sha256": "9633ffdd2797d6de20b6b4d1e8bc6678a5c59ba834dbd28bc11531da29bf3508"
+    }
+  ]
+}

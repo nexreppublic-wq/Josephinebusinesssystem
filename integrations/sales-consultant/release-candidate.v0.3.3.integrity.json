@@ -1,0 +1,37 @@
+{
+  "artifact": "vendor/ai-sales-consultant-master-0.3.3.tgz",
+  "packageName": "ai-sales-consultant-master",
+  "packageVersion": "0.3.3",
+  "sha256": "19189e21fbfb6e8ebeed8ca6529ae7b2fb257fc3975f2cef604e62334b4564a2",
+  "npmIntegrity": "sha512-9Zk/sgGpCvr2ZdwD/BDzWzWQA6Kf0bV58/PY8OKyjGmDCJ2a7YwwjHoFoJthiZwcKOkUBPWTIW/IR9BQ2Az3ew==",
+  "releaseStatus": "RELEASE_CANDIDATE",
+  "humanReview": "HUMAN_APPROVED_MINIMUM_HARDENING_2026-10-03",
+  "gitTag": "UNVERIFIED",
+  "gitCommit": "UNVERIFIED",
+  "previousReleaseCandidates": [
+    {
+      "artifact": "vendor/ai-sales-consultant-master-0.3.2.tgz",
+      "sha256": "6953172f088a66830ceb2b898f38e727d81d63a3d906de76961433da324a2e93",
+      "changed": false
+    },
+    {
+      "artifact": "vendor/ai-sales-consultant-master-0.3.1.tgz",
+      "sha256": "eed5e6224000db989e3e63de317b44de1cf11a30397a194d370cd8877ca365de",
+      "changed": false
+    }
+  ],
+  "runtimeDelta": [
+    "dist/qualification-runtime/qualification-evidence-runtime.mjs"
+  ],
+  "sourceIntegrity": {
+    "package.json": "84181cb752b6fb99ad43501e9bd79522439cc15c637857f80dc82eb77ff93660",
+    "package-integrity.json": "6de8f924b3176c0843d1d6e8893fbd31210f556fe14df76e56439dc4e72c6eaa",
+    "dist/qualification-runtime/qualification-evidence-runtime.mjs": "b4aea2e1447bcd9e6b21898dd8fdbbc553fdedfa86c0b0b15ed772e55743c620",
+    "verification/installed-package.test.mjs": "0af22db83c13e3cb9321fc076a8694010073d555263620fa4a0566c05cf018d7",
+    "verification/qualification-compatibility.test.mjs": "517f038c27edc8af0ff9eb3816be48682d6975e6a2e3960835b40a14dede5c9b",
+    "verification/qualification-hardening-v0.3.3.test.mjs": "cbd90b06c61ebaa08429c9ee1d6607bc3d807ed4b98f677b74ab39c07a6f2263",
+    "release/capability-truth.v0.3.3.json": "e3c35a7dffe43ba41543b6466ccb28d664d82519d58167ddd2c938c31c711283",
+    "release/provenance.v0.3.3.json": "62a54e1c4c0c965da5bd21432d93adb231d771a0129460fcc432aee467fef2ce",
+    "docs/release-candidate-v0.3.3.md": "7de5dc442b9e7309f678d70a6b4dcf7f566445a2de5c9dda9fd45ec4eb2d2965"
+  }
+}

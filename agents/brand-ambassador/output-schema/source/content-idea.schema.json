@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-business-system:brand-ambassador:schema:content-idea:0.1",
+  "title": "Content Idea",
+  "allOf": [
+    {"$ref":"../common/entity-envelope.schema.json"},
+    {"type":"object","required":["creative_brief_id","angle","hook","value","proof","cta","format"],"properties":{
+      "creative_brief_id":{"type":"string"},
+      "angle":{"type":"string"},
+      "hook":{"type":"string"},
+      "value":{"type":"string"},
+      "proof":{"type":"array","items":{"type":"string"}},
+      "claim_ids":{"type":"array","items":{"type":"string"}},
+      "cta":{"type":"string"},
+      "format":{"type":"string"},
+      "recommendation_rank":{"type":["integer","null"],"minimum":1}
+    }}
+  ]
+}

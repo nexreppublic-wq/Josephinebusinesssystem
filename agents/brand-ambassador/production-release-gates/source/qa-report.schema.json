@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-business-system:brand-ambassador:schema:qa-report:0.1",
+  "title": "QA Report",
+  "allOf": [
+    {"$ref":"../common/entity-envelope.schema.json"},
+    {"type":"object","required":["qa_report_id","qa_stage","subject_id","findings","critical_count","major_count","minor_count","qa_status"],"properties":{
+      "qa_report_id":{"type":"string"},
+      "qa_stage":{"enum":["QA_0_INTAKE","QA_1_CREATIVE","QA_2_PRE_PRODUCTION","QA_3_RAW_ASSET","QA_4_EDITING","QA_5_FINAL"]},
+      "subject_id":{"type":"string"},
+      "findings":{"type":"array","items":{"type":"object","required":["finding_id","severity","category","description","decision"],"properties":{
+        "finding_id":{"type":"string"},
+        "severity":{"enum":["CRITICAL","MAJOR","MINOR"]},
+        "category":{"type":"string"},
+        "description":{"type":"string"},
+        "evidence_references":{"type":"array","items":{"$ref":"../common/source-reference.schema.json"}},
+        "decision":{"enum":["FIX","REVISE","REGENERATE","CORRECT_SOURCE_DATA","ACCEPTED_MINOR_ISSUE"]},
+        "accepted_by_approval_id":{"type":["string","null"]}
+      }}},
+      "critical_count":{"type":"integer","minimum":0},
+      "major_count":{"type":"integer","minimum":0},
+      "minor_count":{"type":"integer","minimum":0},
+      "qa_score":{"type":["number","null"],"minimum":0},
+      "qa_status":{"enum":["QA_PENDING","QA_PASS","QA_FAIL","REVISE","REGENERATE"]},
+      "final_file_verified":{"type":"boolean","default":false}
+    }}
+  ]
+}

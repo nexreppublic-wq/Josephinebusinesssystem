@@ -1,0 +1,18 @@
+{
+  "contractName": "Portable Company Brain Package V1",
+  "contractVersion": "1.0.0",
+  "status": "FROZEN",
+  "frozenAt": "2026-09-30T16:22:36.806Z",
+  "algorithm": "SHA-256",
+  "artifacts": [
+    { "path": ".gitattributes", "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9" },
+    { "path": "README.md", "sha256": "78d35c3a0f2090a4dae122881b4fa72ee31a6588137ea60e1ec52ce948799630" },
+    { "path": "portable-company-brain-package.schema.json", "sha256": "c029a94f362b896ab0a48624609fd501afaf1491a587721f38b9cf364adf8a93" },
+    { "path": "portable-company-brain-package.schema.ts", "sha256": "438cf598398b8a660422c8007e43e61a48d86aa2a3d0dd11fc91135b73a02d46" },
+    { "path": "canonical-json.ts", "sha256": "bef9cbe6497fabe6f593ce71fe3cd20a34722ddbfa993b6120fd208c4f28ab40" },
+    { "path": "mapping-spec.v1.json", "sha256": "e2e322b587615cd8352084a790240ab0a7ef08f6ae7e2ac18624ef1bf6de53a4" },
+    { "path": "role-projection-spec.v1.json", "sha256": "c1f88e490cadae89ea08c6d14a8c90e9f07265e18d357dc7b6270c04e1dede9a" },
+    { "path": "sales-fact-mapping-spec.v1.json", "sha256": "42080678498e0eaa26de65a30152288f1a27718a058449115846c19833a8dad4" },
+    { "path": "lifecycle-contract.v1.json", "sha256": "10ef7c70854fd8b91ff24e1a0ce23f142d7d62d0dde20df835de15329187a376" }
+  ]
+}

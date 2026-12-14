@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "data_state": "company_neutral",
+  "capability_status": "not_configured",
+  "current_goal": {
+    "value": "pending_update",
+    "source": "learner_company_brain_or_human_confirmation"
+  },
+  "current_campaign": {
+    "value": "pending_update",
+    "relationship_to_goal": "pending_update"
+  },
+  "this_week_priorities": [],
+  "key_metrics": {
+    "primary_outcome": {
+      "name": "pending_update",
+      "definition": "pending_update",
+      "value": "pending_update",
+      "unit": "pending_update",
+      "source": "pending_update",
+      "data_period": "pending_update"
+    },
+    "supporting_metrics": [],
+    "attribution_limitations": []
+  },
+  "content_campaign_status": [],
+  "pending_approval": [],
+  "issues_risks": [],
+  "ai_recommendations": [],
+  "last_updated": "pending_update",
+  "source_notes": [],
+  "optional_integrations": {
+    "advertising_read_only": "not_configured"
+  }
+}

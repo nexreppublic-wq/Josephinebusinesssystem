@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sales Student Runtime Requirements",
+  "type": "object",
+  "required": ["companyBrain", "provider", "channel"],
+  "properties": {
+    "companyBrain": { "enum": ["WAITING_FOR_IMPORT", "ACTIVE"] },
+    "provider": { "enum": ["NOT_CONNECTED", "CONNECTED"] },
+    "channel": { "enum": ["NOT_CONNECTED"] }
+  },
+  "additionalProperties": false
+}

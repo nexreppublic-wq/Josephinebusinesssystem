@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "virtual-office",
+  "displayName": "3D 虚拟办公室 / Virtual Office",
+  "api": "api/index.ts",
+  "pages": ["pages/index.html", "pages/office.css", "pages/office.js", "pages/office-model.js", "pages/office-config.js"],
+  "capabilities": [],
+  "employees": []
+}

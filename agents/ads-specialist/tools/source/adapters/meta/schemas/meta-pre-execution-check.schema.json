@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meta-pre-execution-check.schema.json",
+  "title": "Phase 08 Meta Pre-Execution Gate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["checkId", "executionId", "checkedAt", "checks", "overallResult", "blockingReasons", "writeStatus"],
+  "properties": {
+    "checkId": { "type": "string", "minLength": 1 },
+    "executionId": { "type": ["string", "null"] },
+    "checkedAt": { "type": "string", "format": "date-time" },
+    "checks": {
+      "type": "object",
+      "required": [
+        "credentialBoundary", "accountTargetLock", "sandboxIdentity", "connectionHealth", "platformWritePermission",
+        "leastPrivilege", "aiPermission", "humanAuthorization", "approvalSpecificity",
+        "authorizationTime", "authorizationRevocation", "accountMatch", "productionAccountBlock",
+        "objectScopeMatch", "actionScopeMatch", "configurationVersion", "budgetWithinLimit",
+        "currencyMatch", "upstreamApprovals", "creativeApproval", "rightsDisclosure",
+        "destinationTracking", "idempotency", "actionAllowlist", "nonDeliveringState",
+        "destructiveActionBlock", "platformFields", "platformVersion", "rollbackPreparation"
+      ],
+      "properties": {
+        "credentialBoundary": { "$ref": "#/$defs/check" },
+        "accountTargetLock": { "$ref": "#/$defs/check" },
+        "sandboxIdentity": { "$ref": "#/$defs/check" },
+        "connectionHealth": { "$ref": "#/$defs/check" },
+        "platformWritePermission": { "$ref": "#/$defs/check" },
+        "leastPrivilege": { "$ref": "#/$defs/check" },
+        "aiPermission": { "$ref": "#/$defs/check" },
+        "humanAuthorization": { "$ref": "#/$defs/check" },
+        "approvalSpecificity": { "$ref": "#/$defs/check" },
+        "authorizationTime": { "$ref": "#/$defs/check" },
+        "authorizationRevocation": { "$ref": "#/$defs/check" },
+        "accountMatch": { "$ref": "#/$defs/check" },
+        "productionAccountBlock": { "$ref": "#/$defs/check" },
+        "objectScopeMatch": { "$ref": "#/$defs/check" },
+        "actionScopeMatch": { "$ref": "#/$defs/check" },
+        "configurationVersion": { "$ref": "#/$defs/check" },
+        "budgetWithinLimit": { "$ref": "#/$defs/check" },
+        "currencyMatch": { "$ref": "#/$defs/check" },
+        "upstreamApprovals": { "$ref": "#/$defs/check" },
+        "creativeApproval": { "$ref": "#/$defs/check" },
+        "rightsDisclosure": { "$ref": "#/$defs/check" },
+        "destinationTracking": { "$ref": "#/$defs/check" },
+        "idempotency": { "$ref": "#/$defs/check" },
+        "actionAllowlist": { "$ref": "#/$defs/check" },
+        "nonDeliveringState": { "$ref": "#/$defs/check" },
+        "destructiveActionBlock": { "$ref": "#/$defs/check" },
+        "platformFields": { "$ref": "#/$defs/check" },
+        "platformVersion": { "$ref": "#/$defs/check" },
+        "rollbackPreparation": { "$ref": "#/$defs/check" }
+      },
+      "additionalProperties": false
+    },
+    "overallResult": { "enum": ["DO_NOT_EXECUTE", "ELIGIBLE_FOR_CONTROLLED_SANDBOX_EXECUTION"] },
+    "blockingReasons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["checkName", "failureState", "evidence"],
+        "properties": {
+          "checkName": { "type": "string" },
+          "failureState": { "type": "string" },
+          "evidence": { "type": "string" }
+        }
+      }
+    },
+    "writeStatus": { "enum": ["BLOCKED", "AUTHORIZED_FOR_SINGLE_CONTROLLED_ATTEMPT"] }
+  },
+  "$defs": {
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "failureState", "evidence"],
+      "properties": {
+        "status": { "enum": ["PASS", "BLOCKED"] },
+        "failureState": { "type": ["string", "null"] },
+        "evidence": { "type": "string" }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "overallResult": { "const": "ELIGIBLE_FOR_CONTROLLED_SANDBOX_EXECUTION" } } },
+      "then": {
+        "properties": {
+          "blockingReasons": { "maxItems": 0 },
+          "writeStatus": { "const": "AUTHORIZED_FOR_SINGLE_CONTROLLED_ATTEMPT" }
+        }
+      }
+    }
+  ]
+}

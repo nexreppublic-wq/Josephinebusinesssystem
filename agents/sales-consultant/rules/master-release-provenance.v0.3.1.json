@@ -1,0 +1,12 @@
+{
+  "package": "ai-sales-consultant-master",
+  "version": "0.3.1",
+  "release_status": "RELEASE_CANDIDATE",
+  "human_review": "WAITING_HUMAN_FINAL_REVIEW",
+  "source_basis": "v0.3.0 Freeze Candidate plus distribution-only corrections",
+  "source_v0.3.0_archive_sha256": "a718ce460c5925dc1cbbc5c1536708ca2da61eb65f91c772ae853692a39ffc10",
+  "git_tag": "UNVERIFIED",
+  "git_commit": "UNVERIFIED",
+  "reason": "The supplied source directory has no verifiable .git metadata. No tag or commit was generated or inferred.",
+  "final_freeze": false
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-business-system:brand-ambassador:schema:marketing-manager-handoff:0.1",
+  "title": "Marketing Manager Handoff",
+  "allOf": [
+    {"$ref":"../common/entity-envelope.schema.json"},
+    {"type":"object","required":["handoff_status","core_required","conditional_required","optional_context"],"properties":{
+      "handoff_status":{"enum":["HANDOFF_RECEIVED","HANDOFF_ACCEPTED","HANDOFF_NEEDS_INPUT","HANDOFF_CONFLICT_FOUND","HANDOFF_OUT_OF_SCOPE","HANDOFF_READY"]},
+      "core_required":{"type":"object","required":["company_brain_snapshot_id","request_owner","priority","deadline","approval_owner_or_business_owner","required_deliverables","marketing_objective","approved_audience","product_or_offer_reference","core_message","intended_customer_action","approved_cta","platform","content_format","language","brand_tone","mandatory_elements","prohibited_elements"],"properties":{
+        "company_brain_snapshot_id":{"type":"string"},
+        "request_owner":{"type":"string"},
+        "priority":{"type":"string"},
+        "deadline":{"type":"string","format":"date-time"},
+        "approval_owner_or_business_owner":{"type":"string"},
+        "required_deliverables":{"type":"array","items":{"type":"string"},"minItems":1},
+        "marketing_objective":{"type":"string"},
+        "approved_audience":{"type":"string"},
+        "product_or_offer_reference":{"type":"string"},
+        "core_message":{"type":"string"},
+        "intended_customer_action":{"type":"string"},
+        "approved_cta":{"type":"string"},
+        "platform":{"type":"string"},
+        "content_format":{"type":"string"},
+        "language":{"type":"string"},
+        "brand_tone":{"type":"string"},
+        "mandatory_elements":{"type":"array","items":{"type":"string"}},
+        "prohibited_elements":{"type":"array","items":{"type":"string"}}
+      }},
+      "conditional_required":{"type":"object"},
+      "optional_context":{"type":"object"}
+    }}
+  ]
+}

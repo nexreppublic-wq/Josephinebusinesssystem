@@ -1,0 +1,44 @@
+{
+  "source_checks": {
+    "company_brain": "checked",
+    "operating_sop": "checked",
+    "current_campaign": "checked",
+    "company_identity": "COMPANY_ID_FROM_LEARNER_BRAIN",
+    "reference_fallback_used": true
+  },
+  "campaign_name": "CURRENT_CAMPAIGN_FROM_LEARNER_BRAIN",
+  "campaign_type": "CURRENT_TYPE",
+  "marketing_goal": "CURRENT_GOAL",
+  "relationship_to_current_goal": "support",
+  "target_audience": "CURRENT_AUDIENCE",
+  "customer_journey_stage": "CURRENT_JOURNEY_STAGE",
+  "content_angle": "CURRENT_ANGLE",
+  "core_message": "CURRENT_MESSAGE",
+  "cta_text": "CURRENT_CTA",
+  "cta_destination": "CURRENT_DESTINATION",
+  "offer": {
+    "product_or_service": "CURRENT_OFFER",
+    "price_or_no_public_price": "NO_PUBLIC_PRICE_CONFIRMED",
+    "availability_or_no_limit": "NO_LIMIT_CLAIM_CONFIRMED",
+    "commercial_terms_or_not_applicable": "NOT_APPLICABLE_CONFIRMED"
+  },
+  "schedule": {
+    "date_or_not_applicable": "NOT_APPLICABLE_CONFIRMED",
+    "time_or_not_applicable": "NOT_APPLICABLE_CONFIRMED",
+    "location_or_not_applicable": "NOT_APPLICABLE_CONFIRMED",
+    "deadline_or_no_deadline": "NO_DEADLINE_CONFIRMED"
+  },
+  "channels": ["CURRENT_CHANNEL"],
+  "formats": ["CURRENT_FORMAT"],
+  "language": "CURRENT_LANGUAGE",
+  "claims_confirmation": "CURRENT_CONFIRMATION",
+  "confirmed_claims": [],
+  "prohibited_claims": [],
+  "asset_authorization": {"status": "CONFIRMED", "assets": []},
+  "brand_guidelines": {"tone": "CURRENT_TONE", "visual": "CURRENT_VISUAL", "asset_rule": "CURRENT_RULE"},
+  "kpi": {"status": "CURRENT_STATUS", "definitions": ["CURRENT_KPI_DEFINITION"]},
+  "dependencies": [],
+  "approval_owner": "CURRENT_OWNER",
+  "brief_status": "Draft",
+  "external_execution": "Not authorized"
+}

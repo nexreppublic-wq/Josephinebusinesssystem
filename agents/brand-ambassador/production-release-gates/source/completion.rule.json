@@ -1,0 +1,11 @@
+{
+  "rule_id": "COMPLETION",
+  "version": "0.1",
+  "source_modules": ["02","23","24","25","26"],
+  "required": ["REQUIRED_INPUT_COMPLETE","COMPANY_CONTEXT_VALID","RIGHTS_VALID","PRODUCTION_SCOPE_APPROVED","ASSET_ACTUALLY_PRODUCED","EDITING_OUTPUT_ACTUALLY_EXISTS_IF_REQUIRED","QA_PASS","DIGITAL_IDENTITY_CONSISTENCY_PASS_IF_REQUIRED","DISCLOSURE_RESOLVED","RELEASE_APPROVAL_VALID","FINAL_ASSET_DELIVERED_OR_HANDOFF_COMPLETED"],
+  "final_asset_status": "FINAL_ASSET",
+  "final_task_status_before_handoff": "FINAL_APPROVED",
+  "completed_handoff_status": "HANDOFF_COMPLETED",
+  "completed_task_status": "HANDED_OFF",
+  "self_mark_complete_without_evidence": false
+}

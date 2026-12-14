@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "sourceMaster": "AI-Brand-Ambassador-Master-Template-v1.0",
+  "compositionPolicy": "Prepend the Phase 06 adapter boundary, then concatenate checksum-verified Canonical sources without rewriting.",
+  "separator": "SOURCE_BOUNDARY",
+  "includedFiles": [
+    {
+      "order": 1,
+      "path": "system-instructions/phase-06-runtime-boundary.md",
+      "sha256": "b6f3e2234c56f076bb0b43463a1342cdb18eebdf1eacc8a6f6c7234182dd2b2d"
+    },
+    {
+      "order": 2,
+      "path": "role-boundaries/source/role-boundary.rule.json",
+      "sha256": "876b11f1fbd7951047a1c11a7e9b53f8f1ac6414431b461a40953fe55d0cacea"
+    },
+    {
+      "order": 3,
+      "path": "sop/source/AI_Brand_Ambassador_Operating_SOP_v0.2.md",
+      "sha256": "daa421fcd3620eddbeb2f0719155010a1f98fb57069f9e58496e964719829ce7"
+    },
+    {
+      "order": 4,
+      "path": "rules/source/company-brain-priority.rule.json",
+      "sha256": "cf9672e923d28389ab294eb33a80d2945cead51715d8478d3e192a155c06483d"
+    },
+    {
+      "order": 5,
+      "path": "input-schema/source/request-requirements.rule.json",
+      "sha256": "5b14e4ab48f351533b35eb755b76f17d6003c7c45b2336022e8ee9c66529487d"
+    },
+    {
+      "order": 6,
+      "path": "handoff-contract/source/marketing-manager-handoff.schema.json",
+      "sha256": "4f8d60b040df47daba118e20a1a928f597fb73b085f238b29b776221180f690c"
+    },
+    {
+      "order": 7,
+      "path": "skills/source/content-engine.skill.md",
+      "sha256": "1213a397919da1d2a2fe310955462b45b34b26c472dc95b1fd20eb3cec619625"
+    },
+    {
+      "order": 8,
+      "path": "skills/source/copywriting.skill.md",
+      "sha256": "9453fc23178cdcbe6ab2fb2fb6beedf9fddf6bdaf43bf27997d030b68e4272ea"
+    },
+    {
+      "order": 9,
+      "path": "skills/source/short-video.skill.md",
+      "sha256": "43e322b158fcfe138f397b725abd214462816a6df6fa399f95a8d67963339204"
+    },
+    {
+      "order": 10,
+      "path": "skills/source/storyboard.skill.md",
+      "sha256": "993113e34247bb6c38117a3501781d167817778ee391f7e919e5ac37d8514b72"
+    },
+    {
+      "order": 11,
+      "path": "skills/source/visual-creative.skill.md",
+      "sha256": "f3bd9fa63f6fe4df8756c4d4417403e537dbb95792e88f7c7091183dd4c06cbd"
+    },
+    {
+      "order": 12,
+      "path": "rules/source/rights-disclosure.rule.json",
+      "sha256": "1542ecbf3b4d501bc7e6504a27110c81fcb04c9cc228d59d580274dd054d7467"
+    },
+    {
+      "order": 13,
+      "path": "approval-rules/source/approval-gates.rule.json",
+      "sha256": "06d8ac6916ac22557070bae9482bf8055f24948527875fe6d1593b1e7b7b9c68"
+    },
+    {
+      "order": 14,
+      "path": "approval-rules/source/qa-hard-gates.rule.json",
+      "sha256": "a5980a8e32eb28404e20ff08d141f6eb55ae2b237f1634fd4c01965d021d3582"
+    },
+    {
+      "order": 15,
+      "path": "approval-rules/source/completion.rule.json",
+      "sha256": "b3307db23e0e179094dec17ac643cb0a152f15622e827e30efc931d81049edb5"
+    }
+  ]
+}

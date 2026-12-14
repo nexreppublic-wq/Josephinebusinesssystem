@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "allowed": [
+    { "tool": "approved-context-reader", "mode": "READ", "executable": true },
+    { "tool": "model-provider", "mode": "STRUCTURED_GENERATION", "executable": true },
+    { "tool": "structured-output-runtime", "mode": "PERSIST_AND_REQUEST_APPROVAL", "executable": true },
+    { "tool": "meta-readonly-connector", "mode": "GET_ONLY", "executable": false, "reason": "PENDING_RUNTIME_CONFIGURATION" }
+  ],
+  "excluded": ["diagnostic-exports", "sandbox-executors", "controlled-write-runtime", "development-tools", "meta-write", "meta-create", "meta-launch"]
+}

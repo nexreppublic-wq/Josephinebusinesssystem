@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "lib": ["ES2024"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noEmit": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["node"]
+    ,"jsx": "react-jsx"
+  },
+  "include": [
+    "apps/**/*.ts",
+    "core/**/*.ts",
+    "agents/**/*.ts",
+    "integrations/**/*.ts",
+    "integrations/**/*.tsx",
+    "schemas/**/*.ts",
+    "database/**/*.ts",
+    "tests/**/*.ts",
+    "deploy/**/*.ts"
+  ]
+}

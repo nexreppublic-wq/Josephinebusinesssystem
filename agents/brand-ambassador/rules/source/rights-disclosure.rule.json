@@ -1,0 +1,15 @@
+{
+  "rule_id": "RIGHTS_DISCLOSURE",
+  "version": "0.1",
+  "source_modules": ["15","16","17","23","24","25","26"],
+  "rights_checks": ["IDENTITY","VOICE","IMAGE","VIDEO","MUSIC","REFERENCE_ASSET"],
+  "usage_scopes": ["ORGANIC","COMMERCIAL","PAID_ADS","OTHER"],
+  "rights_unverified_blocks": ["PRODUCTION","HANDOFF","RELEASE"],
+  "uploaded_asset_implies_commercial_rights": false,
+  "internal_approval_replaces_real_person_consent": false,
+  "disclosure_states": ["DISCLOSURE_REQUIRED","DISCLOSURE_NOT_REQUIRED","DISCLOSURE_REVIEW_REQUIRED"],
+  "disclosure_review_allows": ["CREATIVE","PRODUCTION","EDITING","QA"],
+  "disclosure_review_blocks": ["FINAL_RELEASE","PUBLISHING","PAID_ADS_HANDOFF"],
+  "policy_fields": ["policy_source","platform","region","content_type","policy_version","last_reviewed_date","responsible_owner"],
+  "hardcode_platform_policy_in_core": false
+}

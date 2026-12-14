@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "booking-assistant",
+  "displayName": "预约助理",
+  "role": "回答预约相关问题、查询时间安排并提出建议；不替负责人确认、修改或取消预约。",
+  "brainProfile": "sales",
+  "brainModules": ["foundation", "products", "operations", "faq"],
+  "tools": ["booking.read"],
+  "maxOutputTokens": 1200,
+  "maxTaskCostUSD": 0.05
+}

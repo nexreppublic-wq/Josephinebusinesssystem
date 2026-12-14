@@ -1,0 +1,24 @@
+{
+  "artifact": "vendor/ai-sales-consultant-master-0.3.2.tgz",
+  "packageName": "ai-sales-consultant-master",
+  "packageVersion": "0.3.2",
+  "sha256": "6953172f088a66830ceb2b898f38e727d81d63a3d906de76961433da324a2e93",
+  "releaseStatus": "RELEASE_CANDIDATE",
+  "humanReview": "WAITING_HUMAN_FINAL_REVIEW",
+  "gitTag": "UNVERIFIED",
+  "gitCommit": "UNVERIFIED",
+  "previousFrozenReleaseCandidate": {
+    "artifact": "vendor/ai-sales-consultant-master-0.3.1.tgz",
+    "sha256": "eed5e6224000db989e3e63de317b44de1cf11a30397a194d370cd8877ca365de",
+    "changed": false
+  },
+  "sourceIntegrity": {
+    "package.json": "97fd05359db65429a5eda431a99978504a85b88ce8caed1af7f2d78cb8a385c0",
+    "package-integrity.json": "0f1dff998fb750ef40dae1fb36d300f35311ad9340b638089278189448a1c80b",
+    "dist/distribution/public-api.js": "52e573a7cbc56cb94294f7afb3fdb7115259a51eb803361709a14722c569278d",
+    "dist/integration-runtime/phase2g-mock-whatsapp-runtime.mjs": "4a6030c35311524130206efae8548c5ee0ba9e1d388c6f4de89777978e2cff74",
+    "dist/intent-runtime/semantic-language.mjs": "f0f701757e853957cee0896841849e36cdb0634dc98814a3409505f1ecec222f",
+    "release/capability-truth.v0.3.2.json": "91d144d8c9d918aee4480fd1bc5516263e59b377838ccec3fa08c70d0c8d8858",
+    "release/provenance.v0.3.2.json": "5ec9ca4e9d3b1a4cbbb97f1c8f3c2d972449a188d08ca3af3f71cd2f7bac6b81"
+  }
+}

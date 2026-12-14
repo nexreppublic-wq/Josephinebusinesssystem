@@ -1,0 +1,1 @@
+export function inspectUpgradeLocation(input:{source:string;databaseRelativePath:string;oneDriveRoots?:string[];environment?:Readonly<Record<string,string|undefined>>}):Promise<{status:string;source:string;databaseRelativePath:string;checkedRoots:number;databaseContentsRead:boolean;allWritersStopped:boolean;directoryDiscovery:string;extensions:string;parent:string}>;

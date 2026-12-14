@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "creative-handoff.schema.json",
+  "title": "Brand Ambassador to Ads Specialist Handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "handoffId", "creativeId", "creativeVersion", "creativeType", "format",
+    "copy", "hook", "cta", "assetLocation", "rightsStatus", "disclosureStatus",
+    "productionApproval", "releaseApproval"
+  ],
+  "properties": {
+    "handoffId": { "type": "string", "minLength": 1 },
+    "creativeId": { "type": "string", "minLength": 1 },
+    "creativeVersion": { "type": "string", "minLength": 1 },
+    "creativeType": { "type": "string", "minLength": 1 },
+    "format": { "type": "string", "minLength": 1 },
+    "dimensions": { "type": "string" },
+    "copy": { "type": "string" },
+    "hook": { "type": "string" },
+    "cta": { "type": "string", "minLength": 1 },
+    "assetLocation": { "type": "string", "minLength": 1 },
+    "rightsStatus": { "type": "string", "enum": ["APPROVED", "BLOCKED", "UNKNOWN"] },
+    "disclosureStatus": { "type": "string", "enum": ["APPROVED", "BLOCKED", "NOT_REQUIRED", "UNKNOWN"] },
+    "productionApproval": { "type": "string", "enum": ["APPROVED", "NOT_APPROVED"] },
+    "releaseApproval": { "type": "string", "enum": ["APPROVED", "NOT_APPROVED"] },
+    "usageLimitations": { "type": "array", "items": { "type": "string" } },
+    "creativeNotes": { "type": "array", "items": { "type": "string" } }
+  }
+}

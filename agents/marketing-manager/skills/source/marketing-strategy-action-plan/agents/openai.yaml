@@ -1,0 +1,7 @@
+interface:
+  display_name: "Marketing Strategy & Action Plan"
+  short_description: "Build company-grounded marketing strategy and action plans"
+  default_prompt: "Use $marketing-strategy-action-plan to turn my marketing goal and Company Brain into an approval-ready action plan."
+
+policy:
+  allow_implicit_invocation: true

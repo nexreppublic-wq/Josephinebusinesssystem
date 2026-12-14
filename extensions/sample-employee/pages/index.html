@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>范本 AI 员工 / Sample AI employee</title>
+<link rel="stylesheet" href="/extensions/sample-employee/employee.css">
+<script type="module" src="/extensions/sample-employee/employee.js"></script>
+</head>
+<body>
+<main class="se" data-se-app>
+  <header class="se-head">
+    <div class="se-who">
+      <span class="se-av" aria-hidden="true"><span class="se-hair"></span><span class="se-face"></span><span class="se-body"></span></span>
+      <div><h1 data-se-name></h1><p data-se-role></p></div>
+    </div>
+    <div class="se-actions">
+      <a class="se-button se-ghost" href="/extensions/virtual-office/" data-se-office></a>
+      <button type="button" class="se-button se-ghost" data-se-language></button>
+    </div>
+  </header>
+  <p class="se-note" data-se-note></p>
+  <section class="se-duties"><h2 data-se-duties-title></h2><ul data-se-duties></ul></section>
+  <section class="se-chat" aria-live="polite">
+    <ol class="se-msgs" data-se-msgs></ol>
+    <div class="se-sugg" data-se-sugg></div>
+    <form class="se-form" data-se-form>
+      <label class="se-sr" for="se-input" data-se-input-label></label>
+      <input id="se-input" data-se-input autocomplete="off" maxlength="1000">
+      <button type="submit" class="se-button se-primary" data-se-send></button>
+    </form>
+    <button type="button" class="se-button se-report" data-se-report></button>
+  </section>
+  <p class="se-error" data-se-error role="status" hidden></p>
+</main>
+<noscript>需要启用 JavaScript / JavaScript is required.</noscript>
+</body>
+</html>

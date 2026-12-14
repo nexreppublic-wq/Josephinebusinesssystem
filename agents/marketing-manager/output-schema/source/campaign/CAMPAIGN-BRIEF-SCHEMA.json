@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Company-grounded Campaign Brief",
+  "type": "object",
+  "required": [
+    "source_checks",
+    "campaign_name",
+    "campaign_type",
+    "marketing_goal",
+    "relationship_to_current_goal",
+    "target_audience",
+    "customer_journey_stage",
+    "content_angle",
+    "core_message",
+    "cta_text",
+    "cta_destination",
+    "offer",
+    "schedule",
+    "channels",
+    "formats",
+    "language",
+    "claims_confirmation",
+    "confirmed_claims",
+    "prohibited_claims",
+    "asset_authorization",
+    "brand_guidelines",
+    "kpi",
+    "dependencies",
+    "approval_owner",
+    "brief_status",
+    "external_execution"
+  ],
+  "properties": {
+    "source_checks": {
+      "type": "object",
+      "required": ["company_brain", "operating_sop", "current_campaign", "company_identity", "reference_fallback_used"],
+      "properties": {
+        "company_brain": { "const": "checked" },
+        "operating_sop": { "const": "checked" },
+        "current_campaign": { "const": "checked" },
+        "company_identity": { "type": "string", "minLength": 1 },
+        "reference_fallback_used": { "const": false }
+      },
+      "additionalProperties": false
+    },
+    "campaign_name": { "type": "string", "minLength": 1 },
+    "campaign_type": { "type": "string", "minLength": 1 },
+    "marketing_goal": { "type": "string", "minLength": 1 },
+    "relationship_to_current_goal": { "enum": ["replace", "support", "unrelated"] },
+    "target_audience": { "type": "string", "minLength": 1 },
+    "customer_journey_stage": { "type": "string", "minLength": 1 },
+    "content_angle": { "type": "string", "minLength": 1 },
+    "core_message": { "type": "string", "minLength": 1 },
+    "cta_text": { "type": "string", "minLength": 1 },
+    "cta_destination": { "type": "string", "minLength": 1 },
+    "offer": {
+      "type": "object",
+      "required": ["product_or_service", "price_or_no_public_price", "availability_or_no_limit", "commercial_terms_or_not_applicable"],
+      "additionalProperties": true
+    },
+    "schedule": {
+      "type": "object",
+      "required": ["date_or_not_applicable", "time_or_not_applicable", "location_or_not_applicable", "deadline_or_no_deadline"],
+      "additionalProperties": true
+    },
+    "channels": { "type": "array", "minItems": 1 },
+    "formats": { "type": "array", "minItems": 1 },
+    "language": { "type": "string", "minLength": 1 },
+    "claims_confirmation": { "type": "string", "minLength": 1 },
+    "confirmed_claims": { "type": "array" },
+    "prohibited_claims": { "type": "array" },
+    "asset_authorization": { "type": "object", "required": ["status", "assets"] },
+    "brand_guidelines": { "type": "object", "required": ["tone", "visual", "asset_rule"] },
+    "kpi": { "type": "object", "required": ["status", "definitions"] },
+    "dependencies": { "type": "array" },
+    "approval_owner": { "type": "string", "minLength": 1 },
+    "brief_status": { "const": "Draft" },
+    "external_execution": { "const": "Not authorized" }
+  },
+  "additionalProperties": false
+}

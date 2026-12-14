@@ -1,0 +1,159 @@
+{
+  "freeze_id": "AI_BRAND_AMBASSADOR_MASTER_TEMPLATE_V1_0_FREEZE_001",
+  "template_id": "AI_BRAND_AMBASSADOR_MASTER_TEMPLATE",
+  "version": "1.0.0",
+  "status": "FROZEN",
+  "system_status": "AI_BRAND_AMBASSADOR_MASTER_TEMPLATE_V1_0 = FROZEN",
+  "frozen_at": "2026-09-09T13:57:46+08:00",
+  "authority": {
+    "decision": "EXECUTE_MASTER_TEMPLATE_V1_FREEZE",
+    "authority_role": "HUMAN_FINAL_APPROVER",
+    "approval_granted": true,
+    "freeze_scope_limited_to_final_authorized_artifacts": true
+  },
+  "authoritative_lifecycle_record": {
+    "source_candidate_labels_are_historical_prefreeze_state": true,
+    "superseded_lifecycle_labels": [
+      "FREEZE PREPARATION / NOT BASELINED / NOT FROZEN",
+      "RELEASE_CANDIDATE / NOT FINAL ZIP / TIMING VALIDATION PENDING",
+      "FORMAL_10_TO_15_MINUTE_CLEAN_INSTALLATION_TIMING_NOT_YET_COMPLETED"
+    ],
+    "candidate_content_bytes_modified_during_freeze": false,
+    "student_facing_content_bytes_modified_during_freeze": false,
+    "runtime_or_capability_modified_during_freeze": false
+  },
+  "frozen_master_template": {
+    "path": "master-template-candidate/v1.0",
+    "artifact_list_authority": "governance/phase-10-master-template-candidate.manifest.yaml",
+    "artifact_list_authority_sha256": "1A06E4E2B93EFBFFCB0AC45CAFF5E3893BCEE01E66C3921FB9EA106AB29C7215",
+    "artifact_count": 28,
+    "combined_sha256": "AC066E37DBBDD1A85EB8488F1FA776D6CE0BC8D2BA86377D07D0CF0A06A1824A",
+    "integrity": "VALID"
+  },
+  "frozen_student_release_candidate_subset": {
+    "manifest": "governance/student-deployment-release-candidate.manifest.yaml",
+    "manifest_sha256": "466839E582FFD87B8AA5950FC42088D3E1398E00F3E2BF8E09F9258121AA9B29",
+    "artifact_count": 3,
+    "combined_sha256": "A9DEA6452C4E4E3155E278D506B4FA05F5C350473E7026BCF518F4AC265E572F",
+    "files": [
+      "master-template-candidate/v1.0/student-facing/deployment-package/01_START_HERE.md",
+      "master-template-candidate/v1.0/student-facing/deployment-package/02_PROJECT_INSTRUCTIONS.md",
+      "master-template-candidate/v1.0/student-facing/deployment-package/03_COMPANY_BRAIN_TEMPLATE.md"
+    ],
+    "project_instructions_character_count": 5804,
+    "project_instructions_limit": 8000,
+    "integrity": "VALID"
+  },
+  "frozen_sop": {
+    "path": "AI_Brand_Ambassador_Operating_SOP_v0.2.md",
+    "version": "0.2",
+    "status": "FROZEN_BASELINE",
+    "sha256": "DAA421FCD3620EDDBEB2F0719155010A1F98FB57069F9E58496E964719829CE7",
+    "integrity": "VALID"
+  },
+  "phase_1_to_9_baseline_integrity": {
+    "status": "VALID / NO_UNRESOLVED_DRIFT",
+    "progressive_integrity_authority": "governance/phase-baselines/phase-9.manifest.yaml",
+    "progressive_integrity_authority_sha256": "46116D9431596B6B61752631A0A251B0C5ACDAA915A146308A886AA925C130AA",
+    "phase_9_combined_sha256": "0D7FF6D620AFB6A83C84AC0034699CA1A498429248398CF9C17D1584EE9E2252",
+    "baseline_manifests": [
+      {"phase":"PHASE_1","path":"governance/phase-baselines/phase-1.manifest.yaml","manifest_sha256":"F4BD394FE630AB5711A94145C255242C17C6734785887271924F2D97B1387FF6"},
+      {"phase":"PHASE_2","path":"governance/phase-baselines/phase-2.manifest.yaml","manifest_sha256":"72EAE837138A695C4BDA241CDAB1BB18A945C09F6C0C70A80151221564CF92D0"},
+      {"phase":"PHASE_3","path":"governance/phase-baselines/phase-3.manifest.yaml","manifest_sha256":"DD9722028B88C422096CD52D2CAE92FAB2CBE6A9FA0CBC531E0C464F141F5618"},
+      {"phase":"PHASE_4","path":"governance/phase-baselines/phase-4.manifest.yaml","manifest_sha256":"C53B11B090D41A8782535FECF47BF110233B4EC7867CCB747818B8CCE89D6AC4"},
+      {"phase":"PHASE_5","path":"governance/phase-baselines/phase-5.manifest.yaml","manifest_sha256":"1C02B4D762F0A1B9A3EC59823F559EDD22FD738E51CEF8BF2D27AD184032EB5E"},
+      {"phase":"PHASE_6","path":"governance/phase-baselines/phase-6.manifest.yaml","manifest_sha256":"0414C8F3B6BADF590BC08E326ABB31357AE0280D97597AA130D5FB639E794429"},
+      {"phase":"PHASE_7","path":"governance/phase-baselines/phase-7.manifest.yaml","manifest_sha256":"FAD87FE105E91B2135CBFDE796A883DAC05640C98485BC2477132A607FAFE8D6"},
+      {"phase":"PHASE_8_FINAL","path":"governance/phase-baselines/phase-8-final.manifest.yaml","manifest_sha256":"FC5F6CCB0C9DFE12F03779DE17A48BF82D2D74D87E6C1EB2645DE21C661D7C12"},
+      {"phase":"PHASE_9","path":"governance/phase-baselines/phase-9.manifest.yaml","manifest_sha256":"46116D9431596B6B61752631A0A251B0C5ACDAA915A146308A886AA925C130AA"}
+    ]
+  },
+  "locked_runtime_and_contract_boundaries": {
+    "role_boundary": "LOCKED",
+    "company_brain_runtime_contract": "LOCKED / READ_ONLY / NAMESPACE_ISOLATED / FACT_GROUNDED",
+    "marketing_manager_handoff_contract": "LOCKED",
+    "approval_rights_disclosure_gates": "LOCKED / NO_BYPASS",
+    "resource_control": "LOCKED / SCOPED_RESOURCE_ENVELOPE",
+    "natural_language_first_task_ask_human_resume": "LOCKED",
+    "product_to_commercial_student_facing_routing": "LOCKED / PRODUCT_REFERENCE_TO_COMMERCIAL_VIDEO",
+    "tool_agnostic_adapter_boundary": "LOCKED",
+    "editing_capability_boundary": "LOCKED / LEVEL_3_WITHIN_PHASE_8_EVIDENCE_SCOPE",
+    "integrated_qa_final_output_and_handoff": "LOCKED / PHASE_9_BASELINED",
+    "production_approval_separate_from_release_approval": true,
+    "internal_debug_test_labels_prohibited_in_customer_assets": true
+  },
+  "capability_boundary": {
+    "verified": [
+      "CROSS_INDUSTRY_CREATIVE_CONTENT_COPY_SHORT_VIDEO_AND_VISUAL_DIRECTION",
+      "AI_PRODUCTION_PROMPT_AND_CANONICAL_PRODUCTION_PACKAGE",
+      "DIGITAL_IDENTITY_AND_DIGITAL_BRAND_AVATAR_CONTROL",
+      "NATURAL_LANGUAGE_FIRST_TASK_ASK_HUMAN_AND_RESUME",
+      "PRODUCT_REFERENCE_TO_MULTI_SHOT_COMMERCIAL_ORCHESTRATION",
+      "PREMIUM_PRODUCT_COMMERCIAL_PLANNING",
+      "PREMIUM_PRODUCT_COMMERCIAL_PRODUCTION_PACKAGE",
+      "WORK_EDITING_LEVEL_3_WITHIN_PHASE_8_EVIDENCE_SCOPE",
+      "INTEGRATED_QA_FINAL_OUTPUT_DELIVERY_AND_EMPLOYEE_HANDOFF",
+      "STUDENT_FRESH_PROJECT_DEPLOYMENT"
+    ],
+    "required_claim": "Actual visual fidelity and generation quality depend on the selected production tool/model and are not guaranteed by AI Brand Ambassador Core.",
+    "third_party_generation_fidelity": "TOOL-DEPENDENT / NOT GUARANTEED"
+  },
+  "known_limitations": [
+    "THIRD_PARTY_GENERATION_TOOL_PRODUCT_FIDELITY_IS_TOOL_DEPENDENT_AND_NOT_GUARANTEED",
+    "JIMENG_PRODUCT_FIDELITY_REAL_MEDIA_PILOT_NOT_EXECUTED",
+    "WORK_EDITING_LEVEL_3_IS_LIMITED_TO_THE_PHASE_8_VALIDATED_CAPABILITIES_VERSIONS_PLATFORM_AND_OUTPUT_PROFILE",
+    "AUTOMATED_PRODUCTION_API_DISABLED_AND_UNVERIFIED",
+    "AUTOMATIC_BURNED_IN_TEXT_OCR_UNVERIFIED",
+    "UNTESTED_ADVANCED_PRODUCTION_AND_EDITING_CAPABILITIES_REMAIN_UNVERIFIED",
+    "EQUIVALENT_DEPLOYMENT_BEHAVIOUR_ACROSS_ALL_MODELS_ACCOUNT_CONFIGURATIONS_AND_REAL_COMPANY_BRAIN_FORMATS_NOT_FULLY_VALIDATED"
+  ],
+  "deployment_evidence": {
+    "work_side_clean_student_project_e2e": "PASS",
+    "targeted_student_runtime_ux_remediation": "PASS",
+    "human_fresh_project_functional_deployment": "PASS",
+    "final_timed_deployment_test": "PASS",
+    "final_timed_deployment_total": "LESS_THAN_3_MINUTES",
+    "deployment_target": "15_MINUTES_OR_LESS",
+    "startup_execution_seconds_approximate": 36,
+    "company_brain_connection": "PASS",
+    "required_context_validation": "PASS",
+    "ready_for_first_task": "PASS",
+    "internal_runtime_syntax_exposure_count": 0,
+    "blank_company_brain_template_missing_data_gate": "PASS",
+    "approved_synthetic_company_brain_ready_path": "PASS"
+  },
+  "integrity_validation": {
+    "candidate_file_hashes": "28/28 MATCH",
+    "candidate_combined_hash": "VALID",
+    "student_subset_file_hashes": "3/3 MATCH",
+    "student_subset_combined_hash": "VALID",
+    "frozen_sop_hash": "VALID",
+    "phase_9_progressive_baseline_hash": "VALID",
+    "post_freeze_artifact_drift": 0,
+    "critical_issues": 0,
+    "major_issues": 0
+  },
+  "version_governance": {
+    "ordinary_feature_additions_to_v1_0_allowed": false,
+    "new_capability_or_enhancement_default_target": "V1_1_BACKLOG",
+    "critical_defect_change_path": "CONTROLLED_HOTFIX_OR_REVISION_WITH_HUMAN_REVIEW",
+    "silent_modification_allowed": false,
+    "direct_modification_allowed": false
+  },
+  "excluded_from_this_freeze": [
+    "FINAL_STUDENT_ZIP",
+    "AI_EMPLOYEE_BUILD",
+    "STUDENT_DEPLOYMENT_PACKAGING",
+    "NEW_CAPABILITY",
+    "ARCHITECTURE_REFACTOR",
+    "RUNTIME_CHANGE",
+    "FROZEN_SOP_CHANGE",
+    "PHASE_1_TO_9_BASELINE_CHANGE"
+  ],
+  "next_stage": {
+    "current_authorized_action": "POST_FREEZE_HUMAN_REVIEW_ONLY",
+    "potential_next_stage": "STUDENT_DEPLOYMENT_PACKAGING_AND_FINAL_STUDENT_ZIP",
+    "human_authorization_required": true,
+    "automatic_start": false
+  }
+}

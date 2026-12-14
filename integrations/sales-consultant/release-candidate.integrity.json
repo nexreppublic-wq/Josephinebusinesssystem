@@ -1,0 +1,18 @@
+{
+  "artifact": "vendor/ai-sales-consultant-master-0.3.1.tgz",
+  "packageName": "ai-sales-consultant-master",
+  "packageVersion": "0.3.1",
+  "sha256": "eed5e6224000db989e3e63de317b44de1cf11a30397a194d370cd8877ca365de",
+  "releaseStatus": "RELEASE_CANDIDATE",
+  "humanReview": "WAITING_HUMAN_FINAL_REVIEW",
+  "gitTag": "UNVERIFIED",
+  "gitCommit": "UNVERIFIED",
+  "sourceIntegrity": {
+    "package.json": "79f61ac1011500f044ae703f9e2532028da3d88570773884d8a17e876af3d099",
+    "package-integrity.json": "c13562fb44492dc1a3662d317bd0256b116282ae791cbc33f7abc43a194c4302",
+    "dist/distribution/public-api.js": "52e573a7cbc56cb94294f7afb3fdb7115259a51eb803361709a14722c569278d",
+    "dist/integration-runtime/phase2g-mock-whatsapp-runtime.mjs": "4a6030c35311524130206efae8548c5ee0ba9e1d388c6f4de89777978e2cff74",
+    "release/capability-truth.v0.3.1.json": "1f6b5bbe27592f0992d4ff527f888683a5d6386d7012a5c19126d28266c2d4e9",
+    "release/provenance.v0.3.1.json": "02588d371c237e639baa53ecc951a28540b3815c92911f6049f45339e8790c64"
+  }
+}

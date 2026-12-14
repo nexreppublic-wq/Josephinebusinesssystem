@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "sample-employee",
+  "displayName": "范本 AI 员工 / Sample AI employee",
+  "api": "api/index.ts",
+  "pages": ["pages/index.html", "pages/employee.css", "pages/employee.js"],
+  "capabilities": ["booking.read"],
+  "employees": ["employees/sample-helper.json"]
+}

@@ -1,0 +1,299 @@
+{
+  "schemaVersion": "1.0.0",
+  "migrationManifestVersion": "1.0.0",
+  "sourceMaster": "AI-Marketing-Manager-Master-Template-v1.0",
+  "sourceStatus": "STABLE MASTER",
+  "sourceMasterVersion": "1.0",
+  "migrationDate": "2026-09-15",
+  "eligibleSourceFileCount": 56,
+  "excludedFileCount": 1,
+  "eligibleSourceAggregateSha256": "3190eff6357053db6dbbf9eb0d85e0d7fd45512f8cbf12157636cd578e3b2b2c",
+  "sourceFiles": [
+    {
+      "sourcePath": "MASTER-TEMPLATE-ARCHITECTURE.md",
+      "targetPath": "provenance/source/MASTER-TEMPLATE-ARCHITECTURE.md",
+      "sha256": "2f303b23174e0fa0978e90750c33ce11aea853604f6338f5d371cc7d7227690c"
+    },
+    {
+      "sourcePath": "customization/MISSING-INPUT-RULES.md",
+      "targetPath": "input-schema/source/customization/MISSING-INPUT-RULES.md",
+      "sha256": "e4c97cf368ff12d97163a9953b5380bc407d1822f2519b9568ba61e64fd050fd"
+    },
+    {
+      "sourcePath": "customization/VARIABLES-CATALOG.md",
+      "targetPath": "input-schema/source/customization/VARIABLES-CATALOG.md",
+      "sha256": "3240a50a0ebd8d4d7fbe1e302e348a3779abc75ddefc68013e9b2b5c869971aa"
+    },
+    {
+      "sourcePath": "dashboard/DASHBOARD-SCHEMA.json",
+      "targetPath": "output-schema/source/dashboard/DASHBOARD-SCHEMA.json",
+      "sha256": "db6d86ef44ae90ae466c78c85b1e36fbaba160b9d50341602b139980ff2c8417"
+    },
+    {
+      "sourcePath": "dashboard/DASHBOARD-UPDATE-CHECK.md",
+      "targetPath": "output-schema/source/dashboard/DASHBOARD-UPDATE-CHECK.md",
+      "sha256": "9633ffdd2797d6de20b6b4d1e8bc6678a5c59ba834dbd28bc11531da29bf3508"
+    },
+    {
+      "sourcePath": "dashboard/EMPTY-STATE-RULES.md",
+      "targetPath": "output-schema/source/dashboard/EMPTY-STATE-RULES.md",
+      "sha256": "64c425197327efcbfffae0679fe79531484fd2117997192278b7a9656aff5a71"
+    },
+    {
+      "sourcePath": "dashboard/OPTIONAL-DASHBOARD-CONTRACT.md",
+      "targetPath": "output-schema/source/dashboard/OPTIONAL-DASHBOARD-CONTRACT.md",
+      "sha256": "d66fa8246877982ac77b769a72526630a605c11b037498700dcc8bb9cd2dcafe"
+    },
+    {
+      "sourcePath": "deployment/DEPLOYMENT-CHECKLIST.md",
+      "targetPath": "sop/source/deployment/DEPLOYMENT-CHECKLIST.md",
+      "sha256": "7ada2cf9dc28dc6557a7a873130f0d7f43c40536d994c1cd5343a15cb281c54a"
+    },
+    {
+      "sourcePath": "deployment/EMPLOYEE-READY-CHECK.md",
+      "targetPath": "sop/source/deployment/EMPLOYEE-READY-CHECK.md",
+      "sha256": "1306112fba3cbb05cb54fb1f8f68a9c52ce718ee0375289854fde6e29747d748"
+    },
+    {
+      "sourcePath": "deployment/INSTALLATION-SETUP-FLOW.md",
+      "targetPath": "sop/source/deployment/INSTALLATION-SETUP-FLOW.md",
+      "sha256": "d68e44d4a812b1e376df6efbfcfad412f792aad829253fd3a34a1778cf1e9899"
+    },
+    {
+      "sourcePath": "deployment/QUICK-TEST.md",
+      "targetPath": "sop/source/deployment/QUICK-TEST.md",
+      "sha256": "5cbb0aa889e217c4f9b86bc0a1ac65d154056e0ffa44ba8d445affde5061b0da"
+    },
+    {
+      "sourcePath": "integrations/META-ADS-READ-ONLY-CONTRACT.md",
+      "targetPath": "tools/source/integrations/META-ADS-READ-ONLY-CONTRACT.md",
+      "sha256": "cd673de6827b3e257402fa10878582942d3cabb9936b131fc90621e0be710037"
+    },
+    {
+      "sourcePath": "customization/COMPANY-CUSTOMIZATION-VARIABLES.json",
+      "targetPath": "input-schema/source/customization/COMPANY-CUSTOMIZATION-VARIABLES.json",
+      "sha256": "a932eebb124eb04c7be55ecf5bc244731be4d81597baba88fed243769c3dc7b9"
+    },
+    {
+      "sourcePath": "templates/AI-EMPLOYEE-TASK-BRIEF-TEMPLATE.md",
+      "targetPath": "output-schema/source/templates/AI-EMPLOYEE-TASK-BRIEF-TEMPLATE.md",
+      "sha256": "84251c895647301321ddd41209273818339ed830b6f2c6fa3b310d7b786fb0db"
+    },
+    {
+      "sourcePath": "templates/KPI-PLAN-TEMPLATE.md",
+      "targetPath": "output-schema/source/templates/KPI-PLAN-TEMPLATE.md",
+      "sha256": "c871e32a7145fc98663807609f9074c7d841bc14704bf3f2ed5ff085086ca1b2"
+    },
+    {
+      "sourcePath": "templates/MARKETING-STRATEGY-ACTION-PLAN-TEMPLATE.md",
+      "targetPath": "output-schema/source/templates/MARKETING-STRATEGY-ACTION-PLAN-TEMPLATE.md",
+      "sha256": "561cb2289123f85fa7c063aa5d33c42d307b3f682078c34b54af72a244d1fb45"
+    },
+    {
+      "sourcePath": "tools/OPTIONAL-TOOLS-REGISTRY.md",
+      "targetPath": "tools/source/tools/OPTIONAL-TOOLS-REGISTRY.md",
+      "sha256": "d76b3dd4ece470e04d939ba421345e684b18d4223c2f9f3f064af8160e6eef28"
+    },
+    {
+      "sourcePath": "tools/TOOL-BOUNDARIES.md",
+      "targetPath": "tools/source/tools/TOOL-BOUNDARIES.md",
+      "sha256": "11c00682e267ff8049de81770ecc1a8f38f7bbdb88aa7bdb0a01da8dc1126c49"
+    },
+    {
+      "sourcePath": "validation/check_company_neutral.py",
+      "targetPath": "tests/source/validation/check_company_neutral.py",
+      "sha256": "9a6ffd161bd8622374e4d39899a49f6ba8b657efe8265014d626de1842577e7a"
+    },
+    {
+      "sourcePath": "validation/CROSS-INDUSTRY-AUDIT.md",
+      "targetPath": "tests/source/validation/CROSS-INDUSTRY-AUDIT.md",
+      "sha256": "cf3ee4a0175b6fcce1e8eecf0e38fee11a960bf1561bc9bef4138186c00d7511"
+    },
+    {
+      "sourcePath": "validation/NO-COMPANY-DATA-CHECK.md",
+      "targetPath": "tests/source/validation/NO-COMPANY-DATA-CHECK.md",
+      "sha256": "ca5e7f74316a7433a1a7662b92edd67d9afab3de167fe70f07142536bf40f2c7"
+    },
+    {
+      "sourcePath": "validation/run_acceptance_tests.py",
+      "targetPath": "tests/source/validation/run_acceptance_tests.py",
+      "sha256": "0b4b7634101a7c81f21496026573a5f7422630304ad2c28299a41d958981532e"
+    },
+    {
+      "sourcePath": "validation/validate_master_structure.py",
+      "targetPath": "tests/source/validation/validate_master_structure.py",
+      "sha256": "fcb6ae4adc2bb458104c3a3205367a2635db08d99a59a6e835afad9d25a05ad6"
+    },
+    {
+      "sourcePath": "validation/fixtures/generic-company-brief.json",
+      "targetPath": "tests/source/validation/fixtures/generic-company-brief.json",
+      "sha256": "6dfbb81443e4eb95849bd9030665dec379fac305427f0740202802a963c2ca80"
+    },
+    {
+      "sourcePath": "validation/fixtures/generic-content-pack.md",
+      "targetPath": "tests/source/validation/fixtures/generic-content-pack.md",
+      "sha256": "bc501ffc9eb339883548f756e3a5f4cf3c8af01abfa0af2bb07f1add2abe5754"
+    },
+    {
+      "sourcePath": "templates/CONTENT-DIRECTION-TEMPLATE.md",
+      "targetPath": "output-schema/source/templates/CONTENT-DIRECTION-TEMPLATE.md",
+      "sha256": "144394ca9091d5681f9f1c2ddfd8156ed46c25da2909c6f671c925cbdd59de6d"
+    },
+    {
+      "sourcePath": "customization/COMPANY-CUSTOMIZATION-GUIDE.md",
+      "targetPath": "input-schema/source/customization/COMPANY-CUSTOMIZATION-GUIDE.md",
+      "sha256": "f3229c18a334ac7d216a2ba602290048d7083517303d768d481a9d6fd29ba865"
+    },
+    {
+      "sourcePath": "core/SELF-CHECK.md",
+      "targetPath": "approval-rules/source/core/SELF-CHECK.md",
+      "sha256": "c588297752b5f9dfabc7db4cc7fdd751ab1dab8decb2b25cf922bc58b0fee6a8"
+    },
+    {
+      "sourcePath": "core/SECURITY-RULES.md",
+      "targetPath": "rules/source/core/SECURITY-RULES.md",
+      "sha256": "d66def773af4ff188b15dac86e7f99bb5edf8fa6996f768d910f402c98a22b27"
+    },
+    {
+      "sourcePath": "README.md",
+      "targetPath": "provenance/source/README.md",
+      "sha256": "d72a2b9e3a54854a5b575b51fa08cdbe55dc6df53e498dada87d1fd5a241cdc1"
+    },
+    {
+      "sourcePath": "VERSION-RECORD.md",
+      "targetPath": "provenance/source/VERSION-RECORD.md",
+      "sha256": "7c13b4c6f830fe8bafa190564aa4467d873ffbeb65c71a7629df0c0cfec5e4e6"
+    },
+    {
+      "sourcePath": ".agents/skills/campaign-content-pack-generator/SKILL.md",
+      "targetPath": "skills/source/campaign-content-pack-generator/SKILL.md",
+      "sha256": "acf1053a485b72d0206ef5bf939bb7618ae1e65d4862ea5df5c748ed7e397fb7"
+    },
+    {
+      "sourcePath": ".agents/skills/campaign-content-pack-generator/agents/openai.yaml",
+      "targetPath": "skills/source/campaign-content-pack-generator/agents/openai.yaml",
+      "sha256": "c2566fdbeaeee05cefd28f62170d7af0bde6dfc8ac5e9a10f980f5e38bbded89"
+    },
+    {
+      "sourcePath": ".agents/skills/campaign-content-pack-generator/references/campaign-brief-contract.md",
+      "targetPath": "skills/source/campaign-content-pack-generator/references/campaign-brief-contract.md",
+      "sha256": "562b1b4eaa347ad52e263506e6ed303bff5b921235c479339465230bb415302b"
+    },
+    {
+      "sourcePath": ".agents/skills/campaign-content-pack-generator/references/campaign-brief-template.json",
+      "targetPath": "skills/source/campaign-content-pack-generator/references/campaign-brief-template.json",
+      "sha256": "625a54a365c2879205f41b6aa76710709ae441f9f2821984bcd73f40f90a3385"
+    },
+    {
+      "sourcePath": ".agents/skills/campaign-content-pack-generator/references/company-data-resolution.md",
+      "targetPath": "skills/source/campaign-content-pack-generator/references/company-data-resolution.md",
+      "sha256": "abdacdea19dc0d52154c93ec4c6a736c27995ae2c6d0b891a5424534b8e95a30"
+    },
+    {
+      "sourcePath": ".agents/skills/campaign-content-pack-generator/references/content-pack-template.md",
+      "targetPath": "skills/source/campaign-content-pack-generator/references/content-pack-template.md",
+      "sha256": "6dbc2deaecac951ad18f8710e437f605f1e6a9ce5b7bb91db9bcfcecbdfb7c5f"
+    },
+    {
+      "sourcePath": ".agents/skills/campaign-content-pack-generator/scripts/validate_campaign_brief.py",
+      "targetPath": "skills/source/campaign-content-pack-generator/scripts/validate_campaign_brief.py",
+      "sha256": "9cd102b85f07dc33f778939db3ee3a4978b7ba0844a72f24dc73518c30896e3c"
+    },
+    {
+      "sourcePath": ".agents/skills/campaign-content-pack-generator/scripts/validate_content_pack.py",
+      "targetPath": "skills/source/campaign-content-pack-generator/scripts/validate_content_pack.py",
+      "sha256": "3e900fc786ac1e2b358871f65dbcd511701c6797ee382bd05531e88eb2ec0fad"
+    },
+    {
+      "sourcePath": ".agents/skills/marketing-strategy-action-plan/SKILL.md",
+      "targetPath": "skills/source/marketing-strategy-action-plan/SKILL.md",
+      "sha256": "c579dbff4293e96acee545c58a24c721be08e47618b8222df6a0c0b373207dce"
+    },
+    {
+      "sourcePath": ".agents/skills/marketing-strategy-action-plan/agents/openai.yaml",
+      "targetPath": "skills/source/marketing-strategy-action-plan/agents/openai.yaml",
+      "sha256": "be23ab1ed6718da36aa097f4b6a8bd934be2485af8407a33fa1cedada2f723a4"
+    },
+    {
+      "sourcePath": ".agents/skills/marketing-strategy-action-plan/references/decision-rules.md",
+      "targetPath": "skills/source/marketing-strategy-action-plan/references/decision-rules.md",
+      "sha256": "519dd3bc7108caa7973da57f6595e3815879f35478fa6c113135e37ba109c607"
+    },
+    {
+      "sourcePath": ".agents/skills/marketing-strategy-action-plan/references/output-contract.md",
+      "targetPath": "skills/source/marketing-strategy-action-plan/references/output-contract.md",
+      "sha256": "dbe7e2de45a1088601e78dc8511c594036cdb3769b165f4cf2101b02e6a4d69c"
+    },
+    {
+      "sourcePath": "campaign/CAMPAIGN-BRIEF-SCHEMA.json",
+      "targetPath": "output-schema/source/campaign/CAMPAIGN-BRIEF-SCHEMA.json",
+      "sha256": "13354a624677712087bc9393992292d45671a9d393656227672e4dd29be179ce"
+    },
+    {
+      "sourcePath": "campaign/CAMPAIGN-BRIEF-TEMPLATE.json",
+      "targetPath": "output-schema/source/campaign/CAMPAIGN-BRIEF-TEMPLATE.json",
+      "sha256": "625a54a365c2879205f41b6aa76710709ae441f9f2821984bcd73f40f90a3385"
+    },
+    {
+      "sourcePath": "core/AI-EMPLOYEE-COLLABORATION.md",
+      "targetPath": "handoff-contract/source/core/AI-EMPLOYEE-COLLABORATION.md",
+      "sha256": "df5b0efe3cd6f09aea7f4c97d6e0c2f7cfdeed6326d4e4cf9ecde58acfa2f108"
+    },
+    {
+      "sourcePath": "core/APPROVAL-GATE.md",
+      "targetPath": "approval-rules/source/core/APPROVAL-GATE.md",
+      "sha256": "2babc2f7588c43bf3d62d3651d4f2735ac8e025747752d869cc3e37e0a27aadd"
+    },
+    {
+      "sourcePath": "core/CAMPAIGN-PLANNING-STANDARD.md",
+      "targetPath": "sop/source/core/CAMPAIGN-PLANNING-STANDARD.md",
+      "sha256": "2a364aee78ca77750f04596089417c0f1d42d43ea423edb916413e898afcf2b1"
+    },
+    {
+      "sourcePath": "core/COMPANY-BRAIN-READING-RULES.md",
+      "targetPath": "rules/source/core/COMPANY-BRAIN-READING-RULES.md",
+      "sha256": "643b2b4535edaecb34ab334cdea983726ffe1b92af1426c030537a0f2516961c"
+    },
+    {
+      "sourcePath": "core/COMPLETION-GATE.md",
+      "targetPath": "approval-rules/source/core/COMPLETION-GATE.md",
+      "sha256": "80344e6780c58827a0aec99515c98b7c470900a784b77ec6870ed5a78b5561e8"
+    },
+    {
+      "sourcePath": "core/MARKETING-STRATEGY-ACTION-PLAN-WORKFLOW.md",
+      "targetPath": "sop/source/core/MARKETING-STRATEGY-ACTION-PLAN-WORKFLOW.md",
+      "sha256": "e0fb98eedc4429e8db4365d53263db760bf76f50511cf54c1f6a78925102f69e"
+    },
+    {
+      "sourcePath": "core/OPERATING-MANUAL-v1.0.md",
+      "targetPath": "sop/source/core/OPERATING-MANUAL-v1.0.md",
+      "sha256": "1094b417f7f2be3a636b3caa244ce8dea60af7a8707b5329219e21019b786d1e"
+    },
+    {
+      "sourcePath": "core/OPERATING-SOP-v0.2.md",
+      "targetPath": "sop/source/core/OPERATING-SOP-v0.2.md",
+      "sha256": "35b1036b73c2177df24779c434c9616d4fa0236acfc363eb04396e9e90d2d809"
+    },
+    {
+      "sourcePath": "core/ROLE-ARCHITECTURE.md",
+      "targetPath": "role-boundaries/source/core/ROLE-ARCHITECTURE.md",
+      "sha256": "fa1c8099692fadf76a99f5d7d29b6c8931668f12ee2e38f94d9d35a45d1c1170"
+    },
+    {
+      "sourcePath": "validation/fixtures/missing-company-brief.json",
+      "targetPath": "tests/source/validation/fixtures/missing-company-brief.json",
+      "sha256": "acffc63179486c307bb1fcfcf42541947179edecf19b3f5bcc7877f3169a31c0"
+    },
+    {
+      "sourcePath": "validation/fixtures/reference-fallback-brief.json",
+      "targetPath": "tests/source/validation/fixtures/reference-fallback-brief.json",
+      "sha256": "f28901ee74adca644787caa7f11e0ab201cec23a74ddfd3de4113d88ad620612"
+    }
+  ],
+  "excludedFiles": [
+    {
+      "sourcePath": "validation/FORBIDDEN-COMPANY-DATA-PATTERNS.txt",
+      "reason": "Contains company-identifying validation values; explicitly excluded by Human Review."
+    }
+  ]
+}

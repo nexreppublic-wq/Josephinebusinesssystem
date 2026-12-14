@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "contracts": [{
+    "inputType": "creative-package-task",
+    "version": "1.0.0",
+    "runtimeSchema": "input-schema/v1/brand-ambassador-task.schema.ts",
+    "requiredApprovedUpstreamOutputType": "campaign-brief",
+    "approvalRequired": true,
+    "minimumNecessaryContext": [
+      "active-company-brain", "campaign", "current-task", "approved-campaign-brief",
+      "previous-creative-output-when-revising", "human-feedback-when-revising"
+    ]
+  }]
+}

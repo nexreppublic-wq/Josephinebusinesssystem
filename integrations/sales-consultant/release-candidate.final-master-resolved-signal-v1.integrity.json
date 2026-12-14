@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "candidate": "final-master-sales-resolved-mandatory-signal-v1",
+  "candidateVersion": "1.0.0",
+  "baselineProductCommit": "b6c7c6df9a979156d59b3a401fa73cfab74e53d6",
+  "canonicalSalesPackage": {
+    "version": "0.3.3",
+    "path": "integrations/sales-consultant/vendor/ai-sales-consultant-master-0.3.3.tgz",
+    "sha256": "19189e21fbfb6e8ebeed8ca6529ae7b2fb257fc3975f2cef604e62334b4564a2",
+    "modified": false
+  },
+  "candidateFiles": [
+    {
+      "path": "integrations/sales-consultant/resolved-mandatory-signal.persistence.ts",
+      "sha256": "bb000fa5c735879a92a19c89b2d5baf0b00fbbd0f0e5496a5f05e8b67e1282b3"
+    },
+    {
+      "path": "integrations/sales-consultant/student-local-real-provider-runtime.ts",
+      "sha256": "88b364ea45fb0518a0110b8c974f34a8752b64a39cc150b0b83a6ee459761c21"
+    },
+    {
+      "path": "database/migrations/0025_sales_resolved_mandatory_signal_v1.up.sql",
+      "sha256": "185be0b393531e1dc2d2f93a12b9da60d8b34e6efac0052a1a75608c39920fb5"
+    },
+    {
+      "path": "database/migrations/0025_sales_resolved_mandatory_signal_v1.down.sql",
+      "sha256": "00fcc68a498d985bfe7c41e66c7eae5f251822329fdf05fcbafc95ccb55d904c"
+    },
+    {
+      "path": "tests/sales-consultant/sales-real-provider-boundary.test.ts",
+      "sha256": "d443c594454e51ca5f75a51f6cb3d3596fcc226d07a70fbebfac4395bc504195"
+    },
+    {
+      "path": "tests/database/sales-resolved-mandatory-signal-migration.contract.test.ts",
+      "sha256": "4f6e6df17a0b4c9570f17641ff035f8db8ed3cb427a4aa129995250d57020882"
+    }
+  ],
+  "verification": {
+    "salesTargetedTests": "36/36 PASS",
+    "migrationTargetedTests": "2/2 PASS",
+    "productionPreviewTargetedTests": "2/2 PASS",
+    "typeScript": "PASS",
+    "realProviderCalls": 0,
+    "activationState": "CANDIDATE_AWAITING_HUMAN_REAL_E2E_AUTHORIZATION"
+  }
+}

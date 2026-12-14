@@ -1,0 +1,65 @@
+.sales-whatsapp-inbox { min-width:0; font-family:inherit; }
+.sales-whatsapp-inbox h3 { margin:1.6rem 0 .7rem; }
+.sales-whatsapp-inbox p { overflow-wrap:anywhere; }
+.sales-whatsapp-inbox .meta { color:var(--ink-2,#303633); max-width:74ch; line-height:1.65; }
+.sales-whatsapp-inbox [data-wa-policy] { display:grid; gap:1rem; max-width:74ch; }
+.sales-whatsapp-inbox [data-wa-policy] > label { max-width:32rem; }
+.sales-whatsapp-inbox label { display:grid; gap:.45rem; color:var(--ink,#1d211f); }
+.sales-whatsapp-inbox select,.sales-whatsapp-inbox input:not([type=checkbox]),.sales-whatsapp-inbox textarea { box-sizing:border-box; width:100%; min-width:0; font:inherit; line-height:1.5; color:var(--ink,#1d211f); background:var(--paper,#fff); border:1px solid #7a847e; border-radius:8px; padding:.65rem .75rem; }
+.sales-whatsapp-inbox textarea { min-height:7rem; resize:vertical; caret-color:var(--ink,#1d211f); }
+.sales-whatsapp-inbox input[type=checkbox] { width:1.1rem; height:1.1rem; accent-color:var(--teal,#087f7a); }
+.sales-whatsapp-inbox label:has([type=checkbox]) { display:flex; align-items:center; gap:.6rem; }
+.sales-whatsapp-inbox details > summary { cursor:pointer; padding:.6rem 0; font-weight:600; }
+.sales-whatsapp-inbox [data-wa-rules] { display:grid; gap:1rem; margin:1rem 0; }
+.sales-whatsapp-inbox fieldset { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1rem; min-width:0; border:1px solid var(--line,#e2e7e3); border-radius:10px; padding:1rem; }
+.sales-whatsapp-inbox fieldset label:has(textarea),.sales-whatsapp-inbox fieldset label:has([type=checkbox]) { grid-column:1/-1; }
+.sales-whatsapp-inbox legend { padding:0 .35rem; font-weight:600; }
+.sales-whatsapp-inbox button { white-space:normal; overflow-wrap:anywhere; }
+.sales-whatsapp-inbox [data-wa-policy] > button { justify-self:start; }
+.sales-whatsapp-inbox :is(button,input,select,textarea,summary):focus-visible { outline:3px solid var(--teal,#087f7a); outline-offset:3px; }
+.sales-whatsapp-inbox button:disabled { cursor:not-allowed; opacity:.65; }
+.sales-whatsapp-inbox [data-wa-feedback] { min-height:1.5em; color:var(--ink,#1d211f); }
+.sales-whatsapp-inbox li { margin:.8rem 0; overflow-wrap:anywhere; }
+@media(max-width:600px) {
+ .sales-whatsapp-inbox { padding:1rem; }
+ .sales-whatsapp-inbox .section-head { align-items:flex-start; gap:.75rem; }
+ .sales-whatsapp-inbox fieldset { grid-template-columns:minmax(0,1fr); padding:.8rem; }
+ .sales-whatsapp-inbox .button { min-height:44px; max-width:100%; }
+}
+
+/* Isolated send workspace only: one bounded content scroller, no document scroll
+   beneath a sticky header/fixed mobile nav. Receive and the main Dashboard retain
+   their existing shell and API permissions. */
+html.send-uat-document { height:100%; overflow:hidden; scroll-behavior:auto; }
+body.send-uat-dashboard { height:100%; min-height:0; overflow:hidden; }
+.send-uat-dashboard .app-shell { height:100vh; height:100dvh; min-height:0; overflow:hidden; }
+.send-uat-dashboard .workspace { height:100%; min-height:0; display:flex; flex-direction:column; overflow:hidden; }
+.send-uat-dashboard .top-header { position:relative; top:auto; flex-shrink:0; }
+.send-uat-dashboard #app { flex:1; min-height:0; width:100%; overflow:auto; overscroll-behavior:contain; scroll-behavior:auto; scrollbar-gutter:stable; scroll-padding-block:1rem 6rem; }
+.send-uat-dashboard .mobile-brand { flex:1; overflow:hidden; }
+.send-uat-dashboard .mobile-brand strong { min-width:0; }
+.send-uat-dashboard .top-actions { flex-shrink:0; }
+.send-uat-dashboard .sales-whatsapp-inbox { width:100%; max-width:100%; overflow-wrap:anywhere; }
+.send-uat-dashboard .wa-header-actions { display:flex; flex-wrap:wrap; gap:.5rem; }
+.send-uat-dashboard .sales-whatsapp-inbox .section-head { margin-top:0; flex-wrap:wrap; }
+.send-uat-dashboard .wa-conversation-heading { margin:1rem 0 .5rem; }
+.send-uat-dashboard .wa-decisions h3,.send-uat-dashboard .wa-approval-queue h3 { margin:.75rem 0; }
+.send-uat-dashboard .wa-decisions ul,.send-uat-dashboard .wa-approval-queue ul { margin:0; padding:0; list-style:none; }
+.send-uat-dashboard .wa-decisions li { margin:0 0 1rem; padding:1rem; border:1px solid var(--line); border-radius:12px; background:var(--soft); }
+.send-uat-dashboard .wa-decision-state { margin:0 0 .5rem; font-weight:700; }
+.send-uat-dashboard .wa-draft-text { margin:.5rem 0 1rem; white-space:pre-wrap; }
+.send-uat-dashboard .wa-review-actions { display:flex; flex-wrap:wrap; gap:.6rem; }
+.send-uat-dashboard [data-wa-review-feedback]:empty,.send-uat-dashboard [data-wa-feedback]:empty { display:none; }
+.send-uat-dashboard [data-wa-review-feedback] { margin:.6rem 0 0; line-height:1.6; }
+.send-uat-dashboard .wa-draft-link { display:grid; justify-items:start; text-align:start; width:100%; }
+.send-uat-dashboard .wa-draft-link span { color:var(--ink-2); font-weight:400; }
+.send-uat-dashboard :is(.wa-reply-settings,.wa-contact-picker,.wa-history,.wa-approval-queue) { margin:1rem 0; min-width:0; }
+.send-uat-dashboard .sales-whatsapp-inbox summary { min-height:44px; cursor:pointer; padding:.6rem 0; font-weight:600; }
+.send-uat-dashboard .sales-whatsapp-inbox .button { min-height:44px; max-width:100%; }
+.send-uat-dashboard .sales-timeline { overflow:visible; max-height:none; }
+@media(max-width:600px) {
+ .send-uat-dashboard #app { padding:1rem .75rem calc(6rem + env(safe-area-inset-bottom)); }
+ .send-uat-dashboard .top-header { padding-inline:.75rem; gap:.5rem; }
+ .send-uat-dashboard .wa-header-actions { width:100%; }
+ .send-uat-dashboard .wa-review-actions .button { flex:1 1 9rem; }
+}

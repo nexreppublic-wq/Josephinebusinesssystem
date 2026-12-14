@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI 虚拟办公室 / AI Virtual Office</title>
+<link rel="stylesheet" href="/extensions/virtual-office/office.css">
+<script type="module" src="/extensions/virtual-office/office.js"></script>
+</head>
+<body>
+<main class="vo" data-vo-app>
+  <section class="vo-stage">
+    <div class="vo-vp" data-vo-vp>
+      <div class="vo-scene" data-vo-scene aria-hidden="true"><div class="vo-world" data-vo-world></div></div>
+      <div class="vo-scrim-t" aria-hidden="true"></div><div class="vo-scrim-b" aria-hidden="true"></div>
+      <header class="vo-bar">
+        <div class="vo-mark">
+          <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><path d="M20 3l14.7 8.5v17L20 37 5.3 28.5v-17z" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>
+          <span class="vo-initial" data-vo-initial></span>
+          <div><b data-vo-brand></b><small data-vo-kicker></small></div>
+        </div>
+        <div class="vo-chips">
+          <span class="vo-chip"><span class="vo-pulse" aria-hidden="true"></span><strong data-vo-chip-live>–</strong><span data-vo-chip-live-label></span></span>
+          <span class="vo-chip"><strong data-vo-chip-ai>–</strong><span data-vo-chip-ai-label></span></span>
+          <span class="vo-chip vo-opt"><strong data-vo-clock>--:--</strong></span>
+          <button type="button" class="vo-chip vo-chip-btn" data-vo-language></button>
+        </div>
+      </header>
+      <nav class="vo-modebar" data-vo-rooms aria-label="Rooms"></nav>
+      <aside class="vo-hud vo-hud-l" data-vo-hud-l>
+        <h2 data-vo-t="dashboard"></h2>
+        <div class="vo-stats" data-vo-stats></div>
+        <ul class="vo-alist" data-vo-alist></ul>
+      </aside>
+      <aside class="vo-hud vo-hud-r">
+        <h2><span data-vo-t="activity"></span> <span class="vo-livedot" aria-hidden="true"></span></h2>
+        <ol class="vo-feed" data-vo-feed aria-live="polite"></ol>
+      </aside>
+      <div class="vo-hint" data-vo-t="hint"></div>
+      <div class="vo-tools" role="toolbar">
+        <button type="button" data-vo-tool="left"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+        <button type="button" data-vo-tool="right"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+        <button type="button" data-vo-tool="in"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        <button type="button" data-vo-tool="out"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <button type="button" data-vo-tool="reset"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button>
+      </div>
+    </div>
+    <div class="vo-hero">
+      <div class="vo-kicker" data-vo-hero-kicker></div>
+      <h1><span data-vo-hero-name></span><span class="vo-sub" data-vo-hero-tagline></span></h1>
+      <p class="vo-tagline" data-vo-hero-motto></p>
+    </div>
+  </section>
+
+  <div class="vo-wrap">
+    <p class="vo-warn" data-vo-warnings hidden></p>
+    <p class="vo-warn" data-vo-error role="status" hidden></p>
+    <section aria-labelledby="vo-team-h">
+      <div class="vo-sec-head">
+        <div><h2 id="vo-team-h" data-vo-t="team"></h2><p data-vo-t="teamHint"></p></div>
+        <div class="vo-legend"><span><span class="vo-st live"></span><span data-vo-t="live"></span></span><span><span class="vo-st standby"></span><span data-vo-t="standby"></span></span><span><span class="vo-st planned"></span><span data-vo-t="planned"></span></span></div>
+      </div>
+      <div class="vo-grid" data-vo-grid></div>
+      <p class="vo-foot"><span data-vo-t="readOnly"></span> <span data-vo-updated></span></p>
+    </section>
+  </div>
+
+  <div class="vo-scrim" data-vo-scrim hidden></div>
+  <aside class="vo-drawer" data-vo-drawer hidden aria-labelledby="vo-dr-name">
+    <button type="button" class="vo-dr-close" data-vo-dr-close><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="vo-dr-head"><div data-vo-dr-av></div><div><h2 id="vo-dr-name" data-vo-dr-name></h2><p data-vo-dr-role></p></div>
+      <span class="vo-pill"><span class="vo-st" data-vo-dr-st></span><span data-vo-dr-stat></span></span></div>
+    <div class="vo-dr-sec"><h3 data-vo-t="department"></h3><p data-vo-dr-dept></p></div>
+    <div class="vo-dr-sec"><h3 data-vo-t="responsible"></h3><ul class="vo-checks" data-vo-dr-tasks></ul></div>
+    <div class="vo-dr-sec" data-vo-dr-tool-sec><h3 data-vo-t="tool"></h3><p data-vo-dr-tool></p></div>
+    <div class="vo-dr-sec" data-vo-dr-next-sec><h3 data-vo-t="next"></h3><p data-vo-dr-next></p></div>
+    <p class="vo-note" data-vo-dr-note></p>
+  </aside>
+</main>
+<noscript>需要启用 JavaScript / JavaScript is required.</noscript>
+</body>
+</html>

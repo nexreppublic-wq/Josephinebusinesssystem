@@ -1,0 +1,16 @@
+{
+  "rule_id": "RESOURCE_ACCOUNTING",
+  "version": "0.1",
+  "source_modules": ["17","19","24","26"],
+  "accounting_unit": "GENERATION_UNIT_ID",
+  "counters": ["asset_quantity","generation_call_count","planned_generation_quantity","actual_generation_quantity","retry_count","regeneration_count","editing_revision_count","cost_credit_usage"],
+  "initial_generation": "FIRST_CALL_FOR_APPROVED_GENERATION_UNIT",
+  "retry": "SUBSEQUENT_CALL_FOR_SAME_GENERATION_UNIT",
+  "regeneration": "SUBSEQUENT_GENERATION_CALL_PRODUCING_NEW_RESULT",
+  "editing_revision": "ONE_CONSOLIDATED_CHANGE_ROUND_FOR_SAME_EDIT_VERSION",
+  "non_generation_revision_increments_generation": false,
+  "failed_call_counts_cost_if_provider_consumed_resource": true,
+  "unapproved_generation_unit_action": "SCOPE_CHANGE",
+  "limit_action": "STOP_AND_REQUEST_APPROVAL",
+  "automatic_budget_expansion": false
+}

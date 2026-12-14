@@ -1,0 +1,361 @@
+{
+  "schemaVersion": "1.0.0",
+  "root": "apps/dashboard/public",
+  "files": [
+    {
+      "path": "/ads-assets.js",
+      "bytes": 7255,
+      "sha256": "c55d9e6273435d02cae5707237f2a9354d4ff6519122c859a53ccb058f737aae"
+    },
+    {
+      "path": "/ads-meta-boundary.js",
+      "bytes": 1540,
+      "sha256": "07f66748eebd1e183eab803d4a7a8917ce79d02694ba68084a01bd119f95bc79"
+    },
+    {
+      "path": "/analytics.js",
+      "bytes": 4628,
+      "sha256": "1e667ffb2ab7599d5df5c1b51e3279936b8c143c338056f3bd5c14f9dc5b96c5"
+    },
+    {
+      "path": "/app.js",
+      "bytes": 77135,
+      "sha256": "7284b878012085cb5972bf300b350c371cb69da12a21b1d36a1993ac87d1efa2"
+    },
+    {
+      "path": "/approval-inbox.js",
+      "bytes": 2804,
+      "sha256": "d1568e91aaae2fddccad8db80e22f9d95049cf3272ad86e1de54eef11d947917"
+    },
+    {
+      "path": "/approval-renderers/ads.js",
+      "bytes": 4140,
+      "sha256": "20245c4bf3ec82cc2729a725151fcabb9c18a04058d34758397bae2029e6a3d3"
+    },
+    {
+      "path": "/approval-renderers/brand.js",
+      "bytes": 1713,
+      "sha256": "561108a0e47a2a8e18d6b173890bb27fff242eebae242a944e439714ae39683c"
+    },
+    {
+      "path": "/approval-renderers/marketing.js",
+      "bytes": 1498,
+      "sha256": "94e58da9da9458ceebb09d919accfeac511b3175ca680e6b147026ac808b7787"
+    },
+    {
+      "path": "/approval-renderers/registry.js",
+      "bytes": 1418,
+      "sha256": "e650e2d63e0eeb881ea8ca3a96854d65b40c2f18cda7dbfeaaa0fa1cb6af371b"
+    },
+    {
+      "path": "/approval-renderers/shared.js",
+      "bytes": 6975,
+      "sha256": "6bfe58dfa45fecc0023dc605e9b558617b2dbe0bec3dd4a51f69e5d19af48f43"
+    },
+    {
+      "path": "/approval-review.js",
+      "bytes": 5107,
+      "sha256": "ba07c18b871466561fa9fedcec4fc09d4a03e6dbaa53bfaa777252c4407b4cc6"
+    },
+    {
+      "path": "/asset-errors.js",
+      "bytes": 3455,
+      "sha256": "3989b7b9caffba821f93161d4851170ef74ce48fdb86aa7b955f0c0d40654344"
+    },
+    {
+      "path": "/assets.css",
+      "bytes": 1540,
+      "sha256": "b410342f2c098253912979ef576577ece6d86c3659aa80008fb14aebfe7689a4"
+    },
+    {
+      "path": "/assets.js",
+      "bytes": 13732,
+      "sha256": "91bc087049f9197a25e188fd1b9174e7f0888a65d18eb6d4cc988566f595dc9d"
+    },
+    {
+      "path": "/assets/avatars/ads-specialist.png",
+      "bytes": 2007854,
+      "sha256": "d52e1a1462c6cda19a8d59ed50accc0b56cc86b9017b4f74e0ba185dc916c147"
+    },
+    {
+      "path": "/assets/avatars/brand-ambassador.png",
+      "bytes": 2021459,
+      "sha256": "28ac4808d7782fcb0622476829c4c77cc22008273f0ff39ee54e3d72386dbfe1"
+    },
+    {
+      "path": "/assets/avatars/marketing-manager.png",
+      "bytes": 2158926,
+      "sha256": "66d8f1e993a94b32c2a30cfc35dfe97ff506cdc8509b340b335dfe064420217e"
+    },
+    {
+      "path": "/assets/avatars/sales-consultant.png",
+      "bytes": 2010150,
+      "sha256": "f128b21e5935156b392b2ef92bdb650390bbec689ce42bcd7503f0d3faf2b126"
+    },
+    {
+      "path": "/assets/employees/ads-specialist-v4.png",
+      "bytes": 1774230,
+      "sha256": "b1304d75cc7d632ec67b746005312fcb16ce5144aecb6cc2d15d518f740603fc"
+    },
+    {
+      "path": "/assets/employees/ads-specialist.png",
+      "bytes": 1297758,
+      "sha256": "98d2fa85ea7a3d68ec6d4c231e8e8ae10a8dada268afa48e91cf5c537cb7a2fe"
+    },
+    {
+      "path": "/assets/employees/brand-ambassador-v4.png",
+      "bytes": 1841172,
+      "sha256": "4d77d5f85386f1837215b3a95f0a80f036f205d5120704feb886c131f4640d9c"
+    },
+    {
+      "path": "/assets/employees/brand-ambassador.png",
+      "bytes": 1862198,
+      "sha256": "6b567dfdf7818c4dc71808bb56af74aadf4f04a3cf727669d021433d84ef796d"
+    },
+    {
+      "path": "/assets/employees/marketing-manager-v4.png",
+      "bytes": 1733243,
+      "sha256": "89ffdb7c08e27da7c36ad653987937f91475a8c982d362d24cdc21f14ecb9f3b"
+    },
+    {
+      "path": "/assets/employees/marketing-manager.png",
+      "bytes": 1821598,
+      "sha256": "1aa8289b49bb70e1b163994ba1435d0f7677d99955b931b3939ffe2b70f4b2a7"
+    },
+    {
+      "path": "/assets/employees/sales-consultant-v4.png",
+      "bytes": 1716492,
+      "sha256": "fa72f2043ff3c817b54889c373b42696d02684b5e6c78014606aa75c30f3efdc"
+    },
+    {
+      "path": "/assets/employees/sales-consultant.png",
+      "bytes": 1757979,
+      "sha256": "330ce15d6bd776bc31647925de621c405ae40b90dfd0a209bd9043a0f7dece88"
+    },
+    {
+      "path": "/brand-theme.js",
+      "bytes": 2682,
+      "sha256": "967e1610a8fce7ef533181395f5bbc62cedfcdcdcddc4dc7157084e77cda2ef4"
+    },
+    {
+      "path": "/business-currency.js",
+      "bytes": 1423,
+      "sha256": "8edfd4b2613e9c2b71efa23149537ce2615e0d82db0004034cacaa90c09ad5ce"
+    },
+    {
+      "path": "/campaign-assets.js",
+      "bytes": 6213,
+      "sha256": "4d7f99dd8e417768974b73d59c353321dd92b61a6b7374d9bee871afbae3ee27"
+    },
+    {
+      "path": "/chat-follow.js",
+      "bytes": 959,
+      "sha256": "54d19e7053ddbb208b0092dd2c585f7a9615b3f3d4245daed63ef981331d33f0"
+    },
+    {
+      "path": "/chat-keyboard.js",
+      "bytes": 535,
+      "sha256": "8e7eac3cff3059d2756e2651b7d0cea1185a2cdb31a34c3130f52c6816c5e374"
+    },
+    {
+      "path": "/chat-presentation.js",
+      "bytes": 2699,
+      "sha256": "7f32781baedf0c582e50269afc5d5a2ccb5009502e9bc35f32987b925cf284d0"
+    },
+    {
+      "path": "/chat-session.js",
+      "bytes": 1874,
+      "sha256": "f283b71117d68d70bae7713b0baea09946a2a5f5114efa66f58403094fdb3b02"
+    },
+    {
+      "path": "/chat-workspace.js",
+      "bytes": 645,
+      "sha256": "61d6cd59119ee211ba76a26b48a33eeea906506bb4a4b778a138a90581684359"
+    },
+    {
+      "path": "/cloud-request-retry.js",
+      "bytes": 1844,
+      "sha256": "1378990c1afab27607979f9b0ccbb6460a1b059a3eaa7b10df9db9061776b9d3"
+    },
+    {
+      "path": "/company-brain-editor.js",
+      "bytes": 10794,
+      "sha256": "6cea644912bf7c1d0b7e3d3e0b56c506a36bdf0d5b15e0f76122eb140d0de58a"
+    },
+    {
+      "path": "/company-brain.js",
+      "bytes": 27307,
+      "sha256": "5816b7fc11e568e80dddc56378b60b37bfe98b84dcda403c692f38415dd3d34b"
+    },
+    {
+      "path": "/company-logo.js",
+      "bytes": 1472,
+      "sha256": "8422ea36e4d8c65c9fab75ca13b3b0bc48e805576e1d69d080703e4fba21ec81"
+    },
+    {
+      "path": "/cost-protection.js",
+      "bytes": 1562,
+      "sha256": "43277d18518ce5a9bd40d391fe2bb3f2116daeca5c5a9e78984e93739a0cb7d0"
+    },
+    {
+      "path": "/crm.js",
+      "bytes": 2975,
+      "sha256": "f92bf0acc602d860a830538a5f07d8577a88b790cf0d2301bcf03894fe17fb01"
+    },
+    {
+      "path": "/customers.js",
+      "bytes": 30507,
+      "sha256": "6dd59a208f2446b379153a7b378aee760eadb99dd1f613c6a424b3c051a61c0f"
+    },
+    {
+      "path": "/dashboard-navigation.js",
+      "bytes": 1021,
+      "sha256": "15d5d1472ebcf877378f8603b4446c17cea8e1339973a0f46c47e2082f6d7868"
+    },
+    {
+      "path": "/extensions-area.js",
+      "bytes": 3800,
+      "sha256": "9a4d374044861c641879f318500500f913ee15238e0975cc000414f6df2c6a54"
+    },
+    {
+      "path": "/greeting-time.js",
+      "bytes": 932,
+      "sha256": "01c92baace20efa830242625a84b827b12fc6ac46ccc6c790e7b19247137fac8"
+    },
+    {
+      "path": "/index.html",
+      "bytes": 6566,
+      "sha256": "6543a51ce2abae6d09bfa4b8bcc5e649e47039aa8ededbbe900c67c4b5d73b48"
+    },
+    {
+      "path": "/locales/en.json",
+      "bytes": 65996,
+      "sha256": "002f82765c86537dadc588aa0080a6cd039dcb5f86e79bec7dc2262007b4fe11"
+    },
+    {
+      "path": "/locales/zh.json",
+      "bytes": 63600,
+      "sha256": "b77978dd0ecd6db4d47745835122c78fe8ba01c0cdd6739ffb4d949aaf955e60"
+    },
+    {
+      "path": "/meta-authorization.js",
+      "bytes": 7528,
+      "sha256": "45878a4dc02e4b842afbe773581e2682b86405d6f83cc511e30d535cdf6746f7"
+    },
+    {
+      "path": "/meta.css",
+      "bytes": 14083,
+      "sha256": "460a3ed4d6afd945bd72673a2374055cc49f973190a5709e52cd6a1b1cb3c1be"
+    },
+    {
+      "path": "/meta.js",
+      "bytes": 45073,
+      "sha256": "e7ecea00da23168141ae003cd85c4478e20111844fdba18c40a4772b50c9f859"
+    },
+    {
+      "path": "/missing-input.js",
+      "bytes": 10500,
+      "sha256": "9e5ba2744fa0cb975a2b59d97f0096a48d4bf2e74b485181c4cae877af6fd071"
+    },
+    {
+      "path": "/output-display.js",
+      "bytes": 999,
+      "sha256": "631e2fd4aae6bd6911c41e8fe397ab40a1020c9c607e8d25ac29650d18efc801"
+    },
+    {
+      "path": "/owner-password.js",
+      "bytes": 11124,
+      "sha256": "ea8fd0707c977f1a303c0918e7247261ded999fac0beeb7fe336ecfaf99d35e8"
+    },
+    {
+      "path": "/owner-strategy-chat.js",
+      "bytes": 4639,
+      "sha256": "05bd8fa41b4ea9d606900d62d343f43f604cd283b415920cf5410ff3730b6287"
+    },
+    {
+      "path": "/provider-diagnostics.js",
+      "bytes": 7214,
+      "sha256": "b215f7927088a807b08ce6d383ae9ad7e5247cefd4e7a42f17476d7a9c508936"
+    },
+    {
+      "path": "/sales-center.css",
+      "bytes": 15409,
+      "sha256": "fc45b739b22d85864aed4d0f39d2c44d8c30ce7d0b499976adf3de8db5b3779b"
+    },
+    {
+      "path": "/sales-center.js",
+      "bytes": 41174,
+      "sha256": "6d2f9283e8876060f3ebc51cd2cd0a6e14617735be6d9517e6c22a1345f5ee7f"
+    },
+    {
+      "path": "/sales-playbook-form.js",
+      "bytes": 5651,
+      "sha256": "ffb7711b75450cd809a6df1b001b7237bf13250ebeec0411f02a3b4102add43c"
+    },
+    {
+      "path": "/settings.js",
+      "bytes": 9598,
+      "sha256": "5a9bc36ea11d1c1be02d1001c00f06928e4842feb940e18be7b31a0007121468"
+    },
+    {
+      "path": "/student-personalization.js",
+      "bytes": 7627,
+      "sha256": "4193c2734ceedcfe055363042f2bd6c71b9bca1bbb5a54c32dee07a73554fe82"
+    },
+    {
+      "path": "/student-updates.js",
+      "bytes": 5217,
+      "sha256": "1f5e008b5f9d822b6a6b890227b492690bc5d0e8da780d5512cf51164122a88e"
+    },
+    {
+      "path": "/styles.css",
+      "bytes": 84375,
+      "sha256": "b7b6bebef3d7b28349f9aea534816572eb1105871ff26e05b576e71b230bc308"
+    },
+    {
+      "path": "/task-detail.js",
+      "bytes": 15181,
+      "sha256": "c949bd0c098cb2fc1f7b079c2994597b6ede3e139974306d8ca066cc0fe32725"
+    },
+    {
+      "path": "/theme-studio-library.js",
+      "bytes": 5989,
+      "sha256": "d072e10258bd234908b82c4e3a94c7c6afcea485f445339cebdbfda6a75dbac1"
+    },
+    {
+      "path": "/theme-studio.css",
+      "bytes": 9352,
+      "sha256": "04820d3bba0abc122eb69bffd3452fb63d7e86508be4d5691a695e01368f2e52"
+    },
+    {
+      "path": "/theme-studio.js",
+      "bytes": 10726,
+      "sha256": "b1797425d859c48ffa5a2afbf6dcebdf226da25356844a70240318f49948e94b"
+    },
+    {
+      "path": "/usage-export.js",
+      "bytes": 1484,
+      "sha256": "8e8d83e73c62fd69e5f6065e18f2630e68369b6c203eb9888d00468cd2a8afcc"
+    },
+    {
+      "path": "/whatsapp-coexistence.js",
+      "bytes": 1900,
+      "sha256": "e0f8a3f122d2af421261bf84334a17e548e45765a47079b1e38fa50a90245bee"
+    },
+    {
+      "path": "/whatsapp-inbox.css",
+      "bytes": 5588,
+      "sha256": "8543cd96395480fc5342a90e9ac604b605602d7c0e186d20067a9af222669d11"
+    },
+    {
+      "path": "/whatsapp-inbox.js",
+      "bytes": 24194,
+      "sha256": "b8184f8b9379af9f6e875e0f3a9f1d74ba6e6f2d03dad3089076c1139ec41e19"
+    },
+    {
+      "path": "/working-preferences.js",
+      "bytes": 6523,
+      "sha256": "83e3fc7526336c7d3fb267803e569244e5db4712c60d7dc0dea8e9ea87183efd"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "1.2.0",
+  "exportId": "STUDENT_AI_BUSINESS_SYSTEM_MASTER_TEMPLATE_V1_CLEAN_EXPORT",
+  "deploymentModel": "SINGLE_COMPANY_SINGLE_DEPLOYMENT",
+  "include": [
+    "apps",
+    "core",
+    "schemas",
+    "database",
+    "integrations",
+    "agents",
+    "config/agent-registry.json",
+    "config/model-provider.config.json",
+    "config/project.config.json",
+    "config/student-license.public.json",
+    "package.json",
+    "package-lock.json",
+    "tsconfig.json",
+    "tsconfig.cloud.json",
+    ".gitignore",
+    ".gitattributes",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "CODEX-REPAIR-GUIDE.md",
+    "CLOUD-DEPLOY-AND-UPGRADE.md",
+    "EXTENSIONS_RULES.md",
+    "DEPENDENCY_NOTICE_RECEIPT.json",
+    "THIRD-PARTY-NOTICES.md",
+    "ThirdPartyNotices",
+    "README.md",
+    "SETUP.mjs",
+    "START.mjs",
+    "student-process.mjs",
+    "student-process.d.mts",
+    "student-license.mjs",
+    "student-license.d.mts",
+    "student-license-ui.mjs",
+    "ACTIVATE-LICENSE.mjs",
+    "ACTIVATE-WINDOWS.cmd",
+    "ACTIVATE-MAC.command",
+    "SETUP-WINDOWS.cmd",
+    "START-WINDOWS.cmd",
+    "SETUP-MAC.command",
+    "START-MAC.command",
+    "tests",
+    "extensions",
+    "tools/cloud-build",
+    "tools/cloud-recovery",
+    "tools/student-upgrade",
+    "template/student-master-system",
+    "docs/deployment",
+    "Dockerfile",
+    ".dockerignore",
+    "railway.json",
+    "deploy/railway",
+    "student-update-guard.mjs",
+    "student-update-guard.d.mts"
+  ],
+  "excludePaths": [
+    ".git/**",
+    ".env",
+    "storage/**",
+    "node_modules/**",
+    "logs/**",
+    "dist/**",
+    "build/**",
+    "coverage/**",
+    "config/preview/**",
+    "apps/licensing-authority/**",
+    "tests/student-license/**",
+    "tests/railway/cloud-freshness.test.ts",
+    "tests/railway/cloud-gateway.test.ts",
+    "tests/railway/cloud-identity.test.ts",
+    "tests/railway/cloud-runtime-gates.test.ts",
+    "tests/railway/fixtures/cloud-identity-reopen.ts",
+    "tests/railway/fixtures/cloud-license.ts",
+    "tests/railway/fixtures/gateway-client.ts",
+    "apps/real-provider-smoke.ts",
+    "apps/brand-provider-smoke.ts",
+    "apps/ads-provider-smoke.ts",
+    "apps/phase-08-real-e2e.ts",
+    "apps/owner-strategy-phase-3-5-certification.ts",
+    "core/advisory/certification/**",
+    "tests/advisory/temporary-company-brain-certification.contract.test.ts",
+    "integrations/sales-consultant/vendor/ai-sales-consultant-master-0.3.0.tgz",
+    "docs/deployment/FINAL_OWNER_UAT_INTEGRATION_CHECKPOINT_2026-10-05.md",
+    "docs/deployment/MAC_FRESH_STUDENT_SIMULATION_RUNBOOK_2026-10-05.md",
+    "docs/deployment/MACBOOK-STUDENT-SIMULATION.md",
+    "docs/deployment/META-READ-PREVIEW-REMEDIATION.md",
+    "docs/deployment/PRODUCTION-PREVIEW.md",
+    "docs/deployment/STUDENT_MASTER_RC_1.0.0-rc.2.md",
+    "docs/deployment/STUDENT_MASTER_RC_1.0.0-rc.3.md",
+    "docs/deployment/STUDENT-LICENSE-PRODUCTION-INTEGRATION.md",
+    "docs/deployment/STUDENT-LICENSE-INTEGRATION-MANIFEST.json",
+    "tests/student-upgrade-next/metadata-plan.test.ts",
+    "tests/student-v8-closeout/license-ui.test.ts",
+    "tests/student-v8-closeout/targeted.test.ts",
+    "tests/student-license-six-seat/**",
+    "tests/student-license-backup-channel/**",
+    "tests/student-license-maintenance/**",
+    "tests/student-delivery-sprint/**",
+    "tests/student-development-closeout/**",
+    "tests/student-acceptance-phase1/**",
+    "tests/student-export/mac-cross-platform.contract.test.ts",
+    "apps/student-update/windows/build-updater.mjs",
+    ".cloud-build/**",
+    "student-export-validation.json",
+    "apps/phase-09-security-scan.ts",
+    "apps/four-employee-real-openai-certification.ts",
+    "apps/phase-09-real-validation.ts",
+    "apps/phase-09-final-runtime-validation.ts",
+    "apps/phase-11a-ui-fixture.ts",
+    "apps/phase-11m-offline-ui-preview.ts",
+    "apps/student-update/windows/RECOVER-STUDENT.cmd",
+    "apps/student-update/windows/UPGRADE-STUDENT.cmd",
+    "apps/student-update/windows/acceptance/**",
+    "tests/fixtures/portable-company-brain/v1/synthetic-company-brain-package.json",
+    "template/student-master-system/license.defaults.json"
+  ],
+  "excludeExtensions": [
+    ".log",
+    ".db",
+    ".sqlite",
+    ".sqlite3",
+    ".dump",
+    ".pgdump",
+    ".backup",
+    ".bak",
+    ".pem",
+    ".key",
+    ".p12",
+    ".pfx"
+  ],
+  "overrides": [
+    {
+      "source": "template/student-master-system/dashboard.defaults.json",
+      "destination": "config/dashboard.config.json"
+    },
+    {
+      "source": "template/student-master-system/project.defaults.json",
+      "destination": "config/project.config.json"
+    },
+    {
+      "source": "template/student-master-system/export-root.README.md",
+      "destination": "README.md"
+    }
+  ],
+  "textSanitization": [
+    {
+      "search": "Wallace",
+      "replacement": "Student Owner"
+    },
+    {
+      "search": "app.nexrepai.com",
+      "replacement": "student.example.com"
+    },
+    {
+      "search": "NexRep Test Account",
+      "replacement": "Student Test Account"
+    },
+    {
+      "search": "NexRep AI Business System",
+      "replacement": "Your Company AI Business System"
+    }
+  ],
+  "packageIdentity": {
+    "name": "student-ai-business-system-master-template",
+    "version": "1.0.0-next-license.1",
+    "description": "Cross-platform Student AI Business System Master Template V1 candidate for Windows and macOS."
+  },
+  "leakagePolicy": {
+    "businessDataPatterns": [
+      {
+        "id": "owner-specific-name",
+        "pattern": "\\bWallace\\b",
+        "flags": "i"
+      },
+      {
+        "id": "nexrep-production-domain",
+        "pattern": "(?:app\\.)?nexrepai\\.com",
+        "flags": "i"
+      },
+      {
+        "id": "local-windows-user-path",
+        "pattern": "[A-Za-z]:[\\\\/](?:Users|Documents and Settings)[\\\\/]",
+        "flags": "i"
+      },
+      {
+        "id": "local-posix-user-path",
+        "pattern": "(?:/Users/|/home/)[A-Za-z0-9._-]+/",
+        "flags": ""
+      },
+      {
+        "id": "private-key-block",
+        "pattern": "-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----",
+        "flags": ""
+      },
+      {
+        "id": "openai-key-literal",
+        "pattern": "\\bsk-(?:proj-)?[A-Za-z0-9_-]{20,}\\b",
+        "flags": ""
+      },
+      {
+        "id": "meta-token-literal",
+        "pattern": "\\bEAA[A-Za-z0-9]{80,}\\b",
+        "flags": ""
+      }
+    ],
+    "brandingPatterns": [
+      {
+        "id": "visible-product-branding",
+        "pattern": "NexRep\\s+(?:AI\\s+Studio|AI\\s+Business\\s+System|Company\\s+Data)",
+        "flags": "i"
+      }
+    ]
+  },
+  "defaultConfigurationSource": "core/deployment-config/configuration.ts#PortableConfigurationDefaults",
+  "replaceDeploymentConfigWith": "template/student-master-system/dashboard.defaults.json",
+  "installedEmployeePackages": [
+    "marketing-manager",
+    "brand-ambassador",
+    "ads-specialist",
+    "sales-consultant"
+  ],
+  "initialEmployeeRuntimeStatus": "NOT_CONFIGURED",
+  "salesStatus": "INSTALLED_NOT_CONFIGURED",
+  "companyBrainStatus": "NOT_CONFIGURED",
+  "providerStatus": "NOT_CONNECTED",
+  "metaStatus": "NOT_CONNECTED",
+  "wabaStatus": "NOT_CONNECTED",
+  "productionSalesChannelStatus": "INSTALLED_NOT_CONFIGURED",
+  "releaseStatus": "STUDENT_MASTER_V1_LICENSE_UX_SOURCE_CANDIDATE",
+  "centralDatabase": false,
+  "centralBilling": false,
+  "tenantRouting": false
+}

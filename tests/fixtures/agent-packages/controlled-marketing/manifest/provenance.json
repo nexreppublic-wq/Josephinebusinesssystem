@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "migrationManifestVersion": "1.0.0",
+  "sourceMaster": "Controlled-Test-Master",
+  "sourceStatus": "TEST FIXTURE",
+  "sourceMasterVersion": "1.0",
+  "migrationDate": "2026-09-15",
+  "eligibleSourceFileCount": 10,
+  "excludedFileCount": 0,
+  "eligibleSourceAggregateSha256": "39670bab852fbe70f5e65061c73bb86deb2f053c95c582307b5fd179ec845575",
+  "sourceFiles": [
+    {
+      "sourcePath": "approval-rules/contract.md",
+      "targetPath": "approval-rules/contract.md",
+      "sha256": "9fc124043337c2db04c4acc6635e6c99b104bc09bde3c53a7537077499bbd21f"
+    },
+    {
+      "sourcePath": "handoff-contract/contract.md",
+      "targetPath": "handoff-contract/contract.md",
+      "sha256": "767600fc63e4ae9a2e47b6e2cbc0cf74e2f6dd81d48e0f7c20e0c97f87daba10"
+    },
+    {
+      "sourcePath": "input-schema/contract.json",
+      "targetPath": "input-schema/contract.json",
+      "sha256": "ded68030fc1839a820832ad1d538790de2e5c24e4c4aa7ffaa0da77e254b40e9"
+    },
+    {
+      "sourcePath": "output-schema/contract.json",
+      "targetPath": "output-schema/contract.json",
+      "sha256": "27ef9000393e0087e28383b40377daa3f7116ee10feb3367b31f5c83a963189e"
+    },
+    {
+      "sourcePath": "role-boundaries/contract.md",
+      "targetPath": "role-boundaries/contract.md",
+      "sha256": "d7045aebaf85df33a70ac6a24348615f390001348f0ea9cc9595f9b07a68493f"
+    },
+    {
+      "sourcePath": "rules/contract.md",
+      "targetPath": "rules/contract.md",
+      "sha256": "8de58ee7999521acf19cac7b5d86057245bf16e0ec9896a94208405a239a0a81"
+    },
+    {
+      "sourcePath": "skills/contract.md",
+      "targetPath": "skills/contract.md",
+      "sha256": "28ae8f4ce4976284e2d6af956e9640f6a64d94d7a6b7d81f96a7bde63bc064eb"
+    },
+    {
+      "sourcePath": "sop/contract.md",
+      "targetPath": "sop/contract.md",
+      "sha256": "a633d841f684ac74e18a3e0ece1904c30ca0341240bcc8ddf5c6ea7855cba332"
+    },
+    {
+      "sourcePath": "system-instructions/contract.md",
+      "targetPath": "system-instructions/contract.md",
+      "sha256": "ef07efc0f5f6397c44bb6342a23f88bef95de76a689e7bd6ff495d10b587c08a"
+    },
+    {
+      "sourcePath": "tools/contract.md",
+      "targetPath": "tools/contract.md",
+      "sha256": "3825b8eb8d5b6017bbdc3810cb11e42d4868529a2c7104d93d8555a629a09440"
+    }
+  ],
+  "excludedFiles": []
+}

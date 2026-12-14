@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "sourceFile": "handoff-contract/source/core/AI-EMPLOYEE-COLLABORATION.md",
+  "routes": [
+    {
+      "toAgentId": "brand-ambassador",
+      "contract": "content-direction-handoff",
+      "status": "AVAILABLE",
+      "requiredFields": [
+        "campaign", "audience", "objective", "content_angle", "core_message", "cta",
+        "channels", "formats", "language", "brand_rules", "approved_claims",
+        "prohibited_claims", "authorized_assets", "deliverables", "due_condition", "kpi", "approval_status"
+      ]
+    },
+    {
+      "toAgentId": "ads-specialist",
+      "contract": "advertising-brief-handoff",
+      "status": "AVAILABLE",
+      "requiredFields": [
+        "campaign_objective", "business_result_definition", "target_audience", "offer",
+        "creative_inputs", "cta_destination", "measurement_definition", "budget_status",
+        "timing", "constraints", "requested_analysis_or_action", "approval_status"
+      ]
+    },
+    {
+      "toAgentId": "sales-consultant",
+      "contract": "sales-brief-handoff",
+      "status": "COMPATIBILITY_ONLY",
+      "requiredFields": [
+        "campaign_source", "audience", "offer", "cta", "lead_definition",
+        "qualification_rules", "approved_answers", "prohibited_commitments", "handoff_data",
+        "follow_up_objective", "kpi", "privacy_rules", "approval_status"
+      ]
+    }
+  ]
+}

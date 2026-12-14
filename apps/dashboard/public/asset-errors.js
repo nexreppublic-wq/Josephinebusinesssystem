@@ -1,0 +1,25 @@
+// Presentation only: internal codes are never displayed as owner-facing text.
+const messages = {
+ ADS_ASSET_MISSING:['所选素材或版本不存在，或原文件无法读取。','The selected asset/version or original file is unavailable.'],
+ ADS_ASSET_NOT_APPROVED:['素材尚未获批准。请先完成素材审核，再用于广告。','This asset is not approved. Complete asset review before advertising use.'],
+ ADS_ASSET_CHANGED:['素材资格或引用已改变，请重新审核；不会自动替换素材。','Asset eligibility or reference changed. Review it again; no substitution was made.'],
+ ADS_ASSET_LINK_BLOCKED:['只能为尚未审核的独立当前素材关联营销活动。','Only an unreviewed standalone current asset can be linked to a campaign.'],
+ ADS_TASK_NOT_SELECTABLE:['请选择同一营销活动中尚未执行的广告方案任务。','Select an unexecuted Ads Setup Task in the same campaign.'],
+ ADS_SELECTION_LOCKED:['此任务已确认素材版本，不能直接替换。','This task already has a confirmed asset version and cannot silently replace it.'],
+ FILE_REQUIRED:['请选择要上传的图片或视频。','Choose an image or video to upload.'],
+ FILE_TYPE_UNSUPPORTED:['文件格式不支持。仅支持 JPG、PNG、WebP、MP4。','Unsupported format. Use JPG, PNG, WebP or MP4.'],
+ FILE_CONTENT_INVALID:['文件内容与格式不匹配或已损坏，请检查文件。','File content does not match its format or is invalid. Check the file.'],
+ IMAGE_TOO_LARGE:['图片超过大小限制。图片最大 10 MiB。','Image exceeds the limit. Maximum image size is 10 MiB.'],
+ VIDEO_TOO_LARGE:['视频超过大小限制。视频最大 100 MiB。','Video exceeds the limit. Maximum video size is 100 MiB.'],
+ IMAGE_DIMENSIONS_EXCEEDED:['图片尺寸过大。最多支持 4000 万像素。','Image dimensions exceed the 40-megapixel limit.'],
+ FILENAME_INVALID:['文件名称不符合要求，请重命名后重试。','Invalid file name. Rename the file and try again.'],
+ ASSOCIATION_INVALID:['关联资料不匹配，请检查营销活动、创意方案与任务。','Associations do not match. Check the campaign, Creative Package and task.'],
+ CAMPAIGN_REQUIRED_FOR_REVIEW:['素材已独立保存。提交审核前需要关联营销活动。','The standalone asset is saved. Link a campaign before submitting for review.'],
+ RIGHTS_MISSING:['请确认你拥有该素材的使用权。','Confirm that you have usage rights for this asset.'],
+ CONSENT_MISSING:['该素材需要真人或身份同意，请确认已取得同意并填写授权证据。','This asset requires consent. Confirm consent and provide evidence.'],
+ PAID_ADS_RIGHTS_REQUIRED:['如要用于广告，请确认素材允许付费广告使用且已经通过审核。','For ads, confirm paid-advertising rights and complete asset approval.'],
+ STORAGE_FAILED:['素材暂时无法保存，请稍后重试。','The asset could not be saved. Try again later.'],
+ METADATA_INVALID:['上传资料不完整或格式不正确，请检查填写内容。','Upload information is incomplete or invalid. Check the form.'],
+ OPERATION_FAILED:['操作未完成，请稍后重试；如仍失败，请联系管理员。','The action could not be completed. Try again later or contact your administrator.'],
+};
+export function assetErrorText(code,language){return(messages[code]??messages.OPERATION_FAILED)[language==='zh'?0:1];}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "tools": [
+    {
+      "key": "campaign-content-pack-generator",
+      "status": "OPTIONAL",
+      "mode": "PRODUCE_FORMAT_STANDARDIZE",
+      "externalExecution": false,
+      "source": "tools/source/tools/OPTIONAL-TOOLS-REGISTRY.md"
+    },
+    {
+      "key": "advertising-analyzer",
+      "status": "OPTIONAL_NOT_CONFIGURED",
+      "mode": "READ_ONLY",
+      "externalExecution": false,
+      "source": "tools/source/integrations/META-ADS-READ-ONLY-CONTRACT.md"
+    },
+    {
+      "key": "dashboard-interface",
+      "status": "OPTIONAL_NOT_CONFIGURED",
+      "mode": "INFORMATION_SURFACE",
+      "externalExecution": false,
+      "source": "tools/source/tools/OPTIONAL-TOOLS-REGISTRY.md"
+    }
+  ],
+  "skills": [
+    {
+      "key": "marketing-strategy-action-plan",
+      "status": "AVAILABLE",
+      "source": "skills/source/marketing-strategy-action-plan/SKILL.md"
+    },
+    {
+      "key": "campaign-content-pack-generator",
+      "status": "AVAILABLE_OPTIONAL",
+      "source": "skills/source/campaign-content-pack-generator/SKILL.md"
+    }
+  ]
+}

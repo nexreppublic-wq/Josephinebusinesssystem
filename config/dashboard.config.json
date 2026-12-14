@@ -1,0 +1,17 @@
+{
+  "schemaVersion":"1.0.0",
+  "productName":"Your Company AI Business System",
+  "shortName":"YC",
+  "previewLabel":"Development Preview",
+  "supportingText":"Your AI business command center.",
+  "profile":{"displayName":"Business Owner"},
+  "branding":{"companyName":"Your Company","systemName":"AI Business System","logo":""},
+  "usage":{"currency":"USD","monthlyBudgetTarget":20},
+  "employeeAvatars":{
+    "marketing-manager":"/assets/employees/marketing-manager-v4.png",
+    "brand-ambassador":"/assets/employees/brand-ambassador-v4.png",
+    "ads-specialist":"/assets/employees/ads-specialist-v4.png",
+    "sales-consultant":"/assets/employees/sales-consultant-v4.png"
+  },
+  "theme":{"primary":"#f26522","secondary":"#40c9bb"}
+}

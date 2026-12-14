@@ -1,0 +1,56 @@
+{
+  "contractVersion": "1.0.0",
+  "strategy": "DETERMINISTIC_ALLOWLIST",
+  "mappingAuthority": "mapping-spec.v1.json",
+  "selectionRule": "A question is eligible only when its module is allowed, its mapping group names the employee role, and it is not in the role restricted list.",
+  "prohibitedStrategies": ["VECTOR_DB", "EMBEDDINGS", "SEMANTIC_RAG", "QUESTION_DISPLAY_TEXT_MATCHING"],
+  "requiredSourceBinding": [
+    "companyId",
+    "packageId",
+    "packageDigest",
+    "runtimeVersion",
+    "activeBrainVersionId",
+    "activeBrainDigest",
+    "moduleId",
+    "questionId"
+  ],
+  "authorityRules": {
+    "enabledEmployees": "PACKAGE_INTENT_ONLY",
+    "employeeReadiness": "PRODUCER_EVIDENCE_ONLY",
+    "studentRuntimeStatus": "STUDENT_CONFIGURATION_AND_CONNECTIONS_ONLY",
+    "packageReadyMustNotImplyLive": true
+  },
+  "roles": {
+    "marketing": {
+      "employeeId": "marketing-manager",
+      "allowModules": ["foundation", "model", "products", "pricing", "customers", "needs", "positioning", "brand", "marketing", "faq", "journey", "permissions", "claims", "emp_marketing"],
+      "restrictedQuestionRefs": ["permissions.private_info", "permissions.restricted_people_data", "operations.tools_systems", "ads.ad_accounts"],
+      "freshnessRequiredMappings": ["ASK_HUMAN"]
+    },
+    "brand": {
+      "employeeId": "brand-ambassador",
+      "allowModules": ["foundation", "products", "pricing", "customers", "needs", "positioning", "brand", "marketing", "faq", "permissions", "claims", "emp_brand"],
+      "restrictedQuestionRefs": ["permissions.private_info", "permissions.restricted_people_data", "operations.tools_systems", "ads.ad_accounts"],
+      "freshnessRequiredMappings": ["ASK_HUMAN"]
+    },
+    "ads": {
+      "employeeId": "ads-specialist",
+      "allowModules": ["foundation", "products", "pricing", "customers", "needs", "positioning", "brand", "marketing", "ads", "faq", "permissions", "claims", "emp_ads"],
+      "restrictedQuestionRefs": ["permissions.private_info", "permissions.restricted_people_data", "operations.tools_systems", "ads.ad_accounts"],
+      "freshnessRequiredMappings": ["ASK_HUMAN"]
+    },
+    "sales": {
+      "employeeId": "sales-consultant",
+      "allowModules": ["foundation", "model", "products", "pricing", "customers", "needs", "positioning", "brand", "sales", "faq", "journey", "operations", "permissions", "claims", "emp_sales"],
+      "restrictedQuestionRefs": ["permissions.private_info", "permissions.restricted_people_data", "operations.tools_systems", "ads.ad_accounts"],
+      "freshnessRequiredMappings": ["ASK_HUMAN"]
+    }
+  },
+  "restrictedHandling": {
+    "default": "OMIT_RAW_VALUE",
+    "policyKnowledge": "ALLOW_ONLY_AS_BOUNDARY_RULE",
+    "credentialsAndCustomerData": "NEVER_INCLUDE",
+    "externalAccountConfiguration": "RESOLVE_THROUGH_CONFIGURATION_BOUNDARY"
+  }
+}
+

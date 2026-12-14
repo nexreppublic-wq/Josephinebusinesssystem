@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sales Student Runtime Status",
+  "type": "object",
+  "required": ["package", "runtime", "readiness", "channels"],
+  "properties": {
+    "package": { "const": "INSTALLED" },
+    "runtime": { "enum": ["NOT_CONFIGURED"] },
+    "readiness": { "enum": ["WAITING_FOR_REQUIREMENTS"] },
+    "channels": { "type": "object" }
+  },
+  "additionalProperties": true
+}

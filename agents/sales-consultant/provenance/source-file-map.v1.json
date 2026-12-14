@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "migrationManifestVersion": "1.0.0",
+  "sourceMaster": "AI Sales Consultant Master",
+  "sourceStatus": "RELEASE_CANDIDATE_WAITING_HUMAN_FINAL_REVIEW",
+  "sourceMasterVersion": "0.3.1",
+  "migrationDate": "2026-09-30",
+  "eligibleSourceFileCount": 3,
+  "excludedFileCount": 2,
+  "eligibleSourceAggregateSha256": "f5e1d12e1940acb2a5de6c306ffffcb63b61f07fa5abf016588bc7f659b57f9f",
+  "sourceFiles": [
+    { "sourcePath": "docs/release-candidate-v0.3.1.md", "targetPath": "system-instructions/master-release-candidate-v0.3.1.md", "sha256": "107101af2a8d20a44759d6261c848b672b7786be9c423da8c67caa1962e4abfb" },
+    { "sourcePath": "release/capability-truth.v0.3.1.json", "targetPath": "tools/master-capability-truth.v0.3.1.json", "sha256": "1f6b5bbe27592f0992d4ff527f888683a5d6386d7012a5c19126d28266c2d4e9" },
+    { "sourcePath": "release/provenance.v0.3.1.json", "targetPath": "rules/master-release-provenance.v0.3.1.json", "sha256": "02588d371c237e639baa53ecc951a28540b3815c92911f6049f45339e8790c64" }
+  ],
+  "excludedFiles": [
+    { "sourcePath": "dist/integration-runtime/phase2g-mock-whatsapp-runtime.mjs", "reason": "Runtime is reused through the documented ai-sales-consultant-master/mock-runtime export and is not copied into the Student Agent Package." },
+    { "sourcePath": "dist/fixtures/appointment-service/company-brain.json", "reason": "Synthetic Company Brain remains TEST FIXTURE only and is never a Student production seed." }
+  ]
+}

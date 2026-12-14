@@ -1,0 +1,17 @@
+{
+  "rule_id": "REQUEST_REQUIREMENTS",
+  "version": "0.1",
+  "source_modules": ["06","07","08"],
+  "layers": ["CORE_REQUIRED","CONDITIONAL_REQUIRED","OPTIONAL_CONTEXT"],
+  "core_required": ["task_id","company_namespace","company_id","brand_id","company_brain_snapshot_id","request_owner","priority","deadline","approval_owner_or_business_owner","required_deliverables","marketing_objective","approved_audience","product_or_offer_reference","core_message","intended_customer_action","approved_cta","platform","content_format","language","brand_tone","mandatory_elements","prohibited_elements"],
+  "conditional_groups": {
+    "CONTENT": ["funnel_stage_if_material","length_limit","claim_evidence_if_used","landing_page_if_required"],
+    "VIDEO": ["target_duration","aspect_ratio","output_format","voice_requirement","subtitle_requirement","scene_or_shot_requirement"],
+    "DIGITAL_AVATAR": ["identity_or_creation_request","approved_version","rights_status","approved_usage","voice_reference_if_used","identity_restrictions"],
+    "PRODUCTION": ["production_mode","allowed_tool_or_category","initial_quantity","allowed_retry","cost_credit_cap_if_consumed","reference_assets_if_used","raw_asset_return_requirement"],
+    "EDITING": ["raw_asset_manifest","editing_objective","required_capability_level","output_format"],
+    "PAID_ADS": ["intended_paid_usage","landing_page_if_required","paid_ads_rights_scope","placement_spec_if_supplied"]
+  },
+  "optional_context_missing_blocks_task": false,
+  "missing_required_action": "NEEDS_INPUT"
+}

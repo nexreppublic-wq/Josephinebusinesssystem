@@ -1,0 +1,21 @@
+import { z } from 'zod';
+
+export const MetaErrorCodeSchema=z.enum(['NOT_CONNECTED','EXPIRED','PERMISSION_LIMITED','ACCOUNT_INACCESSIBLE','READ_FAILED','NO_DATA','CERTIFICATION_REQUIRED','RECONFIGURATION_REQUIRED','INVALID_INPUT']);
+export type MetaErrorCode=z.infer<typeof MetaErrorCodeSchema>;
+export const MetaIdSchema=z.string().regex(/^\d{1,40}$/);
+export const MetaDateSchema=z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine(s=>{const d=new Date(`${s}T00:00:00Z`);return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===s;});
+export const MetaRangeSchema=z.object({since:MetaDateSchema,until:MetaDateSchema}).strict().refine(r=>r.since<=r.until,'Invalid date range');
+export const WorkspaceMetaConnectionV1Schema=z.object({
+ schemaVersion:z.literal('1.0.0'),connectionId:z.uuid(),workspaceId:z.uuid(),provider:z.literal('META'),
+ status:z.enum(['NOT_CONNECTED','CONNECTED','NEEDS_RECONNECT','PERMISSION_LIMITED','ERROR']),
+ businessId:MetaIdSchema.nullable(),adAccountId:MetaIdSchema,graphVersion:z.string().regex(/^v\d+\.\d+$/),
+ scopes:z.array(z.enum(['ads_read','ads_management','business_management'])),readCapability:z.boolean(),writeCapability:z.literal(false),
+ tokenReference:z.uuid().nullable(),credentialReference:z.uuid().nullable(),connectedAt:z.iso.datetime().nullable(),lastVerifiedAt:z.iso.datetime().nullable(),lastSyncAt:z.iso.datetime().nullable(),connectionError:MetaErrorCodeSchema.nullable(),
+}).strict().superRefine((c,ctx)=>{if(c.status==='CONNECTED'&&(!c.readCapability||!c.lastVerifiedAt||!c.credentialReference||!c.scopes.some(s=>s==='ads_read'||s==='ads_management')))ctx.addIssue({code:'custom',message:'Connected requires verified read permission and credential reference'});if(c.tokenReference!==c.credentialReference)ctx.addIssue({code:'custom',message:'References must identify the same scoped credential'});});
+export type WorkspaceMetaConnection=z.infer<typeof WorkspaceMetaConnectionV1Schema>;
+export const MetaPrepareSchema=z.object({adAccountId:MetaIdSchema,businessId:MetaIdSchema.nullable().default(null),graphVersion:z.string().regex(/^v\d+\.\d+$/)}).strict();
+export const MetricSchema=z.object({value:z.number().finite().nonnegative().nullable(),provenance:z.enum(['META_RAW','DERIVED','UNAVAILABLE']),source:z.string().max(160).nullable()}).strict().refine(m=>m.value===null?m.provenance==='UNAVAILABLE':m.provenance!=='UNAVAILABLE');
+export type Metric=z.infer<typeof MetricSchema>;
+export const MetaEntitySchema=z.object({level:z.enum(['account','campaign','adset','ad']),id:MetaIdSchema,name:z.string().max(300).nullable(),objective:z.string().max(120).nullable().optional(),campaignId:MetaIdSchema.nullable(),adSetId:MetaIdSchema.nullable(),status:z.string().max(80).nullable(),effectiveStatus:z.string().max(80).nullable(),statusProvenance:z.enum(['META_RAW','UNAVAILABLE']),creativeAssetReference:z.string().max(120).nullable(),dateRange:MetaRangeSchema,dateRangeProvenance:z.enum(['META_RAW','REQUEST_CONTEXT']),currency:z.string().regex(/^[A-Z]{3}$/),currencyProvenance:z.literal('META_RAW'),metrics:z.object({spend:MetricSchema,impressions:MetricSchema,reach:MetricSchema,clicks:MetricSchema,ctr:MetricSchema,cpm:MetricSchema,cpc:MetricSchema,leads:MetricSchema,cpl:MetricSchema}).strict(),actions:z.array(z.object({actionType:z.string().regex(/^[a-zA-Z0-9_.]{1,120}$/),count:MetricSchema,costPerResult:MetricSchema}).strict())}).strict();
+export const MetaPerformanceSnapshotV1Schema=z.object({schemaVersion:z.literal('1.0.0'),snapshotId:z.uuid(),workspaceId:z.uuid(),connectionId:z.uuid(),adAccountId:MetaIdSchema,accountName:z.string().max(300).nullable().optional(),accountTimezone:z.string().max(100).nullable().optional(),capturedAt:z.iso.datetime(),evidenceKind:z.enum(['REAL','MOCK','HISTORICAL']),dateRange:MetaRangeSchema,entities:z.array(MetaEntitySchema)}).strict().superRefine((s,c)=>{for(const e of s.entities){if(e.dateRange.since!==s.dateRange.since||e.dateRange.until!==s.dateRange.until)c.addIssue({code:'custom',message:'Entity date range mismatch'});if(e.level==='account'&&e.id!==s.adAccountId)c.addIssue({code:'custom',message:'Account mismatch'});}});
+export type MetaPerformanceSnapshot=z.infer<typeof MetaPerformanceSnapshotV1Schema>;

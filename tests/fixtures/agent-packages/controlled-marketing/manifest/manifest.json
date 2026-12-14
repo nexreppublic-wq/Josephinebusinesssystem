@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "agentId": "marketing-manager",
+  "displayName": "Controlled Marketing Test Agent",
+  "status": "LIVE",
+  "implementationStatus": "READY",
+  "architectureVersion": "V1.0",
+  "source": {
+    "masterName": "Controlled-Test-Master",
+    "masterVersion": "1.0",
+    "status": "TEST FIXTURE"
+  },
+  "migration": {
+    "date": "2026-09-15",
+    "manifestVersion": "1.0.0",
+    "eligibleSourceFiles": 10,
+    "excludedSourceFiles": 0,
+    "provenancePath": "manifest/provenance.json",
+    "instructionCompositionPath": "system-instructions/contract.md"
+  },
+  "supportedTaskTypes": ["campaign-brief"],
+  "capabilities": ["campaign-planning"],
+  "forbiddenCapabilities": ["external-publishing"],
+  "approvalRequirements": ["All external actions require human approval"],
+  "handoffRoutes": [],
+  "toolReferences": [],
+  "skillReferences": []
+}

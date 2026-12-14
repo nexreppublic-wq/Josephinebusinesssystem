@@ -1,0 +1,171 @@
+{
+  "contractVersion": "1.0.0",
+  "mappingKey": "moduleId+questionId",
+  "allowedMappings": ["DIRECT", "NORMALIZE", "TRANSFORM", "DERIVE", "UNMAPPED", "RESTRICTED", "ASK_HUMAN"],
+  "unknownQuestionPolicy": "FAIL_VALIDATION",
+  "duplicateMappingPolicy": "FAIL_VALIDATION",
+  "unmappedPolicy": "PRESERVE_IN_PACKAGE_AND_FLAG_FOR_HUMAN_REVIEW",
+  "conflictPolicy": "FLAG_HUMAN_REVIEW_NO_SILENT_OVERWRITE",
+  "canonicalDomains": {
+    "IDENTITY": ["foundation"],
+    "PRODUCTS_SERVICES": ["products"],
+    "PRICING_PAYMENT_REFUND_PROMOTION": ["pricing"],
+    "BRAND": ["brand", "emp_brand"],
+    "MARKETING": ["marketing", "emp_marketing"],
+    "ADS": ["ads", "emp_ads"],
+    "SALES": ["sales", "emp_sales"],
+    "FAQ_OBJECTIONS": ["faq"],
+    "JOURNEY_DELIVERY": ["journey"],
+    "OPERATIONS": ["operations"],
+    "PERMISSIONS_SECURITY": ["permissions"],
+    "CLAIMS_EVIDENCE": ["claims"]
+  },
+  "modules": [
+    {
+      "moduleId": "foundation",
+      "groups": [
+        { "questionIds": ["business_name", "business_intro", "industry"], "mapping": "DIRECT", "targets": ["studentBrain.identity", "studentBrain.industry"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["service_area", "business_languages"], "mapping": "NORMALIZE", "targets": ["studentBrain.markets", "studentBrain.languages"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["legal_name", "business_stage", "operating_since"], "mapping": "UNMAPPED", "targets": ["packageMetadata.preservedKnowledge"], "roles": ["marketing", "brand", "ads", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "model",
+      "groups": [
+        { "questionIds": ["buyer_type", "market_scope", "growth_direction"], "mapping": "NORMALIZE", "targets": ["studentBrain.targetCustomers", "studentBrain.markets", "studentBrain.businessGoals"], "roles": ["marketing", "sales"] },
+        { "questionIds": ["revenue_model", "sales_model", "revenue_streams", "seasonality"], "mapping": "UNMAPPED", "targets": ["packageMetadata.preservedKnowledge"], "roles": ["marketing", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "products",
+      "groups": [
+        { "questionIds": ["main_offer", "offer_summary", "offer_includes", "offer_excludes", "delivery_method", "delivery_duration", "customer_preparation", "availability", "product_variants", "other_offers"], "mapping": "TRANSFORM", "targets": ["studentBrain.productsAndServices", "salesFacts.PRODUCT_SERVICE_INFO", "salesFacts.AVAILABILITY", "salesFacts.DELIVERY_FULFILMENT"], "roles": ["marketing", "brand", "ads", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "pricing",
+      "groups": [
+        { "questionIds": ["currency", "price", "price_packages", "taxes_fees", "payment_rules", "deposit_rules", "discount_authority", "refund_policy"], "mapping": "TRANSFORM", "targets": ["studentBrain.productsAndServices", "studentBrain.restrictions", "salesFacts.PRICING", "salesFacts.PAYMENT_POLICY", "salesFacts.REFUND_POLICY"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["promotion", "promotion_validity"], "mapping": "ASK_HUMAN", "targets": ["freshnessReview", "salesFacts.PROMOTION"], "roles": ["marketing", "brand", "ads", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "customers",
+      "groups": [
+        { "questionIds": ["primary_customer", "priority_segments", "customer_traits", "customer_values"], "mapping": "NORMALIZE", "targets": ["studentBrain.targetCustomers", "salesFacts.CUSTOMER_SEGMENTS"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["decision_maker", "end_user", "customer_stage", "not_customer", "customer_examples"], "mapping": "TRANSFORM", "targets": ["roleProjection.customerContext", "salesFacts.CUSTOMER_SEGMENTS", "salesFacts.ELIGIBILITY"], "roles": ["marketing", "brand", "ads", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "needs",
+      "groups": [
+        { "questionIds": ["customer_problem", "desired_outcome", "customer_worries"], "mapping": "DIRECT", "targets": ["studentBrain.customerProblems", "studentBrain.desiredResults", "studentBrain.commonObjections"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["problem_consequences", "success_measure", "buying_trigger", "decision_criteria", "urgency_signals", "customer_language"], "mapping": "TRANSFORM", "targets": ["roleProjection.customerNeeds", "salesFacts.QUALIFICATION_CRITERIA"], "roles": ["marketing", "brand", "ads", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "positioning",
+      "groups": [
+        { "questionIds": ["key_strengths", "why_customers_choose", "why_customers_decline", "proof", "positioning_boundaries"], "mapping": "DIRECT", "targets": ["studentBrain.sellingPoints", "studentBrain.commonObjections", "studentBrain.evidenceAndProof", "studentBrain.restrictions"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["positioning_statement", "difference"], "mapping": "NORMALIZE", "targets": ["studentBrain.sellingPoints"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["competitors"], "mapping": "UNMAPPED", "targets": ["packageMetadata.preservedKnowledge"], "roles": ["marketing", "brand", "ads"] }
+      ]
+    },
+    {
+      "moduleId": "brand",
+      "groups": [
+        { "questionIds": ["content_languages", "forbidden_words"], "mapping": "DIRECT", "targets": ["studentBrain.languages", "studentBrain.brandVoice.prohibitedLanguage"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["brand_voice", "writing_style"], "mapping": "NORMALIZE", "targets": ["studentBrain.brandVoice.tone", "salesFacts.BRAND_TONE"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["brand_values", "brand_story", "preferred_words", "visual_rules", "logo_rules"], "mapping": "UNMAPPED", "targets": ["roleProjection.brandRules"], "roles": ["marketing", "brand", "ads"] }
+      ]
+    },
+    {
+      "moduleId": "marketing",
+      "groups": [
+        { "questionIds": ["marketing_goal", "marketing_priority_audience", "channels", "marketing_constraints"], "mapping": "NORMALIZE", "targets": ["studentBrain.businessGoals", "studentBrain.targetCustomers", "studentBrain.marketingPlatforms", "studentBrain.restrictions"], "roles": ["marketing", "brand", "ads"] },
+        { "questionIds": ["marketing_priority_offer", "channel_purpose"], "mapping": "TRANSFORM", "targets": ["roleProjection.marketingPlan"], "roles": ["marketing", "brand", "ads"] },
+        { "questionIds": ["marketing_kpi", "content_topics", "marketing_assets"], "mapping": "UNMAPPED", "targets": ["roleProjection.marketingPlan"], "roles": ["marketing", "brand", "ads"] }
+      ]
+    },
+    {
+      "moduleId": "ads",
+      "groups": [
+        { "questionIds": ["run_ads"], "mapping": "DERIVE", "targets": ["packageMetadata.adsEnabledIntent"], "roles": ["ads"] },
+        { "questionIds": ["ad_platforms", "ad_objective", "ad_destination", "ad_approval", "ad_restrictions"], "mapping": "NORMALIZE", "targets": ["studentBrain.marketingPlatforms", "studentBrain.businessGoals", "studentBrain.callsToAction", "studentBrain.restrictions"], "roles": ["marketing", "brand", "ads"] },
+        { "questionIds": ["ad_accounts"], "mapping": "RESTRICTED", "targets": ["restrictedProjection.adsConfigurationReferences"], "roles": ["ads"] },
+        { "questionIds": ["ad_budget"], "mapping": "ASK_HUMAN", "targets": ["freshnessReview", "restrictedProjection.adsBudgetPolicy"], "roles": ["ads"] }
+      ]
+    },
+    {
+      "moduleId": "sales",
+      "groups": [
+        { "questionIds": ["sales_channels", "sales_steps", "lead_information", "qualified_lead", "unqualified_lead", "lead_priority", "response_time", "sales_materials", "sales_owner", "sales_handoff"], "mapping": "TRANSFORM", "targets": ["salesFacts.SALES_PROCESS", "salesFacts.QUALIFICATION_CRITERIA", "salesFacts.COMPANY_POLICY", "roleProjection.salesRules"], "roles": ["sales"] }
+      ]
+    },
+    {
+      "moduleId": "faq",
+      "groups": [
+        { "questionIds": ["top_faq", "price_faq", "result_faq", "process_faq"], "mapping": "TRANSFORM", "targets": ["studentBrain.faq", "salesFacts.FAQ"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["objections"], "mapping": "DIRECT", "targets": ["studentBrain.commonObjections"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["cannot_answer"], "mapping": "NORMALIZE", "targets": ["studentBrain.restrictions", "studentBrain.pendingInformation"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["faq_sources"], "mapping": "UNMAPPED", "targets": ["packageMetadata.sourceProvenance"], "roles": ["marketing", "brand", "ads", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "journey",
+      "groups": [
+        { "questionIds": ["entry_points", "before_purchase", "order_confirmation", "onboarding", "delivery", "delivery_updates", "after_sales", "complaint_flow"], "mapping": "TRANSFORM", "targets": ["salesFacts.SALES_PROCESS", "salesFacts.DELIVERY_FULFILMENT", "salesFacts.COMPANY_POLICY", "roleProjection.customerJourney"], "roles": ["marketing", "brand", "ads", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "operations",
+      "groups": [
+        { "questionIds": ["key_sop", "responsibilities", "exceptions", "quality_checks", "business_continuity"], "mapping": "TRANSFORM", "targets": ["salesFacts.COMPANY_POLICY", "roleProjection.operatingRules"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["operating_hours", "capacity_limits"], "mapping": "ASK_HUMAN", "targets": ["freshnessReview", "roleProjection.operatingRules"], "roles": ["sales"] },
+        { "questionIds": ["tools_systems"], "mapping": "RESTRICTED", "targets": ["restrictedProjection.systemInventory"], "roles": [] }
+      ]
+    },
+    {
+      "moduleId": "permissions",
+      "groups": [
+        { "questionIds": ["ai_can_do", "human_approval", "ask_human", "price_approval", "publishing_approval", "payment_boundary", "legal_compliance", "data_retention_rules"], "mapping": "TRANSFORM", "targets": ["studentBrain.restrictions", "roleProjection.approvalRules", "roleProjection.askHumanRules"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["private_info", "restricted_people_data"], "mapping": "RESTRICTED", "targets": ["restrictedProjection.dataClassificationRules"], "roles": ["marketing", "brand", "ads", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "claims",
+      "groups": [
+        { "questionIds": ["approved_claims", "claim_sources", "prohibited_claims", "required_disclaimers"], "mapping": "NORMALIZE", "targets": ["studentBrain.evidenceAndProof", "studentBrain.restrictions"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["testimonials", "case_studies", "certifications"], "mapping": "TRANSFORM", "targets": ["studentBrain.evidenceAndProof", "roleProjection.claimEvidence"], "roles": ["marketing", "brand", "ads", "sales"] },
+        { "questionIds": ["claim_validity"], "mapping": "ASK_HUMAN", "targets": ["freshnessReview", "roleProjection.claimEvidence"], "roles": ["marketing", "brand", "ads", "sales"] }
+      ]
+    },
+    {
+      "moduleId": "emp_marketing",
+      "groups": [
+        { "questionIds": ["m_primary_kpi", "m_planning_period", "m_campaign_priorities", "m_offer_calendar", "m_reporting_metrics", "m_test_rules", "m_approval_gate"], "mapping": "TRANSFORM", "targets": ["roleProjection.marketingPlan", "roleProjection.approvalRules"], "roles": ["marketing"] },
+        { "questionIds": ["m_resource_limits", "m_stop_rules"], "mapping": "ASK_HUMAN", "targets": ["freshnessReview", "roleProjection.marketingPlan"], "roles": ["marketing"] }
+      ]
+    },
+    {
+      "moduleId": "emp_brand",
+      "groups": [
+        { "questionIds": ["b_persona", "b_persona_identity", "b_content_goal", "b_content_formats", "b_platform_rules", "b_cta", "b_visual", "b_voice_rules", "b_asset_sources", "b_approval_gate"], "mapping": "TRANSFORM", "targets": ["studentBrain.callsToAction", "studentBrain.brandVoice", "roleProjection.brandRules", "roleProjection.approvalRules"], "roles": ["brand"] }
+      ]
+    },
+    {
+      "moduleId": "emp_ads",
+      "groups": [
+        { "questionIds": ["a_conversion_event"], "mapping": "DERIVE", "targets": ["salesFacts.CONVERSION_ACTION", "roleProjection.adsRules"], "roles": ["ads", "sales"] },
+        { "questionIds": ["a_budget_limit", "a_benchmark", "a_optimization_window"], "mapping": "ASK_HUMAN", "targets": ["freshnessReview", "roleProjection.adsRules"], "roles": ["ads"] },
+        { "questionIds": ["a_account_structure", "a_targeting_rules", "a_creative_rules", "a_success_metrics", "a_publish", "a_never_auto"], "mapping": "TRANSFORM", "targets": ["roleProjection.adsRules", "roleProjection.approvalRules"], "roles": ["ads"] }
+      ]
+    },
+    {
+      "moduleId": "emp_sales",
+      "groups": [
+        { "questionIds": ["s_opening", "s_first_questions", "s_qualification", "s_recommendation_rules", "s_quote_boundary", "s_followup", "s_stop_followup", "s_handoff", "s_crm_fields", "s_handoff_summary", "s_reactivation"], "mapping": "TRANSFORM", "targets": ["salesFacts.SALES_PROCESS", "salesFacts.QUALIFICATION_CRITERIA", "salesFacts.FOLLOW_UP_POLICY", "salesFacts.COMPANY_POLICY", "roleProjection.salesRules"], "roles": ["sales"] }
+      ]
+    }
+  ]
+}

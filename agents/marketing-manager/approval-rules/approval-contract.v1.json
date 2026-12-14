@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "1.0.0",
+  "sourceFiles": [
+    "approval-rules/source/core/APPROVAL-GATE.md",
+    "approval-rules/source/core/SELF-CHECK.md",
+    "approval-rules/source/core/COMPLETION-GATE.md"
+  ],
+  "humanDecisions": ["APPROVE", "REQUEST_CHANGES", "REJECT"],
+  "defaultOutputStatus": "PENDING_APPROVAL",
+  "externalExecution": "NOT_AUTHORIZED",
+  "inferredApproval": false,
+  "scopeTransfer": false
+}

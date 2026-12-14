@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "data_state": "company_neutral",
+  "resolution_order": [
+    "learner_company_brain",
+    "approved_company_customization",
+    "current_authorized_human_confirmation",
+    "ask_human"
+  ],
+  "reference_implementation_fallback": "prohibited",
+  "company": {
+    "identity": "needs_human_confirmation",
+    "name": "needs_human_confirmation",
+    "industry": "needs_human_confirmation",
+    "business_model": "needs_human_confirmation",
+    "markets": [],
+    "business_goals": [],
+    "constraints": []
+  },
+  "offers": [
+    {
+      "offer_id": "needs_human_confirmation",
+      "product_or_service": "needs_human_confirmation",
+      "category": "needs_human_confirmation",
+      "customer_problem": "needs_human_confirmation",
+      "value_proposition": "needs_human_confirmation",
+      "price_or_no_public_price": "needs_human_confirmation",
+      "availability_or_no_limit": "needs_human_confirmation",
+      "commercial_terms": "needs_human_confirmation",
+      "approved_claims": [],
+      "prohibited_claims": []
+    }
+  ],
+  "target_customers": [
+    {
+      "segment_id": "needs_human_confirmation",
+      "segment_description": "needs_human_confirmation",
+      "needs_or_pain_points": [],
+      "desired_outcomes": [],
+      "objections": [],
+      "buying_triggers": [],
+      "journey_stage": "needs_human_confirmation"
+    }
+  ],
+  "brand": {
+    "positioning": "needs_human_confirmation",
+    "voice_and_tone": "needs_human_confirmation",
+    "visual_guidelines": "needs_human_confirmation",
+    "language_rules": [],
+    "approved_claims": [],
+    "prohibited_claims": [],
+    "legal_or_compliance_rules": []
+  },
+  "asset_permissions": {
+    "status": "needs_human_confirmation",
+    "approved_assets": [],
+    "restricted_assets": [],
+    "customer_or_testimonial_consent_rules": "needs_human_confirmation"
+  },
+  "marketing": {
+    "current_goal": "needs_human_confirmation",
+    "goal_time_horizon": "needs_human_confirmation",
+    "current_situation": "needs_human_confirmation",
+    "current_campaign": "needs_human_confirmation",
+    "campaign_relationship_to_goal": "needs_human_confirmation",
+    "channels": [],
+    "content_formats": [],
+    "cta": {
+      "text": "needs_human_confirmation",
+      "destination": "needs_human_confirmation"
+    },
+    "budget_status": "needs_human_confirmation",
+    "known_constraints": [],
+    "priority_actions": []
+  },
+  "campaign": {
+    "name": "needs_human_confirmation",
+    "type": "needs_human_confirmation",
+    "objective": "needs_human_confirmation",
+    "target_audience": "needs_human_confirmation",
+    "offer_id": "needs_human_confirmation",
+    "content_angle": "needs_human_confirmation",
+    "core_message": "needs_human_confirmation",
+    "schedule_or_trigger": "needs_human_confirmation",
+    "deadline_or_no_deadline": "needs_human_confirmation",
+    "capacity_or_no_limit": "needs_human_confirmation",
+    "channels": [],
+    "formats": [],
+    "language": "needs_human_confirmation"
+  },
+  "metrics": {
+    "definitions": [],
+    "primary_conversion_definition": "needs_human_confirmation",
+    "data_sources": [],
+    "baseline_values": {},
+    "target_values": {},
+    "reporting_period": "needs_human_confirmation",
+    "attribution_limitations": []
+  },
+  "collaboration": {
+    "approval_owner": "needs_human_confirmation",
+    "brand_ambassador_available": "needs_human_confirmation",
+    "ads_specialist_available": "needs_human_confirmation",
+    "sales_consultant_available": "needs_human_confirmation",
+    "handoff_rules": []
+  },
+  "locale": {
+    "currency": "needs_human_confirmation",
+    "timezone": "needs_human_confirmation",
+    "languages": []
+  },
+  "optional_capabilities": {
+    "dashboard": {
+      "enabled": false,
+      "status": "not_configured"
+    },
+    "advertising_read_only": {
+      "enabled": false,
+      "provider": "needs_human_confirmation",
+      "connection_status": "not_configured",
+      "business_result_mapping": "needs_human_confirmation",
+      "credential_values": "never_store_in_master"
+    },
+    "content_pack_generator": {
+      "enabled": false,
+      "status": "not_configured"
+    }
+  }
+}

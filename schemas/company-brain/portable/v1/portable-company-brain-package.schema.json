@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://student.example.com/contracts/portable-company-brain-package-v1.schema.json",
+  "title": "Portable Company Brain Package V1",
+  "description": "Frozen, Human-confirmed portable business-knowledge snapshot. Import never implies activation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contractVersion", "producerSchemaVersion", "brainRevision", "companyId", "packageId",
+    "language", "subjectType", "status", "confirmedAt", "enabledEmployees", "modules",
+    "verification", "secretsIncluded", "integrity"
+  ],
+  "properties": {
+    "contractVersion": { "const": "1.0.0" },
+    "producerSchemaVersion": { "type": "string", "minLength": 1, "maxLength": 50 },
+    "brainRevision": { "type": "string", "minLength": 1, "maxLength": 100 },
+    "companyId": { "type": "string", "format": "uuid" },
+    "packageId": { "type": "string", "format": "uuid" },
+    "language": { "type": "string", "minLength": 2, "maxLength": 35 },
+    "subjectType": { "const": "business" },
+    "status": { "const": "HUMAN_CONFIRMED" },
+    "confirmedAt": { "type": "string", "format": "date-time" },
+    "enabledEmployees": { "$ref": "#/$defs/employeeFlags" },
+    "modules": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": { "$ref": "#/$defs/module" }
+    },
+    "permissions": { "$ref": "#/$defs/permissions" },
+    "employeeReadiness": { "$ref": "#/$defs/employeeReadiness" },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["humanConfirmed", "coreCompletion", "confirmedBy"],
+      "properties": {
+        "humanConfirmed": { "const": true },
+        "coreCompletion": { "const": 100 },
+        "confirmedBy": { "type": "string", "minLength": 1, "maxLength": 200 }
+      }
+    },
+    "secretsIncluded": { "const": false },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["algorithm", "canonicalization", "digestCoverage", "digest"],
+      "properties": {
+        "algorithm": { "const": "SHA-256" },
+        "canonicalization": { "const": "RFC8785-JCS" },
+        "digestCoverage": { "const": "TOP_LEVEL_EXCLUDING_INTEGRITY" },
+        "digest": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    }
+  },
+  "$defs": {
+    "employeeFlags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["marketing", "brand", "ads", "sales"],
+      "properties": {
+        "marketing": { "type": "boolean" },
+        "brand": { "type": "boolean" },
+        "ads": { "type": "boolean" },
+        "sales": { "type": "boolean" }
+      }
+    },
+    "employeeReadiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["marketing", "brand", "ads", "sales"],
+      "properties": {
+        "marketing": { "$ref": "#/$defs/producerReadiness" },
+        "brand": { "$ref": "#/$defs/producerReadiness" },
+        "ads": { "$ref": "#/$defs/producerReadiness" },
+        "sales": { "$ref": "#/$defs/producerReadiness" }
+      }
+    },
+    "producerReadiness": { "enum": ["READY", "NOT_READY", "NOT_APPLICABLE"] },
+    "permissions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["askHuman", "humanApproval", "privateInformation"],
+      "properties": {
+        "askHuman": { "type": "string", "minLength": 1, "maxLength": 50000 },
+        "humanApproval": { "type": "string", "minLength": 1, "maxLength": 50000 },
+        "privateInformation": { "type": "string", "minLength": 1, "maxLength": 50000 }
+      }
+    },
+    "module": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "moduleId", "title", "employeeRelevance", "enabled", "answers"],
+      "properties": {
+        "code": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "moduleId": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$", "maxLength": 100 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "employeeRelevance": { "enum": ["common", "marketing", "brand", "ads", "sales"] },
+        "enabled": { "type": "boolean" },
+        "answers": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 512,
+          "items": { "$ref": "#/$defs/answer" }
+        }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "questionId", "question", "tier", "required", "knowledgeType",
+        "originalLanguage", "originalAnswer", "structuredAnswer", "verification"
+      ],
+      "properties": {
+        "questionId": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$", "maxLength": 100 },
+        "question": { "type": "string", "minLength": 1, "maxLength": 1000 },
+        "tier": { "enum": ["core", "recommended", "advanced"] },
+        "required": { "type": "boolean" },
+        "knowledgeType": { "enum": ["long_term", "operating"] },
+        "originalLanguage": { "type": "string", "minLength": 2, "maxLength": 35 },
+        "originalAnswer": { "$ref": "#/$defs/confirmedAnswer" },
+        "structuredAnswer": { "$ref": "#/$defs/confirmedAnswer" },
+        "verification": { "const": "HUMAN_ANSWER" }
+      }
+    },
+    "confirmedAnswer": {
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        { "type": "number" },
+        { "type": "boolean" },
+        { "type": "array" },
+        { "type": "object" }
+      ]
+    }
+  },
+  "x-contractRules": {
+    "mappingKey": "moduleId+questionId",
+    "runtimeVersionAuthority": "STUDENT_CONSUMER_ONLY",
+    "autoActivate": false,
+    "integrityCoverage": "all top-level fields except integrity",
+    "crossFieldValidation": "Executable Zod schema additionally enforces unique module IDs, module codes, and moduleId+questionId pairs."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "catalog_id": "AI_BRAND_AMBASSADOR_OPTIONAL_ADAPTER_CATALOG_V1_CANDIDATE",
+  "core_dependency_on_any_named_tool": false,
+  "production": [
+    {
+      "adapter_id": "jimeng-web-manual",
+      "category": "GUIDED_MANUAL_PRODUCTION",
+      "optional": true,
+      "requires_human_login": true,
+      "human_performs_generate": true,
+      "api_used": false,
+      "credentials_stored": false,
+      "product_fidelity": "TOOL_DEPENDENT_NOT_GUARANTEED"
+    }
+  ],
+  "editing": [
+    {
+      "adapter_id": "remotion-workspace-local",
+      "category": "LOCAL_EDITING_AND_RENDERING",
+      "optional": true,
+      "operational_level": "LEVEL_3",
+      "evidence_scope": "ONLY_THE_PHASE_8_TESTED_ENVIRONMENT_AND_CAPABILITIES",
+      "stt_dependency_profile": "whisper.cpp workspace-local small multilingual",
+      "core_dependency": false
+    }
+  ],
+  "disabled_by_default": [
+    "AUTOMATED_PRODUCTION_API",
+    "CLOUD_RENDER",
+    "HOSTED_MEDIA_TRANSFER"
+  ],
+  "replacement_rule": "Any Adapter implementing the relevant Production or Editing interface may replace an optional Candidate without changing the AI Brand Ambassador role or Core workflow."
+}

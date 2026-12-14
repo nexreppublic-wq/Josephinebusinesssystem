@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageVersion": "0.3.1",
+  "sourceMaster": "AI Sales Consultant Master",
+  "compositionPolicy": "Package composition defines Student boundaries. Sales Core behavior remains in ai-sales-consultant-master@0.3.1.",
+  "separator": "SOURCE_BOUNDARY",
+  "includedFiles": [
+    {
+      "order": 1,
+      "path": "system-instructions/master-release-candidate-v0.3.1.md",
+      "sha256": "107101af2a8d20a44759d6261c848b672b7786be9c423da8c67caa1962e4abfb"
+    },
+    {
+      "order": 2,
+      "path": "role-boundaries/student-boundary.md",
+      "sha256": "caca4abf6689ecfa7e267f0721738cbd2547af09f2b23dbdb0f7515d5bd2418f"
+    },
+    {
+      "order": 3,
+      "path": "sop/student-runtime-sop.md",
+      "sha256": "bd2d8a86f007dd55f5514792016c18f33f57ff6d3e098881f0a2a9f9e9295d44"
+    },
+    {
+      "order": 4,
+      "path": "rules/channel-truth.md",
+      "sha256": "4df383aa7e1fa8437cb265f76c7327b406ad1c46b03903eade9b61bab13e6ee8"
+    },
+    {
+      "order": 5,
+      "path": "approval-rules/human-approval-boundary.md",
+      "sha256": "d60d0048e2872582492ccca6539554e3bb9890ba452259d3b435344f66290c5a"
+    }
+  ]
+}

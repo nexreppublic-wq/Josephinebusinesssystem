@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-business-system:brand-ambassador:schema:copy-package:0.1",
+  "title": "Copy Package",
+  "allOf": [
+    {"$ref":"../common/entity-envelope.schema.json"},
+    {"type":"object","required":["creative_brief_id","objective","audience_context","primary_message","hook","body_copy","cta","tone","language","claim_source_references"],"properties":{
+      "creative_brief_id":{"type":"string"},
+      "objective":{"type":"string"},
+      "audience_context":{"type":"string"},
+      "primary_message":{"type":"string"},
+      "hook":{"type":"string"},
+      "body_copy":{"type":"string"},
+      "proof_support":{"type":"array","items":{"type":"string"}},
+      "cta":{"type":"string"},
+      "tone":{"type":"string"},
+      "language":{"type":"string"},
+      "platform_adaptation":{"type":"object"},
+      "length_limit":{"type":["integer","null"],"minimum":1},
+      "claim_source_references":{"type":"array","items":{"type":"string"}},
+      "prohibited_wording":{"type":"array","items":{"type":"string"}}
+    }}
+  ]
+}
